@@ -1,40 +1,40 @@
 {
-  "as_of": "2026-11-30T06:49:50.638049+00:00",
+  "as_of": "2026-11-30T19:48:22.110067+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
   "items": [
     {
-      "title": "亞股反彈壓抑避險需求 美國公債殖利率隨之攀升",
-      "summary": "亞股反彈壓抑避險需求 美國公債殖利率隨之攀升 鉅亨網",
+      "title": "〈美股早盤〉AI股反攻延續！主要指數開高 11月仍恐大幅收黑",
+      "summary": "〈美股早盤〉AI股反攻延續！主要指數開高 11月仍恐大幅收黑 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzTGRIdS1aSlJtcUgtOG9NdkVyX0lVX0dfUHpGcVJOY2R2cGVRQzdVNEpKVlI0bjhBNGF5YVVZdkFUYlN3MjV4dDl6MkE2QWs?oc=5",
-      "published": "Fri, 27 Nov 2026 07:40:03 GMT",
-      "topic": "Fed / 利率",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMV2pfT1lWVTFiVllxdnQ2SnFSSkRCd1A5cEo5VlBUYjZLRkxJbHJUYS1HbXRZVTJYQ1NoSkYyRXZQeFVfWXNEVGRfSGZQQVE?oc=5",
+      "published": "Mon, 30 Nov 2026 14:40:02 GMT",
+      "topic": "AI / 半導體",
       "rank": 1,
-      "importance_score": 74,
+      "importance_score": 75,
       "related_assets": [
-        "UST",
-        "USD",
-        "Equity"
+        "SOX",
+        "Nasdaq",
+        "TSM / NVDA"
       ],
       "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
     {
-      "title": "影音／美國升息台灣不跟？央行利率政策走自己的路 - TVBS新聞",
-      "summary": "影音／美國升息台灣不跟？央行利率政策走自己的路 TVBS新聞",
-      "source": "TVBS新聞",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UZUZKZG9qNDQ5U0Y3ZzE4WVdCREZxdnJBYnJwX2JWRGl2UWZhYktmNDk2OURHcHhoNTFnUzdnZlFVYlhMaWk1LXlsdlJJOTg?oc=5",
-      "published": "Fri, 27 Nov 2026 14:56:00 GMT",
-      "topic": "Fed / 利率",
+      "title": "美債逼近41兆利息破兆 中國狂買黃金對沖通膨 - LIFE 生活網",
+      "summary": "美債逼近41兆利息破兆 中國狂買黃金對沖通膨 LIFE 生活網",
+      "source": "LIFE 生活網",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQbnl3UXN2TlRXLTRJRGR5Wmd1NHdILXBvTkpNTk1fRUxzSEloVmY3VXFTRUZlbE83VXJMZUJoeDJQSjZlZkJ1SmM2Z2Q2VjloRFFuZ1F3UUhuN1pvV2pHbDNvUDRSZ0tJQ0xYSEE2Vk5zNjBXMDFnaHU1U0puQlJhVmdhQWVGVkVCWVJuQXFldXBKSE9kNjVtS1RaR3lSWDV6b3lYenhYbEtmalZ1dTN0WVVhR05jX0s2YXdlMEotZHh5TmtkNXFDNzJQODZwbi10TnVrZWYwUkVQU25iWEFxYmx5QTJYUGdoYnpNejV6N3lnU0dtTFNPbGRSUGxjOTc5a2Vlb1BycWlNbUN2aXNRSjZvaWdTU0V1WmY0amp4dzREemJieFpDX25KNmRkZkE?oc=5",
+      "published": "Mon, 30 Nov 2026 08:54:07 GMT",
+      "topic": "美債",
       "rank": 2,
-      "importance_score": 57,
+      "importance_score": 58,
       "related_assets": [
         "UST",
         "USD",
         "Equity"
       ],
-      "why_selected": "時效性高、具明確資產關聯"
+      "why_selected": "高市場影響主題、時效性高、具明確資產關聯"
     },
     {
       "title": "美股AI題材若重挫拖累美元 國際股票ETF料成配置活棋 - LIFE 生活網",
@@ -51,22 +51,6 @@
         "TSM / NVDA"
       ],
       "why_selected": "時效性高、具明確資產關聯"
-    },
-    {
-      "title": "主權基金擬聚60兆美元活水 首屆I20峰會鎖定美國市場 - LIFE 生活網",
-      "summary": "主權基金擬聚60兆美元活水 首屆I20峰會鎖定美國市場 LIFE 生活網",
-      "source": "LIFE 生活網",
-      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxONnladmFaeWNKSXBoZ2lUSk91MVdNMU11ckVPVE9CZ3hfZ2x5V0M0aG5ncmtCTnZJNXlmZ0lFbFV5dUc4MjFvaDVQSzlLSk5fRlJMZDNLSXVOYmMzRWVCUFNXbzhtbzBnUm1UNy05elZ0NWF4ZFdUeTBlOU1VZXFwLU14eU0yQmhLRldtTFdWZ3l5LWlzRV9Tcmk4bkNyU0FtdDVnWFV4bTE3cEhqejFfaG1PVXZySlNLdW1Vd2VJbHJNOXNjQWJXb0ZYYkExQmxpbDN6ODY0bWRIRmdBMWxQT2ZnSUVHWTM0OHlFdFBBcUs5RDRXa0dfdl9CbWxTTVlmdDY0eUtmcUZBTDZrVDFDbXkyWXlxcjViN3plUHhHVzdfYUJwSjdZM3BER09vV2xHOExiZHNmYVhlTldxZkY1WjBfUFhJSFhITHVr?oc=5",
-      "published": "Fri, 27 Nov 2026 19:51:15 GMT",
-      "topic": "全球市場",
-      "rank": 4,
-      "importance_score": 30,
-      "related_assets": [
-        "Global Equity",
-        "USD",
-        "UST"
-      ],
-      "why_selected": "依來源品質、時效與市場關聯排序"
     }
   ]
 }
