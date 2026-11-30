@@ -4,7 +4,7 @@
   "bullets": [
     "主要美股指數平均變動 +2.58%。",
     "美債10年殖利率 4.850%，日變動 -6.0 bps。",
-    "自選股強勢 COHR +11.92%；較弱 SNDK -9.98%。",
+    "自選股強勢 COHR +11.92%；較弱 SNDK -12.43%。",
     "2Y10Y 利差 +24.0 bps。"
   ],
   "risk_score": 81,
@@ -12,18 +12,18 @@
   "yesterday_top": [
     "美股主要指數平均 +2.58%，風險情緒偏多。",
     "10Y 美債殖利率 4.850%。",
-    "DXY 日變動 +0.33%。"
+    "DXY 日變動 +0.20%。"
   ],
   "today_top": [
-    "今日暫無已確認的高重要性事件；不以未來日期事件補位。"
+    "新聞｜美股AI題材若重挫拖累美元 國際股票ETF料成配置活棋 - LIFE 生活網"
   ],
   "todays_watch": [
     "利率：10Y 日變動 -6.0 bps。",
-    "美元：DXY 日變動 +0.33%。",
+    "美元：DXY 日變動 +0.20%。",
     "波動率：VIX 23.81。",
     "曲線：2Y10Y +24.0 bps。"
   ],
-  "today_date_taipei": "2026-11-28",
+  "today_date_taipei": "2026-11-30",
   "today_filter": "calendar date == Taipei today; news published date == Taipei today; future events forbidden",
-  "as_of": "2026-11-28T00:42:27.029504+00:00"
+  "as_of": "2026-11-30T06:52:16.204385+00:00"
 }

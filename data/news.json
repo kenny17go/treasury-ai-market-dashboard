@@ -1,25 +1,9 @@
 {
-  "as_of": "2026-11-28T00:37:44.245363+00:00",
+  "as_of": "2026-11-30T06:49:50.638049+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
   "items": [
-    {
-      "title": "〈美股早盤〉AI買盤回流主要指數走揚 標普500拚4月以來最佳單周表現",
-      "summary": "〈美股早盤〉AI買盤回流主要指數走揚 標普500拚4月以來最佳單周表現 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5RUTJueU1RMkg4SFN5YXNwMGlVX3hmdnFFTWlKSWpzSXQzSmphWUkyZkVwZnVtendWRWJtenoyYWR4b0wtaHdQQmswcXF1Q1U?oc=5",
-      "published": "Fri, 27 Nov 2026 15:32:52 GMT",
-      "topic": "AI / 半導體",
-      "rank": 1,
-      "importance_score": 80,
-      "related_assets": [
-        "SOX",
-        "Nasdaq",
-        "TSM / NVDA"
-      ],
-      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
-    },
     {
       "title": "亞股反彈壓抑避險需求 美國公債殖利率隨之攀升",
       "summary": "亞股反彈壓抑避險需求 美國公債殖利率隨之攀升 鉅亨網",
@@ -27,8 +11,8 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzTGRIdS1aSlJtcUgtOG9NdkVyX0lVX0dfUHpGcVJOY2R2cGVRQzdVNEpKVlI0bjhBNGF5YVVZdkFUYlN3MjV4dDl6MkE2QWs?oc=5",
       "published": "Fri, 27 Nov 2026 07:40:03 GMT",
       "topic": "Fed / 利率",
-      "rank": 2,
-      "importance_score": 72,
+      "rank": 1,
+      "importance_score": 74,
       "related_assets": [
         "UST",
         "USD",
@@ -37,52 +21,52 @@
       "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
     {
-      "title": "〈貴金屬盤後〉美PCE通膨進一步升溫 金價一度跌破3500美元",
-      "summary": "〈貴金屬盤後〉美PCE通膨進一步升溫 金價一度跌破3500美元 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkalFQbTQzSnotZWJzNlhnREM3X3lDOVVNRVE0b2dKV0VPSkxfVFZHMS02RHlidzEwOFE2dzFhdldTR2JwXzRGOHVkYw?oc=5",
-      "published": "Wed, 25 Nov 2026 22:34:38 GMT",
-      "topic": "黃金",
-      "rank": 3,
-      "importance_score": 69,
+      "title": "影音／美國升息台灣不跟？央行利率政策走自己的路 - TVBS新聞",
+      "summary": "影音／美國升息台灣不跟？央行利率政策走自己的路 TVBS新聞",
+      "source": "TVBS新聞",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UZUZKZG9qNDQ5U0Y3ZzE4WVdCREZxdnJBYnJwX2JWRGl2UWZhYktmNDk2OURHcHhoNTFnUzdnZlFVYlhMaWk1LXlsdlJJOTg?oc=5",
+      "published": "Fri, 27 Nov 2026 14:56:00 GMT",
+      "topic": "Fed / 利率",
+      "rank": 2,
+      "importance_score": 57,
       "related_assets": [
-        "Gold",
+        "UST",
+        "USD",
+        "Equity"
+      ],
+      "why_selected": "時效性高、具明確資產關聯"
+    },
+    {
+      "title": "美股AI題材若重挫拖累美元 國際股票ETF料成配置活棋 - LIFE 生活網",
+      "summary": "美股AI題材若重挫拖累美元 國際股票ETF料成配置活棋 LIFE 生活網",
+      "source": "LIFE 生活網",
+      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPS05wLVF1bDVtemFDNV9pbDY0dUpzZVpYRGNMdmg3NkhlUUIxN0VMaExKLUs3aVUtUjJFNDhnd1ZmcmZhbEx5cGJhY05EX01DTFNzUTNIaGpCUVVtV2dpcmQ2Qy1Vb014cEtOaDNxZFBXaWZqZWVlM051YnpYN1htVXVSZThreHNUZThsMDJZVFZtcjRPV1dFa0J0VkVFLTFwaTV3em9rUE91dklCSnNNOG1nTVh1SEViU0hxbHVCdkZCbTloS01ZVHdNb0tmbWFpdzZ6MGNISEhfbVQ1MmQ1eEpwekQ5alc4eGFibm4wSm1fd3prOWQwQXg4TnJRdjQ0ekRyYTc4OEx4NWVyOEZfRDF4MlpXY2R3cXBlN2dLVi1aZWdPWk5idVVtb2pxRHMxMmN6SFNpeV9FV0JPZzhFcEM3VzloODJrdGxR?oc=5",
+      "published": "Mon, 30 Nov 2026 03:06:23 GMT",
+      "topic": "AI / 半導體",
+      "rank": 3,
+      "importance_score": 46,
+      "related_assets": [
+        "SOX",
+        "Nasdaq",
+        "TSM / NVDA"
+      ],
+      "why_selected": "時效性高、具明確資產關聯"
+    },
+    {
+      "title": "主權基金擬聚60兆美元活水 首屆I20峰會鎖定美國市場 - LIFE 生活網",
+      "summary": "主權基金擬聚60兆美元活水 首屆I20峰會鎖定美國市場 LIFE 生活網",
+      "source": "LIFE 生活網",
+      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxONnladmFaeWNKSXBoZ2lUSk91MVdNMU11ckVPVE9CZ3hfZ2x5V0M0aG5ncmtCTnZJNXlmZ0lFbFV5dUc4MjFvaDVQSzlLSk5fRlJMZDNLSXVOYmMzRWVCUFNXbzhtbzBnUm1UNy05elZ0NWF4ZFdUeTBlOU1VZXFwLU14eU0yQmhLRldtTFdWZ3l5LWlzRV9Tcmk4bkNyU0FtdDVnWFV4bTE3cEhqejFfaG1PVXZySlNLdW1Vd2VJbHJNOXNjQWJXb0ZYYkExQmxpbDN6ODY0bWRIRmdBMWxQT2ZnSUVHWTM0OHlFdFBBcUs5RDRXa0dfdl9CbWxTTVlmdDY0eUtmcUZBTDZrVDFDbXkyWXlxcjViN3plUHhHVzdfYUJwSjdZM3BER09vV2xHOExiZHNmYVhlTldxZkY1WjBfUFhJSFhITHVr?oc=5",
+      "published": "Fri, 27 Nov 2026 19:51:15 GMT",
+      "topic": "全球市場",
+      "rank": 4,
+      "importance_score": 30,
+      "related_assets": [
+        "Global Equity",
         "USD",
         "UST"
       ],
-      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
-    },
-    {
-      "title": "摩根大通示警股市或迎來「非常難看的聖誕節」！伊朗戰爭、Fed緊縮、政府關門、關稅上調、晶片管制一起來",
-      "summary": "摩根大通示警股市或迎來「非常難看的聖誕節」！伊朗戰爭、Fed緊縮、政府關門、關稅上調、晶片管制一起來 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mMHBrMjl3alBCUF9uX1dHYmpqVjZQTXpGRmpCZEZWUDZDdU9VMVhCRjR3T1d1SkZQQkVLWk83Z3M3cHRiZHRCeVZ1dVRoNTg?oc=5",
-      "published": "Wed, 25 Nov 2026 15:10:03 GMT",
-      "topic": "Fed / 利率",
-      "rank": 4,
-      "importance_score": 67,
-      "related_assets": [
-        "UST",
-        "USD",
-        "Equity"
-      ],
-      "why_selected": "高品質財經來源、具明確資產關聯"
-    },
-    {
-      "title": "〈能源盤後〉胡塞武裝聲稱攻擊沙國最大煉油廠 Brent漲破94美元 供應過剩仍是油市隱憂",
-      "summary": "〈能源盤後〉胡塞武裝聲稱攻擊沙國最大煉油廠 Brent漲破94美元 供應過剩仍是油市隱憂 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Sd3NlWkNCVWJhUEZ1NHkwYXRLNHhJQklmRjFtSmxfLU05Z2QxTU9aLWozNEMxUElMR0ZNZFZoZGVJcnZSLXdOWXl2VlEtckk?oc=5",
-      "published": "Thu, 26 Nov 2026 06:57:26 GMT",
-      "topic": "能源",
-      "rank": 5,
-      "importance_score": 65,
-      "related_assets": [
-        "WTI / Brent",
-        "Inflation",
-        "Equity"
-      ],
-      "why_selected": "高品質財經來源、具明確資產關聯"
+      "why_selected": "依來源品質、時效與市場關聯排序"
     }
   ]
 }

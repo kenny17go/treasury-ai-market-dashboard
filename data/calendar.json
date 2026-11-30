@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-28T00:42:21.992977+00:00",
+  "as_of": "2026-11-30T06:51:58.247062+00:00",
   "status": "ok",
   "source": "BEA + Federal Reserve + 中央銀行（台灣） + Bank of Japan + European Central Bank + Eurostat",
   "source_mode": "Official global central banks + official statistics + market-calendar enrichment",
@@ -125,6 +125,18 @@
       "forecast": "",
       "previous": "",
       "source": "BEA"
+    },
+    {
+      "date": "2027-01-28",
+      "time": "03:00",
+      "title": "FOMC 利率決議 / 記者會",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "importance": 3,
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "source": "Federal Reserve"
     }
   ]
 }
