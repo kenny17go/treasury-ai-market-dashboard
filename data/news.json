@@ -1,22 +1,54 @@
 {
-  "as_of": "2026-11-30T19:48:22.110067+00:00",
+  "as_of": "2026-12-01T09:08:42.281635+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
   "items": [
     {
+      "title": "〈能源盤後〉油價11月重挫近兩成！中東原油出口回升抵銷戰事風險 OPEC+決策延至明年6月",
+      "summary": "〈能源盤後〉油價11月重挫近兩成！中東原油出口回升抵銷戰事風險 OPEC+決策延至明年6月 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1HcXVabmlVRjZGZHU4MW10S2E4Z1VFNklZbDRpT3ZQcTJYOFYzeXdKM3E3SmE2dGJtUC1GV2FhZmpHZ1puUFlLMHpLcw?oc=5",
+      "published": "Mon, 30 Nov 2026 20:41:58 GMT",
+      "topic": "能源",
+      "rank": 1,
+      "importance_score": 88,
+      "related_assets": [
+        "WTI / Brent",
+        "Inflation",
+        "Equity"
+      ],
+      "why_selected": "高市場影響主題、高品質財經來源、時效性高"
+    },
+    {
       "title": "〈美股早盤〉AI股反攻延續！主要指數開高 11月仍恐大幅收黑",
       "summary": "〈美股早盤〉AI股反攻延續！主要指數開高 11月仍恐大幅收黑 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMV2pfT1lWVTFiVllxdnQ2SnFSSkRCd1A5cEo5VlBUYjZLRkxJbHJUYS1HbXRZVTJYQ1NoSkYyRXZQeFVfWXNEVGRfSGZQQVE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5QbEZjTW1IVlNLZ2JFVlJDLWRUQUw0R2FVZ1ZLemJCMGhlSUhVQ3dxUjFCaTY2VDZUeUl0ajlIeWJBTXpBVmhJV2MzOA?oc=5",
       "published": "Mon, 30 Nov 2026 14:40:02 GMT",
       "topic": "AI / 半導體",
-      "rank": 1,
-      "importance_score": 75,
+      "rank": 2,
+      "importance_score": 73,
       "related_assets": [
         "SOX",
         "Nasdaq",
         "TSM / NVDA"
+      ],
+      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
+    },
+    {
+      "title": "股優於金！渣打上調全球股票評等至「超配」、降黃金至「中性」 3300大關有撐",
+      "summary": "股優於金！渣打上調全球股票評等至「超配」、降黃金至「中性」 3300大關有撐 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wWHdfM0NjdTB4SVYxMnRIcENkQk9aTFR1VVQtaTg4b3F1d1NpeVNzWUtpYXJjbEliWnVJSkxiTFZFczR6YUh3ZGtCNDFpZHc?oc=5",
+      "published": "Tue, 01 Dec 2026 05:20:04 GMT",
+      "topic": "黃金",
+      "rank": 3,
+      "importance_score": 67,
+      "related_assets": [
+        "Gold",
+        "USD",
+        "UST"
       ],
       "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
@@ -27,30 +59,14 @@
       "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQbnl3UXN2TlRXLTRJRGR5Wmd1NHdILXBvTkpNTk1fRUxzSEloVmY3VXFTRUZlbE83VXJMZUJoeDJQSjZlZkJ1SmM2Z2Q2VjloRFFuZ1F3UUhuN1pvV2pHbDNvUDRSZ0tJQ0xYSEE2Vk5zNjBXMDFnaHU1U0puQlJhVmdhQWVGVkVCWVJuQXFldXBKSE9kNjVtS1RaR3lSWDV6b3lYenhYbEtmalZ1dTN0WVVhR05jX0s2YXdlMEotZHh5TmtkNXFDNzJQODZwbi10TnVrZWYwUkVQU25iWEFxYmx5QTJYUGdoYnpNejV6N3lnU0dtTFNPbGRSUGxjOTc5a2Vlb1BycWlNbUN2aXNRSjZvaWdTU0V1WmY0amp4dzREemJieFpDX25KNmRkZkE?oc=5",
       "published": "Mon, 30 Nov 2026 08:54:07 GMT",
       "topic": "美債",
-      "rank": 2,
-      "importance_score": 58,
+      "rank": 4,
+      "importance_score": 54,
       "related_assets": [
         "UST",
         "USD",
         "Equity"
       ],
-      "why_selected": "高市場影響主題、時效性高、具明確資產關聯"
-    },
-    {
-      "title": "美股AI題材若重挫拖累美元 國際股票ETF料成配置活棋 - LIFE 生活網",
-      "summary": "美股AI題材若重挫拖累美元 國際股票ETF料成配置活棋 LIFE 生活網",
-      "source": "LIFE 生活網",
-      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPS05wLVF1bDVtemFDNV9pbDY0dUpzZVpYRGNMdmg3NkhlUUIxN0VMaExKLUs3aVUtUjJFNDhnd1ZmcmZhbEx5cGJhY05EX01DTFNzUTNIaGpCUVVtV2dpcmQ2Qy1Vb014cEtOaDNxZFBXaWZqZWVlM051YnpYN1htVXVSZThreHNUZThsMDJZVFZtcjRPV1dFa0J0VkVFLTFwaTV3em9rUE91dklCSnNNOG1nTVh1SEViU0hxbHVCdkZCbTloS01ZVHdNb0tmbWFpdzZ6MGNISEhfbVQ1MmQ1eEpwekQ5alc4eGFibm4wSm1fd3prOWQwQXg4TnJRdjQ0ekRyYTc4OEx4NWVyOEZfRDF4MlpXY2R3cXBlN2dLVi1aZWdPWk5idVVtb2pxRHMxMmN6SFNpeV9FV0JPZzhFcEM3VzloODJrdGxR?oc=5",
-      "published": "Mon, 30 Nov 2026 03:06:23 GMT",
-      "topic": "AI / 半導體",
-      "rank": 3,
-      "importance_score": 46,
-      "related_assets": [
-        "SOX",
-        "Nasdaq",
-        "TSM / NVDA"
-      ],
-      "why_selected": "時效性高、具明確資產關聯"
+      "why_selected": "高市場影響主題、具明確資產關聯"
     }
   ]
 }
