@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01T09:08:42.281635+00:00",
+  "as_of": "2026-12-01T14:53:13.347345+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
@@ -67,6 +67,22 @@
         "Equity"
       ],
       "why_selected": "高市場影響主題、具明確資產關聯"
+    },
+    {
+      "title": "AI資本支出挑戰兆美元！永豐金估台股2027EPS上看2,650元 - Yahoo股市",
+      "summary": "AI資本支出挑戰兆美元！永豐金估台股2027EPS上看2,650元 Yahoo股市",
+      "source": "Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQX1BoM1pYMWI1R0hRX2dhalI0cTAwNkVHWVM0aVhoVjhGbXpiTWptVllqdkh2bXdUSXdNb2VrYzZQdnBZWENaSTVuQnRYUHVrNzBXanlHRkwtVHAwcU5oY0I3YkhRaVVMcUlIOGVWUGd6c0FRdDNBRndpRk9jWkpfSkk5dS1xYmJHUmNva0RGU256RTBNRTRtYWV3el9WTWdJYnhWVy0zN2FHemNNOHZnYzNCXzE0cVh3bklmalJNRVRIQTRRTGk4Ukw0N28tWWVpN3FaRFFKcmwzZEc2VXNnbWlpNUs4YXhtY2ZSU0JwWjFZTC1FY1FjYlQ5dXpfanZKRklCZ3l2LWx6OW9yRzNrTTJtem5pNVNSSVBwaE1IMTFfLXphVVFWWGJwRGxlaUlRODZ6X19GWW1kRGM0QXB0MA?oc=5",
+      "published": "Tue, 01 Dec 2026 07:06:45 GMT",
+      "topic": "AI / 半導體",
+      "rank": 5,
+      "importance_score": 42,
+      "related_assets": [
+        "SOX",
+        "Nasdaq",
+        "TSM / NVDA"
+      ],
+      "why_selected": "具明確資產關聯"
     }
   ]
 }
