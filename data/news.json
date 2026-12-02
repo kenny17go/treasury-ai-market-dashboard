@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01T14:53:13.347345+00:00",
+  "as_of": "2026-12-02T07:05:30.915834+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
@@ -21,14 +21,30 @@
       "why_selected": "高市場影響主題、高品質財經來源、時效性高"
     },
     {
+      "title": "〈能源盤後〉荷姆茲海峽再傳油輪觸雷！伊朗放話不准他國出口 油價狂飆近5% Brent重返94美元",
+      "summary": "〈能源盤後〉荷姆茲海峽再傳油輪觸雷！伊朗放話不准他國出口 油價狂飆近5% Brent重返94美元 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FUF9XSTZ3dkp4MHVkN09mSjdfOHdXUkFRVjk0a1ZZeEpWSUxZLTBzeFU5YzBSWHlaSXhWN2NOenpvajZBQVhNTGNEQVJkOUU?oc=5",
+      "published": "Tue, 01 Dec 2026 21:22:09 GMT",
+      "topic": "能源",
+      "rank": 2,
+      "importance_score": 79,
+      "related_assets": [
+        "WTI / Brent",
+        "Inflation",
+        "Equity"
+      ],
+      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
+    },
+    {
       "title": "〈美股早盤〉AI股反攻延續！主要指數開高 11月仍恐大幅收黑",
       "summary": "〈美股早盤〉AI股反攻延續！主要指數開高 11月仍恐大幅收黑 鉅亨網",
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5QbEZjTW1IVlNLZ2JFVlJDLWRUQUw0R2FVZ1ZLemJCMGhlSUhVQ3dxUjFCaTY2VDZUeUl0ajlIeWJBTXpBVmhJV2MzOA?oc=5",
       "published": "Mon, 30 Nov 2026 14:40:02 GMT",
       "topic": "AI / 半導體",
-      "rank": 2,
-      "importance_score": 73,
+      "rank": 3,
+      "importance_score": 71,
       "related_assets": [
         "SOX",
         "Nasdaq",
@@ -43,46 +59,30 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wWHdfM0NjdTB4SVYxMnRIcENkQk9aTFR1VVQtaTg4b3F1d1NpeVNzWUtpYXJjbEliWnVJSkxiTFZFczR6YUh3ZGtCNDFpZHc?oc=5",
       "published": "Tue, 01 Dec 2026 05:20:04 GMT",
       "topic": "黃金",
-      "rank": 3,
-      "importance_score": 67,
+      "rank": 4,
+      "importance_score": 65,
       "related_assets": [
         "Gold",
         "USD",
         "UST"
       ],
-      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
+      "why_selected": "高品質財經來源、具明確資產關聯"
     },
     {
-      "title": "美債逼近41兆利息破兆 中國狂買黃金對沖通膨 - LIFE 生活網",
-      "summary": "美債逼近41兆利息破兆 中國狂買黃金對沖通膨 LIFE 生活網",
-      "source": "LIFE 生活網",
-      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQbnl3UXN2TlRXLTRJRGR5Wmd1NHdILXBvTkpNTk1fRUxzSEloVmY3VXFTRUZlbE83VXJMZUJoeDJQSjZlZkJ1SmM2Z2Q2VjloRFFuZ1F3UUhuN1pvV2pHbDNvUDRSZ0tJQ0xYSEE2Vk5zNjBXMDFnaHU1U0puQlJhVmdhQWVGVkVCWVJuQXFldXBKSE9kNjVtS1RaR3lSWDV6b3lYenhYbEtmalZ1dTN0WVVhR05jX0s2YXdlMEotZHh5TmtkNXFDNzJQODZwbi10TnVrZWYwUkVQU25iWEFxYmx5QTJYUGdoYnpNejV6N3lnU0dtTFNPbGRSUGxjOTc5a2Vlb1BycWlNbUN2aXNRSjZvaWdTU0V1WmY0amp4dzREemJieFpDX25KNmRkZkE?oc=5",
-      "published": "Mon, 30 Nov 2026 08:54:07 GMT",
-      "topic": "美債",
-      "rank": 4,
-      "importance_score": 54,
+      "title": "AI概念股連三日強勁反彈 美股收紅美債殖利率攀升 - 民視財經網",
+      "summary": "AI概念股連三日強勁反彈 美股收紅美債殖利率攀升 民視財經網",
+      "source": "民視財經網",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50SDVneEhEWkxHWldLUFV5ZXdtVVFHbUN1TVNrc0x4eXY0WWNhbXdZcXNxTUxuZEJYZVR6SjhCeUxURENIUEdMRndNZk9HQnlmVlBZc2M5VjZwRkpDTnlrZENuNmZhQQ?oc=5",
+      "published": "Tue, 01 Dec 2026 21:56:28 GMT",
+      "topic": "Fed / 利率",
+      "rank": 5,
+      "importance_score": 64,
       "related_assets": [
         "UST",
         "USD",
         "Equity"
       ],
       "why_selected": "高市場影響主題、具明確資產關聯"
-    },
-    {
-      "title": "AI資本支出挑戰兆美元！永豐金估台股2027EPS上看2,650元 - Yahoo股市",
-      "summary": "AI資本支出挑戰兆美元！永豐金估台股2027EPS上看2,650元 Yahoo股市",
-      "source": "Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQX1BoM1pYMWI1R0hRX2dhalI0cTAwNkVHWVM0aVhoVjhGbXpiTWptVllqdkh2bXdUSXdNb2VrYzZQdnBZWENaSTVuQnRYUHVrNzBXanlHRkwtVHAwcU5oY0I3YkhRaVVMcUlIOGVWUGd6c0FRdDNBRndpRk9jWkpfSkk5dS1xYmJHUmNva0RGU256RTBNRTRtYWV3el9WTWdJYnhWVy0zN2FHemNNOHZnYzNCXzE0cVh3bklmalJNRVRIQTRRTGk4Ukw0N28tWWVpN3FaRFFKcmwzZEc2VXNnbWlpNUs4YXhtY2ZSU0JwWjFZTC1FY1FjYlQ5dXpfanZKRklCZ3l2LWx6OW9yRzNrTTJtem5pNVNSSVBwaE1IMTFfLXphVVFWWGJwRGxlaUlRODZ6X19GWW1kRGM0QXB0MA?oc=5",
-      "published": "Tue, 01 Dec 2026 07:06:45 GMT",
-      "topic": "AI / 半導體",
-      "rank": 5,
-      "importance_score": 42,
-      "related_assets": [
-        "SOX",
-        "Nasdaq",
-        "TSM / NVDA"
-      ],
-      "why_selected": "具明確資產關聯"
     }
   ]
 }

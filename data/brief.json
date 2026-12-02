@@ -2,30 +2,30 @@
   "mode": "rules",
   "headline": "市場風險情緒：偏多",
   "bullets": [
-    "主要美股指數平均變動 +1.05%。",
+    "主要美股指數平均變動 +1.77%。",
     "美債10年殖利率 4.930%，日變動 -1.0 bps。",
-    "自選股強勢 SNDK +9.77%；較弱 MSFT -1.32%。",
+    "自選股強勢 COHR +9.55%；較弱 MSFT -2.39%。",
     "2Y10Y 利差 +19.0 bps。"
   ],
-  "risk_score": 63,
+  "risk_score": 71,
   "risk_label": "偏多",
   "yesterday_top": [
-    "美股主要指數平均 +1.05%，風險情緒偏多。",
+    "美股主要指數平均 +1.77%，風險情緒偏多。",
     "10Y 美債殖利率 4.930%。",
-    "DXY 日變動 +0.02%。"
+    "DXY 日變動 -0.03%。"
   ],
   "today_top": [
-    "新聞｜〈能源盤後〉油價11月重挫近兩成！中東原油出口回升抵銷戰事風險 OPEC+決策延至明年6月",
-    "新聞｜股優於金！渣打上調全球股票評等至「超配」、降黃金至「中性」 3300大關有撐",
-    "新聞｜AI資本支出挑戰兆美元！永豐金估台股2027EPS上看2,650元 - Yahoo股市"
+    "🇺🇸 21:30 United States｜GDP by County and Personal Income by County, 2025",
+    "新聞｜〈能源盤後〉荷姆茲海峽再傳油輪觸雷！伊朗放話不准他國出口 油價狂飆近5% Brent重返94美元",
+    "新聞｜AI概念股連三日強勁反彈 美股收紅美債殖利率攀升 - 民視財經網"
   ],
   "todays_watch": [
     "利率：10Y 日變動 -1.0 bps。",
-    "美元：DXY 日變動 +0.02%。",
-    "波動率：VIX 20.91。",
+    "美元：DXY 日變動 -0.03%。",
+    "波動率：VIX 19.26。",
     "曲線：2Y10Y +19.0 bps。"
   ],
-  "today_date_taipei": "2026-12-01",
+  "today_date_taipei": "2026-12-02",
   "today_filter": "calendar date == Taipei today; news published date == Taipei today; future events forbidden",
-  "as_of": "2026-12-01T14:56:05.353381+00:00"
+  "as_of": "2026-12-02T07:07:33.318357+00:00"
 }
