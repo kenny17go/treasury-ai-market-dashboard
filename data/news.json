@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-04T15:39:43.797853+00:00",
+  "as_of": "2026-12-04T22:50:06.006689+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
@@ -21,14 +21,14 @@
       "why_selected": "高市場影響主題、高品質財經來源、時效性高"
     },
     {
-      "title": "10年期美債殖利率重返5% 美股照樣走揚",
-      "summary": "10年期美債殖利率重返5% 美股照樣走揚 鉅亨網",
+      "title": "〈貴金屬盤後〉非農意外減少6000人！黃金逆轉收高 美元與殖利率回落助攻反彈",
+      "summary": "〈貴金屬盤後〉非農意外減少6000人！黃金逆轉收高 美元與殖利率回落助攻反彈 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFTm5IN2xwX3dsZlplZmVhZ3NRQlF5WUNocFN4NUxsY3pYS2dtdDB4Ylo3Wm5sM09QbmJZVGZBQ3p4ejVBYl9SWDJKR0hMdlk?oc=5",
-      "published": "Wed, 02 Dec 2026 05:30:05 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBEYXhPb3dTWVgzM0xxT1dHVTBQcnh1bDh0VnQ1RVRMM2VOT1VDaXhWU2tDcmJBdllUS2I1bEoxZDFoNUlQb1EwRTlPbkhDM0U?oc=5",
+      "published": "Fri, 04 Dec 2026 22:12:18 GMT",
       "topic": "Fed / 利率",
       "rank": 2,
-      "importance_score": 90,
+      "importance_score": 91,
       "related_assets": [
         "UST",
         "USD",
@@ -69,14 +69,14 @@
       "why_selected": "高品質財經來源、具明確資產關聯"
     },
     {
-      "title": "〈能源盤後〉荷姆茲海峽再傳油輪觸雷！伊朗放話不准他國出口 油價狂飆近5% Brent重返94美元",
-      "summary": "〈能源盤後〉荷姆茲海峽再傳油輪觸雷！伊朗放話不准他國出口 油價狂飆近5% Brent重返94美元 鉅亨網",
+      "title": "〈能源盤後〉油價連挫兩日！美庫存增加、產量創高 2027年恐爆每日300萬桶供應過剩",
+      "summary": "〈能源盤後〉油價連挫兩日！美庫存增加、產量創高 2027年恐爆每日300萬桶供應過剩 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FUF9XSTZ3dkp4MHVkN09mSjdfOHdXUkFRVjk0a1ZZeEpWSUxZLTBzeFU5YzBSWHlaSXhWN2NOenpvajZBQVhNTGNEQVJkOUU?oc=5",
-      "published": "Tue, 01 Dec 2026 21:22:09 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LNVNKYXRWUXdyeC1UaV80RGRVb1FzMmpCSWFGMW03MkJUZ2hMZTB2RUFIbjROZ0dmVm5zSmpJMXN2MVQ2WGhFZXhkanZCTGc?oc=5",
+      "published": "Fri, 04 Dec 2026 22:01:01 GMT",
       "topic": "能源",
       "rank": 5,
-      "importance_score": 73,
+      "importance_score": 65,
       "related_assets": [
         "WTI / Brent",
         "Inflation",
