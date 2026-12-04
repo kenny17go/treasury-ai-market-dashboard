@@ -1,18 +1,18 @@
 {
-  "as_of": "2026-12-04T06:59:18.965417+00:00",
+  "as_of": "2026-12-04T13:26:54.790993+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
   "items": [
     {
-      "title": "10年期美債殖利率重返5% 美股照樣走揚",
-      "summary": "10年期美債殖利率重返5% 美股照樣走揚 鉅亨網",
+      "title": "美債殖利率與油價同步漲、美股卻沒跌 這次為何反成美國經濟好消息？",
+      "summary": "美債殖利率與油價同步漲、美股卻沒跌 這次為何反成美國經濟好消息？ 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFTm5IN2xwX3dsZlplZmVhZ3NRQlF5WUNocFN4NUxsY3pYS2dtdDB4Ylo3Wm5sM09QbmJZVGZBQ3p4ejVBYl9SWDJKR0hMdlk?oc=5",
-      "published": "Wed, 02 Dec 2026 05:30:05 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5QT2pyTXJJSTdSQ3dGb3ktMjJRSFBrVVAzbzdtR1RNbThrRXdSTFNkS2xiaklwa0NNRVlWVnp4bXcyclpXUGZoZmpzRUlkajQ?oc=5",
+      "published": "Wed, 02 Dec 2026 17:33:20 GMT",
       "topic": "Fed / 利率",
       "rank": 1,
-      "importance_score": 92,
+      "importance_score": 96,
       "related_assets": [
         "UST",
         "USD",
@@ -21,14 +21,14 @@
       "why_selected": "高市場影響主題、高品質財經來源、時效性高"
     },
     {
-      "title": "〈貴金屬盤後〉Fed升息預期打壓 黃金11月跌逾6%月線連三黑",
-      "summary": "〈貴金屬盤後〉Fed升息預期打壓 黃金11月跌逾6%月線連三黑 鉅亨網",
+      "title": "10年期美債殖利率重返5% 美股照樣走揚",
+      "summary": "10年期美債殖利率重返5% 美股照樣走揚 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByQXlCTGtUUWxDcVg5QUdKWmlXWTJJaGxRS3BNYzEwR3kzMlpaSE9GY3RfdTdrSzEyRF9qczJlVmFwNzVOMy02ekVJUEhETnM?oc=5",
-      "published": "Tue, 01 Dec 2026 08:41:54 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFTm5IN2xwX3dsZlplZmVhZ3NRQlF5WUNocFN4NUxsY3pYS2dtdDB4Ylo3Wm5sM09QbmJZVGZBQ3p4ejVBYl9SWDJKR0hMdlk?oc=5",
+      "published": "Wed, 02 Dec 2026 05:30:05 GMT",
       "topic": "Fed / 利率",
       "rank": 2,
-      "importance_score": 85,
+      "importance_score": 90,
       "related_assets": [
         "UST",
         "USD",
@@ -69,18 +69,18 @@
       "why_selected": "高品質財經來源、具明確資產關聯"
     },
     {
-      "title": "〈美股早盤〉AI買氣回來了！輝達跳漲助攻 主要指數開高",
-      "summary": "〈美股早盤〉AI買氣回來了！輝達跳漲助攻 主要指數開高 鉅亨網",
+      "title": "〈能源盤後〉荷姆茲海峽再傳油輪觸雷！伊朗放話不准他國出口 油價狂飆近5% Brent重返94美元",
+      "summary": "〈能源盤後〉荷姆茲海峽再傳油輪觸雷！伊朗放話不准他國出口 油價狂飆近5% Brent重返94美元 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8tTmgydEJXa1NiTnplX2NXT0t6Z0FCaUNIdEtwNDRUYVN4SjNzZzhhZkI1elZuUHJxa2NnbE5WQ0lQazQzbGZaOVFFTS11amc?oc=5",
-      "published": "Tue, 01 Dec 2026 14:44:23 GMT",
-      "topic": "AI / 半導體",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FUF9XSTZ3dkp4MHVkN09mSjdfOHdXUkFRVjk0a1ZZeEpWSUxZLTBzeFU5YzBSWHlaSXhWN2NOenpvajZBQVhNTGNEQVJkOUU?oc=5",
+      "published": "Tue, 01 Dec 2026 21:22:09 GMT",
+      "topic": "能源",
       "rank": 5,
-      "importance_score": 67,
+      "importance_score": 73,
       "related_assets": [
-        "SOX",
-        "Nasdaq",
-        "TSM / NVDA"
+        "WTI / Brent",
+        "Inflation",
+        "Equity"
       ],
       "why_selected": "高品質財經來源、具明確資產關聯"
     }
