@@ -1,18 +1,18 @@
 {
-  "as_of": "2026-12-04T00:10:29.404755+00:00",
+  "as_of": "2026-12-04T06:59:18.965417+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
   "items": [
     {
-      "title": "美債殖利率與油價同步漲、美股卻沒跌 這次為何反成美國經濟好消息？",
-      "summary": "美債殖利率與油價同步漲、美股卻沒跌 這次為何反成美國經濟好消息？ 鉅亨網",
+      "title": "10年期美債殖利率重返5% 美股照樣走揚",
+      "summary": "10年期美債殖利率重返5% 美股照樣走揚 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5QT2pyTXJJSTdSQ3dGb3ktMjJRSFBrVVAzbzdtR1RNbThrRXdSTFNkS2xiaklwa0NNRVlWVnp4bXcyclpXUGZoZmpzRUlkajQ?oc=5",
-      "published": "Wed, 02 Dec 2026 17:33:20 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFTm5IN2xwX3dsZlplZmVhZ3NRQlF5WUNocFN4NUxsY3pYS2dtdDB4Ylo3Wm5sM09QbmJZVGZBQ3p4ejVBYl9SWDJKR0hMdlk?oc=5",
+      "published": "Wed, 02 Dec 2026 05:30:05 GMT",
       "topic": "Fed / 利率",
       "rank": 1,
-      "importance_score": 96,
+      "importance_score": 92,
       "related_assets": [
         "UST",
         "USD",
@@ -21,20 +21,36 @@
       "why_selected": "高市場影響主題、高品質財經來源、時效性高"
     },
     {
-      "title": "10年期美債殖利率重返5% 美股照樣走揚",
-      "summary": "10年期美債殖利率重返5% 美股照樣走揚 鉅亨網",
+      "title": "〈貴金屬盤後〉Fed升息預期打壓 黃金11月跌逾6%月線連三黑",
+      "summary": "〈貴金屬盤後〉Fed升息預期打壓 黃金11月跌逾6%月線連三黑 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFTm5IN2xwX3dsZlplZmVhZ3NRQlF5WUNocFN4NUxsY3pYS2dtdDB4Ylo3Wm5sM09QbmJZVGZBQ3p4ejVBYl9SWDJKR0hMdlk?oc=5",
-      "published": "Wed, 02 Dec 2026 05:30:05 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByQXlCTGtUUWxDcVg5QUdKWmlXWTJJaGxRS3BNYzEwR3kzMlpaSE9GY3RfdTdrSzEyRF9qczJlVmFwNzVOMy02ekVJUEhETnM?oc=5",
+      "published": "Tue, 01 Dec 2026 08:41:54 GMT",
       "topic": "Fed / 利率",
       "rank": 2,
-      "importance_score": 90,
+      "importance_score": 85,
       "related_assets": [
         "UST",
         "USD",
         "Equity"
       ],
       "why_selected": "高市場影響主題、高品質財經來源、時效性高"
+    },
+    {
+      "title": "〈能源盤後〉美原油庫存激增、產量連六周創高！中東戰火難敵供應過剩憂慮 油價挫逾2%",
+      "summary": "〈能源盤後〉美原油庫存激增、產量連六周創高！中東戰火難敵供應過剩憂慮 油價挫逾2% 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xLXB6aUxRTEZVbTZKRzhBNE9RWTBmdVh0bFE4MnM2UUhSTzlxT25EczIzV0Nvc0twcE9udFVSWUlHSjJxVTh0a3d6ODlneHM?oc=5",
+      "published": "Thu, 03 Dec 2026 21:40:24 GMT",
+      "topic": "能源",
+      "rank": 3,
+      "importance_score": 77,
+      "related_assets": [
+        "WTI / Brent",
+        "Inflation",
+        "Equity"
+      ],
+      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
     {
       "title": "AI是真金或泡沫？富達展望2027：台韓半導體續擴產 中國轉向先進、製造「雙軌」並進",
@@ -43,24 +59,8 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE00MVVTeXJndHcydDNkZ01SRTNTNmQ1dVZQTV9IWFQ2WDdXM2pDZ1Q2MW03R0YydGtVVnNsbGlidzF6am9VcTBkRG1nTTVVSUE?oc=5",
       "published": "Wed, 02 Dec 2026 11:34:11 GMT",
       "topic": "AI / 半導體",
-      "rank": 3,
-      "importance_score": 77,
-      "related_assets": [
-        "SOX",
-        "Nasdaq",
-        "TSM / NVDA"
-      ],
-      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
-    },
-    {
-      "title": "〈美股早盤〉AI買氣回來了！輝達跳漲助攻 主要指數開高",
-      "summary": "〈美股早盤〉AI買氣回來了！輝達跳漲助攻 主要指數開高 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8tTmgydEJXa1NiTnplX2NXT0t6Z0FCaUNIdEtwNDRUYVN4SjNzZzhhZkI1elZuUHJxa2NnbE5WQ0lQazQzbGZaOVFFTS11amc?oc=5",
-      "published": "Tue, 01 Dec 2026 14:44:23 GMT",
-      "topic": "AI / 半導體",
       "rank": 4,
-      "importance_score": 69,
+      "importance_score": 75,
       "related_assets": [
         "SOX",
         "Nasdaq",
@@ -69,18 +69,18 @@
       "why_selected": "高品質財經來源、具明確資產關聯"
     },
     {
-      "title": "〈能源盤後〉荷姆茲海峽油輪再遭水雷攻擊！原油連漲兩日 唯美庫存暴增330萬桶",
-      "summary": "〈能源盤後〉荷姆茲海峽油輪再遭水雷攻擊！原油連漲兩日 唯美庫存暴增330萬桶 鉅亨網",
+      "title": "〈美股早盤〉AI買氣回來了！輝達跳漲助攻 主要指數開高",
+      "summary": "〈美股早盤〉AI買氣回來了！輝達跳漲助攻 主要指數開高 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1adXJTcElKU1ZsOUY5WlZQRGF2Q2lSRWQ3d29EZ2JMNERENklEQ3dZTlpSbTFoWjJwT1dDZkFGUVJJUWFhQXFYMUtRdFY0NEk?oc=5",
-      "published": "Wed, 02 Dec 2026 21:39:52 GMT",
-      "topic": "能源",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8tTmgydEJXa1NiTnplX2NXT0t6Z0FCaUNIdEtwNDRUYVN4SjNzZzhhZkI1elZuUHJxa2NnbE5WQ0lQazQzbGZaOVFFTS11amc?oc=5",
+      "published": "Tue, 01 Dec 2026 14:44:23 GMT",
+      "topic": "AI / 半導體",
       "rank": 5,
-      "importance_score": 65,
+      "importance_score": 67,
       "related_assets": [
-        "WTI / Brent",
-        "Inflation",
-        "Equity"
+        "SOX",
+        "Nasdaq",
+        "TSM / NVDA"
       ],
       "why_selected": "高品質財經來源、具明確資產關聯"
     }
