@@ -1,29 +1,29 @@
 {
   "mode": "rules",
-  "headline": "市場風險情緒：偏多",
+  "headline": "市場風險情緒：偏空",
   "bullets": [
-    "主要美股指數平均變動 +1.05%。",
+    "主要美股指數平均變動 -2.57%。",
     "美債10年殖利率 5.080%，日變動 +1.0 bps。",
-    "自選股強勢 SNDK +12.32%；較弱 META -2.91%。",
+    "自選股強勢 SWKS +3.01%；較弱 COHR -10.38%。",
     "2Y10Y 利差 +22.0 bps。"
   ],
-  "risk_score": 63,
-  "risk_label": "偏多",
+  "risk_score": 19,
+  "risk_label": "偏空",
   "yesterday_top": [
-    "美股主要指數平均 +1.05%，風險情緒偏多。",
+    "美股主要指數平均 -2.57%，風險情緒偏空。",
     "10Y 美債殖利率 5.080%。",
-    "DXY 日變動 +0.16%。"
+    "DXY 日變動 -0.14%。"
   ],
   "today_top": [
     "新聞｜〈能源盤後〉美原油庫存激增、產量連六周創高！中東戰火難敵供應過剩憂慮 油價挫逾2%"
   ],
   "todays_watch": [
     "利率：10Y 日變動 +1.0 bps。",
-    "美元：DXY 日變動 +0.16%。",
-    "波動率：VIX 20.06。",
+    "美元：DXY 日變動 -0.14%。",
+    "波動率：VIX 21.08。",
     "曲線：2Y10Y +22.0 bps。"
   ],
   "today_date_taipei": "2026-12-04",
   "today_filter": "calendar date == Taipei today; news published date == Taipei today; future events forbidden",
-  "as_of": "2026-12-04T13:28:42.771806+00:00"
+  "as_of": "2026-12-04T15:41:58.050661+00:00"
 }
