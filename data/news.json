@@ -1,25 +1,9 @@
 {
-  "as_of": "2026-12-05T03:55:50.551480+00:00",
+  "as_of": "2026-12-07T06:49:03.579684+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
   "items": [
-    {
-      "title": "美債殖利率與油價同步漲、美股卻沒跌 這次為何反成美國經濟好消息？",
-      "summary": "美債殖利率與油價同步漲、美股卻沒跌 這次為何反成美國經濟好消息？ 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5QT2pyTXJJSTdSQ3dGb3ktMjJRSFBrVVAzbzdtR1RNbThrRXdSTFNkS2xiaklwa0NNRVlWVnp4bXcyclpXUGZoZmpzRUlkajQ?oc=5",
-      "published": "Wed, 02 Dec 2026 17:33:20 GMT",
-      "topic": "Fed / 利率",
-      "rank": 1,
-      "importance_score": 96,
-      "related_assets": [
-        "UST",
-        "USD",
-        "Equity"
-      ],
-      "why_selected": "高市場影響主題、高品質財經來源、時效性高"
-    },
     {
       "title": "〈貴金屬盤後〉非農意外減少6000人！黃金逆轉收高 美元與殖利率回落助攻反彈",
       "summary": "〈貴金屬盤後〉非農意外減少6000人！黃金逆轉收高 美元與殖利率回落助攻反彈 鉅亨網",
@@ -27,8 +11,8 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBEYXhPb3dTWVgzM0xxT1dHVTBQcnh1bDh0VnQ1RVRMM2VOT1VDaXhWU2tDcmJBdllUS2I1bEoxZDFoNUlQb1EwRTlPbkhDM0U?oc=5",
       "published": "Fri, 04 Dec 2026 22:12:18 GMT",
       "topic": "Fed / 利率",
-      "rank": 2,
-      "importance_score": 91,
+      "rank": 1,
+      "importance_score": 93,
       "related_assets": [
         "UST",
         "USD",
@@ -37,14 +21,14 @@
       "why_selected": "高市場影響主題、高品質財經來源、時效性高"
     },
     {
-      "title": "〈能源盤後〉美原油庫存激增、產量連六周創高！中東戰火難敵供應過剩憂慮 油價挫逾2%",
-      "summary": "〈能源盤後〉美原油庫存激增、產量連六周創高！中東戰火難敵供應過剩憂慮 油價挫逾2% 鉅亨網",
+      "title": "加拿大學者預言2027年大宗商品大行情！黃金、白銀、原油首季有望同步飆漲",
+      "summary": "加拿大學者預言2027年大宗商品大行情！黃金、白銀、原油首季有望同步飆漲 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xLXB6aUxRTEZVbTZKRzhBNE9RWTBmdVh0bFE4MnM2UUhSTzlxT25EczIzV0Nvc0twcE9udFVSWUlHSjJxVTh0a3d6ODlneHM?oc=5",
-      "published": "Thu, 03 Dec 2026 21:40:24 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BaWx3SjYtUlpXeEI2ZDMwT2lMZlJXZFhoSHI1X2hlTXQ3aTlWdGd0RnZ1MWh4TDNJaGpudVY4RTJrYXg1VzhMTE5qVGcxYkU?oc=5",
+      "published": "Sun, 06 Dec 2026 11:10:02 GMT",
       "topic": "能源",
-      "rank": 3,
-      "importance_score": 77,
+      "rank": 2,
+      "importance_score": 78,
       "related_assets": [
         "WTI / Brent",
         "Inflation",
@@ -53,36 +37,52 @@
       "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
     {
-      "title": "AI是真金或泡沫？富達展望2027：台韓半導體續擴產 中國轉向先進、製造「雙軌」並進",
-      "summary": "AI是真金或泡沫？富達展望2027：台韓半導體續擴產 中國轉向先進、製造「雙軌」並進 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE00MVVTeXJndHcydDNkZ01SRTNTNmQ1dVZQTV9IWFQ2WDdXM2pDZ1Q2MW03R0YydGtVVnNsbGlidzF6am9VcTBkRG1nTTVVSUE?oc=5",
-      "published": "Wed, 02 Dec 2026 11:34:11 GMT",
-      "topic": "AI / 半導體",
-      "rank": 4,
-      "importance_score": 75,
-      "related_assets": [
-        "SOX",
-        "Nasdaq",
-        "TSM / NVDA"
-      ],
-      "why_selected": "高品質財經來源、具明確資產關聯"
-    },
-    {
       "title": "〈能源盤後〉油價連挫兩日！美庫存增加、產量創高 2027年恐爆每日300萬桶供應過剩",
       "summary": "〈能源盤後〉油價連挫兩日！美庫存增加、產量創高 2027年恐爆每日300萬桶供應過剩 鉅亨網",
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LNVNKYXRWUXdyeC1UaV80RGRVb1FzMmpCSWFGMW03MkJUZ2hMZTB2RUFIbjROZ0dmVm5zSmpJMXN2MVQ2WGhFZXhkanZCTGc?oc=5",
       "published": "Fri, 04 Dec 2026 22:01:01 GMT",
       "topic": "能源",
-      "rank": 5,
-      "importance_score": 65,
+      "rank": 3,
+      "importance_score": 69,
       "related_assets": [
         "WTI / Brent",
         "Inflation",
         "Equity"
       ],
+      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
+    },
+    {
+      "title": "避險基金砍倉美股至低點！高盛： 只差市場波動趨穩 若翻多回補將成反彈重要增量資金",
+      "summary": "避險基金砍倉美股至低點！高盛： 只差市場波動趨穩 若翻多回補將成反彈重要增量資金 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53YzlRaGpZLWtINDJ6LUVqNEVOeFczYUJVcTZRcWVMYmRGNFFiNTFHQUpCMG1LV0o3bGR0bUNtR0xiVFE0ZXZoUUxKR3VZRjQ?oc=5",
+      "published": "Fri, 04 Dec 2026 07:20:03 GMT",
+      "topic": "美股",
+      "rank": 4,
+      "importance_score": 60,
+      "related_assets": [
+        "S&P 500",
+        "Nasdaq",
+        "UST"
+      ],
       "why_selected": "高品質財經來源、具明確資產關聯"
+    },
+    {
+      "title": "亞洲晶片出口翻倍爆發 美債殖利率破5%震盪全球市場 - LIFE 生活網",
+      "summary": "亞洲晶片出口翻倍爆發 美債殖利率破5%震盪全球市場 LIFE 生活網",
+      "source": "LIFE 生活網",
+      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPNnZFZEozRmtOWGVBdjNBOFZNbUFiME5PRFdzemdUd3VIOG50bzM4LVBSLXlHN1JSY3NoUjBQVGlaMnJsWnI4cjBvckVDSnhSV1VMWVBQSzJuZGVpd2pRSnYycC1tU3cwQmxBUjBfSVVMdlh0TUhqVTNrSE9YbF9ZVXJiZjB5Q3lGOVltdTZTbGFEejlGOUNCODFKNURGZGE2VTdtRDI1bjZsRENzUWhxRlBicGtZOTdZNWZIdjF5ZE5GSlNuZndpSkwwVDJ6eVo0YU5tWmlBOGw3ZjRrNjFfcGlLNFAtT2oxVnNDdlZlUTJMY3BUaHhMTWZCbjNwY0pEQUhEMHNnQTFLSUtZdmpha1FkZG5vUUNPUUg0YTdyQjdtNzlObWZJX3ZYdVU0Nm0yNmdLZUxrcEhDc0xEa0RRaDlDZlhqYUFUbmNHeUphQnRUUQ?oc=5",
+      "published": "Mon, 07 Dec 2026 01:56:25 GMT",
+      "topic": "Fed / 利率",
+      "rank": 5,
+      "importance_score": 54,
+      "related_assets": [
+        "UST",
+        "USD",
+        "Equity"
+      ],
+      "why_selected": "高市場影響主題、具明確資產關聯"
     }
   ]
 }
