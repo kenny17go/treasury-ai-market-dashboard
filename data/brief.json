@@ -2,28 +2,28 @@
   "mode": "rules",
   "headline": "市場風險情緒：偏空",
   "bullets": [
-    "主要美股指數平均變動 -2.75%。",
+    "主要美股指數平均變動 -1.88%。",
     "美債10年殖利率 5.080%，日變動 +1.0 bps。",
-    "自選股強勢 SNDK +1.36%；較弱 ARM -10.21%。",
+    "自選股強勢 META +4.14%；較弱 SNDK -11.40%。",
     "2Y10Y 利差 +22.0 bps。"
   ],
-  "risk_score": 17,
+  "risk_score": 27,
   "risk_label": "偏空",
   "yesterday_top": [
-    "美股主要指數平均 -2.75%，風險情緒偏空。",
+    "美股主要指數平均 -1.88%，風險情緒偏空。",
     "10Y 美債殖利率 5.080%。",
-    "DXY 日變動 +0.04%。"
+    "DXY 日變動 -0.24%。"
   ],
   "today_top": [
-    "新聞｜亞洲晶片出口翻倍爆發 美債殖利率破5%震盪全球市場 - LIFE 生活網"
+    "🇺🇸 21:30 United States｜U.S. International Trade in Goods and Services, October 2026"
   ],
   "todays_watch": [
     "利率：10Y 日變動 +1.0 bps。",
-    "美元：DXY 日變動 +0.04%。",
-    "波動率：VIX 21.67。",
+    "美元：DXY 日變動 -0.24%。",
+    "波動率：VIX 23.85。",
     "曲線：2Y10Y +22.0 bps。"
   ],
-  "today_date_taipei": "2026-12-07",
+  "today_date_taipei": "2026-12-08",
   "today_filter": "calendar date == Taipei today; news published date == Taipei today; future events forbidden",
-  "as_of": "2026-12-07T06:51:52.427055+00:00"
+  "as_of": "2026-12-07T20:21:21.694199+00:00"
 }

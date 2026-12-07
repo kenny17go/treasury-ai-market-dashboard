@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-07T06:49:03.579684+00:00",
+  "as_of": "2026-12-07T20:18:48.435484+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
@@ -53,36 +53,36 @@
       "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
     {
-      "title": "避險基金砍倉美股至低點！高盛： 只差市場波動趨穩 若翻多回補將成反彈重要增量資金",
-      "summary": "避險基金砍倉美股至低點！高盛： 只差市場波動趨穩 若翻多回補將成反彈重要增量資金 鉅亨網",
+      "title": "黃仁勳聽證會牽動市場神經 固收ETF吸金逾百億美元 台股外資首見10周來淨買超",
+      "summary": "黃仁勳聽證會牽動市場神經 固收ETF吸金逾百億美元 台股外資首見10周來淨買超 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53YzlRaGpZLWtINDJ6LUVqNEVOeFczYUJVcTZRcWVMYmRGNFFiNTFHQUpCMG1LV0o3bGR0bUNtR0xiVFE0ZXZoUUxKR3VZRjQ?oc=5",
-      "published": "Fri, 04 Dec 2026 07:20:03 GMT",
-      "topic": "美股",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5QVmlpVG5maERzLUF2Z1d5QTlrTWhVNWxST3plSnRZeDZiaG9VOXZDSmRUVUFfNlBOLXFQTjBLMnVmWWVvMWU1T0NyeGdMb28?oc=5",
+      "published": "Mon, 07 Dec 2026 08:38:47 GMT",
+      "topic": "台灣",
       "rank": 4,
-      "importance_score": 60,
+      "importance_score": 64,
       "related_assets": [
-        "S&P 500",
-        "Nasdaq",
-        "UST"
+        "TAIEX",
+        "TWD",
+        "TSM"
       ],
       "why_selected": "高品質財經來源、具明確資產關聯"
     },
     {
-      "title": "亞洲晶片出口翻倍爆發 美債殖利率破5%震盪全球市場 - LIFE 生活網",
-      "summary": "亞洲晶片出口翻倍爆發 美債殖利率破5%震盪全球市場 LIFE 生活網",
-      "source": "LIFE 生活網",
-      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPNnZFZEozRmtOWGVBdjNBOFZNbUFiME5PRFdzemdUd3VIOG50bzM4LVBSLXlHN1JSY3NoUjBQVGlaMnJsWnI4cjBvckVDSnhSV1VMWVBQSzJuZGVpd2pRSnYycC1tU3cwQmxBUjBfSVVMdlh0TUhqVTNrSE9YbF9ZVXJiZjB5Q3lGOVltdTZTbGFEejlGOUNCODFKNURGZGE2VTdtRDI1bjZsRENzUWhxRlBicGtZOTdZNWZIdjF5ZE5GSlNuZndpSkwwVDJ6eVo0YU5tWmlBOGw3ZjRrNjFfcGlLNFAtT2oxVnNDdlZlUTJMY3BUaHhMTWZCbjNwY0pEQUhEMHNnQTFLSUtZdmpha1FkZG5vUUNPUUg0YTdyQjdtNzlObWZJX3ZYdVU0Nm0yNmdLZUxrcEhDc0xEa0RRaDlDZlhqYUFUbmNHeUphQnRUUQ?oc=5",
-      "published": "Mon, 07 Dec 2026 01:56:25 GMT",
-      "topic": "Fed / 利率",
+      "title": "波場TRON行業周報：AI量子威脅BTC跌至$4萬 詳解連接鏈上下數據的AI網路Data Network",
+      "summary": "波場TRON行業周報：AI量子威脅BTC跌至$4萬 詳解連接鏈上下數據的AI網路Data Network 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1EM2RtYnRXYUQ2WlBuRW1IZ0EzU2lZR1dQNHNnTjYtMENTX2E2UDg1MHVWczFxbUZ4VkljalEwU0p0Sl9GaEhtUVRQRGVVUGs?oc=5",
+      "published": "Mon, 07 Dec 2026 06:30:11 GMT",
+      "topic": "AI / 半導體",
       "rank": 5,
-      "importance_score": 54,
+      "importance_score": 62,
       "related_assets": [
-        "UST",
-        "USD",
-        "Equity"
+        "SOX",
+        "Nasdaq",
+        "TSM / NVDA"
       ],
-      "why_selected": "高市場影響主題、具明確資產關聯"
+      "why_selected": "高品質財經來源、具明確資產關聯"
     }
   ]
 }
