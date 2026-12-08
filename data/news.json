@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-08T06:48:02.094477+00:00",
+  "as_of": "2026-12-08T10:10:20.953469+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
@@ -8,7 +8,7 @@
       "title": "罕見！美債、美元、黃金齊跌 國際油價連三黑 市場進入全面防守模式",
       "summary": "罕見！美債、美元、黃金齊跌 國際油價連三黑 市場進入全面防守模式 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE93WUVpQVUtbmRFOXVsdEJTazRuN2hUb19XZFdBMkVkeEhhMjkzMGpqV0JxV2FqMDJtWVVCZ3diTzhTWld3UGVWZUtXWQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IR1NMX3Aza21fZURYcS1JZzI4WGNIYTAwUnIxcENYQm90ajJnelNZbkRLMUhBVFpxTFFsRFdodks3Y1R4V19ZczNYY0gta28?oc=5",
       "published": "Tue, 08 Dec 2026 04:00:48 GMT",
       "topic": "美債",
       "rank": 1,
