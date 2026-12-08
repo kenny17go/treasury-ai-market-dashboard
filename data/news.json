@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-08T10:10:20.953469+00:00",
+  "as_of": "2026-12-08T19:10:05.621474+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
@@ -21,14 +21,30 @@
       "why_selected": "高市場影響主題、高品質財經來源、時效性高"
     },
     {
+      "title": "AI風暴疊加利率轉向：23H美股、黃金與比特幣迎來關鍵周",
+      "summary": "AI風暴疊加利率轉向：23H美股、黃金與比特幣迎來關鍵周 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xNDY1d3R6OGptYmUxMVYyYnNlVWNjemYxTGx2S0JUZExOY01rVGNoN3ROYTVsVkoxS2pXeHAtdWRvY3BHUWdzTUMxUF8yeDg?oc=5",
+      "published": "Tue, 08 Dec 2026 07:01:13 GMT",
+      "topic": "Fed / 利率",
+      "rank": 2,
+      "importance_score": 86,
+      "related_assets": [
+        "UST",
+        "USD",
+        "Equity"
+      ],
+      "why_selected": "高市場影響主題、高品質財經來源、時效性高"
+    },
+    {
       "title": "〈能源盤後〉油價連跌3天！Brent失守90美元、WTI跌近2% 中東遇襲仍難敵供應過剩",
       "summary": "〈能源盤後〉油價連跌3天！Brent失守90美元、WTI跌近2% 中東遇襲仍難敵供應過剩 鉅亨網",
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE54dW5maVJnZHlabjdHQl9VWGh1WkgweGdoakJURk5oenh2Qlh5WjlkVTFhaHkzeVdNRnNvSFVoSzZIZDZwZFJub0laRTZyRk0?oc=5",
       "published": "Mon, 07 Dec 2026 21:29:26 GMT",
       "topic": "能源",
-      "rank": 2,
-      "importance_score": 87,
+      "rank": 3,
+      "importance_score": 85,
       "related_assets": [
         "WTI / Brent",
         "Inflation",
@@ -43,30 +59,14 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UMEdoRkxVVk83MzdWRGRnZmlLdHp5ZFBOM3dlTnM1Y0VUQkpLQ2xiYjg5SXd2c2dWdl9Wc251MExXc0xXRUZ2WU1WOVF3SE0?oc=5",
       "published": "Tue, 08 Dec 2026 00:31:25 GMT",
       "topic": "Fed / 利率",
-      "rank": 3,
-      "importance_score": 83,
-      "related_assets": [
-        "UST",
-        "USD",
-        "Equity"
-      ],
-      "why_selected": "高市場影響主題、高品質財經來源、時效性高"
-    },
-    {
-      "title": "〈貴金屬盤後〉金價自逾兩周高點回落 投資人獲利了結並等待Fed利率決策",
-      "summary": "〈貴金屬盤後〉金價自逾兩周高點回落 投資人獲利了結並等待Fed利率決策 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Ndmh0UWNNazg4WGdMRF8yYkFnbFNIR25TS3RrNnNQZ2Y3TU5UdDJqV0VOY0YxRmpLYXcwY3p4NFZMMmRhMjZyY3h5aw?oc=5",
-      "published": "Mon, 07 Dec 2026 22:53:45 GMT",
-      "topic": "Fed / 利率",
       "rank": 4,
-      "importance_score": 74,
+      "importance_score": 81,
       "related_assets": [
         "UST",
         "USD",
         "Equity"
       ],
-      "why_selected": "高品質財經來源、具明確資產關聯"
+      "why_selected": "高市場影響主題、高品質財經來源、具明確資產關聯"
     },
     {
       "title": "加拿大學者預言2027年大宗商品大行情！黃金、白銀、原油首季有望同步飆漲",
