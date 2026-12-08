@@ -13,5 +13,7 @@
     "oi_net_contracts": -96978,
     "trade_long_contracts": 84175,
     "trade_short_contracts": 77544
-  }
+  },
+  "fallback_at": "2026-12-08T06:50:30.698370+00:00",
+  "fallback_reason": "latest source unavailable; preserving last good data"
 }

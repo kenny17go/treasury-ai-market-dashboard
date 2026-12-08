@@ -1,18 +1,18 @@
 {
-  "as_of": "2026-12-07T20:18:48.435484+00:00",
+  "as_of": "2026-12-08T06:48:02.094477+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
   "items": [
     {
-      "title": "〈貴金屬盤後〉非農意外減少6000人！黃金逆轉收高 美元與殖利率回落助攻反彈",
-      "summary": "〈貴金屬盤後〉非農意外減少6000人！黃金逆轉收高 美元與殖利率回落助攻反彈 鉅亨網",
+      "title": "罕見！美債、美元、黃金齊跌 國際油價連三黑 市場進入全面防守模式",
+      "summary": "罕見！美債、美元、黃金齊跌 國際油價連三黑 市場進入全面防守模式 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBEYXhPb3dTWVgzM0xxT1dHVTBQcnh1bDh0VnQ1RVRMM2VOT1VDaXhWU2tDcmJBdllUS2I1bEoxZDFoNUlQb1EwRTlPbkhDM0U?oc=5",
-      "published": "Fri, 04 Dec 2026 22:12:18 GMT",
-      "topic": "Fed / 利率",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE93WUVpQVUtbmRFOXVsdEJTazRuN2hUb19XZFdBMkVkeEhhMjkzMGpqV0JxV2FqMDJtWVVCZ3diTzhTWld3UGVWZUtXWQ?oc=5",
+      "published": "Tue, 08 Dec 2026 04:00:48 GMT",
+      "topic": "美債",
       "rank": 1,
-      "importance_score": 93,
+      "importance_score": 84,
       "related_assets": [
         "UST",
         "USD",
@@ -21,66 +21,66 @@
       "why_selected": "高市場影響主題、高品質財經來源、時效性高"
     },
     {
+      "title": "〈能源盤後〉油價連跌3天！Brent失守90美元、WTI跌近2% 中東遇襲仍難敵供應過剩",
+      "summary": "〈能源盤後〉油價連跌3天！Brent失守90美元、WTI跌近2% 中東遇襲仍難敵供應過剩 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE54dW5maVJnZHlabjdHQl9VWGh1WkgweGdoakJURk5oenh2Qlh5WjlkVTFhaHkzeVdNRnNvSFVoSzZIZDZwZFJub0laRTZyRk0?oc=5",
+      "published": "Mon, 07 Dec 2026 21:29:26 GMT",
+      "topic": "能源",
+      "rank": 2,
+      "importance_score": 87,
+      "related_assets": [
+        "WTI / Brent",
+        "Inflation",
+        "Equity"
+      ],
+      "why_selected": "高市場影響主題、高品質財經來源、時效性高"
+    },
+    {
+      "title": "Fed 升息預期升溫！如何運用 FedWatch 與 10Y 期貨掌握2027利率交易機會？",
+      "summary": "Fed 升息預期升溫！如何運用 FedWatch 與 10Y 期貨掌握2027利率交易機會？ 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UMEdoRkxVVk83MzdWRGRnZmlLdHp5ZFBOM3dlTnM1Y0VUQkpLQ2xiYjg5SXd2c2dWdl9Wc251MExXc0xXRUZ2WU1WOVF3SE0?oc=5",
+      "published": "Tue, 08 Dec 2026 00:31:25 GMT",
+      "topic": "Fed / 利率",
+      "rank": 3,
+      "importance_score": 83,
+      "related_assets": [
+        "UST",
+        "USD",
+        "Equity"
+      ],
+      "why_selected": "高市場影響主題、高品質財經來源、時效性高"
+    },
+    {
+      "title": "〈貴金屬盤後〉金價自逾兩周高點回落 投資人獲利了結並等待Fed利率決策",
+      "summary": "〈貴金屬盤後〉金價自逾兩周高點回落 投資人獲利了結並等待Fed利率決策 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Ndmh0UWNNazg4WGdMRF8yYkFnbFNIR25TS3RrNnNQZ2Y3TU5UdDJqV0VOY0YxRmpLYXcwY3p4NFZMMmRhMjZyY3h5aw?oc=5",
+      "published": "Mon, 07 Dec 2026 22:53:45 GMT",
+      "topic": "Fed / 利率",
+      "rank": 4,
+      "importance_score": 74,
+      "related_assets": [
+        "UST",
+        "USD",
+        "Equity"
+      ],
+      "why_selected": "高品質財經來源、具明確資產關聯"
+    },
+    {
       "title": "加拿大學者預言2027年大宗商品大行情！黃金、白銀、原油首季有望同步飆漲",
       "summary": "加拿大學者預言2027年大宗商品大行情！黃金、白銀、原油首季有望同步飆漲 鉅亨網",
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BaWx3SjYtUlpXeEI2ZDMwT2lMZlJXZFhoSHI1X2hlTXQ3aTlWdGd0RnZ1MWh4TDNJaGpudVY4RTJrYXg1VzhMTE5qVGcxYkU?oc=5",
       "published": "Sun, 06 Dec 2026 11:10:02 GMT",
       "topic": "能源",
-      "rank": 2,
-      "importance_score": 78,
-      "related_assets": [
-        "WTI / Brent",
-        "Inflation",
-        "Equity"
-      ],
-      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
-    },
-    {
-      "title": "〈能源盤後〉油價連挫兩日！美庫存增加、產量創高 2027年恐爆每日300萬桶供應過剩",
-      "summary": "〈能源盤後〉油價連挫兩日！美庫存增加、產量創高 2027年恐爆每日300萬桶供應過剩 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LNVNKYXRWUXdyeC1UaV80RGRVb1FzMmpCSWFGMW03MkJUZ2hMZTB2RUFIbjROZ0dmVm5zSmpJMXN2MVQ2WGhFZXhkanZCTGc?oc=5",
-      "published": "Fri, 04 Dec 2026 22:01:01 GMT",
-      "topic": "能源",
-      "rank": 3,
-      "importance_score": 69,
-      "related_assets": [
-        "WTI / Brent",
-        "Inflation",
-        "Equity"
-      ],
-      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
-    },
-    {
-      "title": "黃仁勳聽證會牽動市場神經 固收ETF吸金逾百億美元 台股外資首見10周來淨買超",
-      "summary": "黃仁勳聽證會牽動市場神經 固收ETF吸金逾百億美元 台股外資首見10周來淨買超 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5QVmlpVG5maERzLUF2Z1d5QTlrTWhVNWxST3plSnRZeDZiaG9VOXZDSmRUVUFfNlBOLXFQTjBLMnVmWWVvMWU1T0NyeGdMb28?oc=5",
-      "published": "Mon, 07 Dec 2026 08:38:47 GMT",
-      "topic": "台灣",
-      "rank": 4,
-      "importance_score": 64,
-      "related_assets": [
-        "TAIEX",
-        "TWD",
-        "TSM"
-      ],
-      "why_selected": "高品質財經來源、具明確資產關聯"
-    },
-    {
-      "title": "波場TRON行業周報：AI量子威脅BTC跌至$4萬 詳解連接鏈上下數據的AI網路Data Network",
-      "summary": "波場TRON行業周報：AI量子威脅BTC跌至$4萬 詳解連接鏈上下數據的AI網路Data Network 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1EM2RtYnRXYUQ2WlBuRW1IZ0EzU2lZR1dQNHNnTjYtMENTX2E2UDg1MHVWczFxbUZ4VkljalEwU0p0Sl9GaEhtUVRQRGVVUGs?oc=5",
-      "published": "Mon, 07 Dec 2026 06:30:11 GMT",
-      "topic": "AI / 半導體",
       "rank": 5,
-      "importance_score": 62,
+      "importance_score": 72,
       "related_assets": [
-        "SOX",
-        "Nasdaq",
-        "TSM / NVDA"
+        "WTI / Brent",
+        "Inflation",
+        "Equity"
       ],
       "why_selected": "高品質財經來源、具明確資產關聯"
     }
