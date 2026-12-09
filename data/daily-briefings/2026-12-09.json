@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-09",
+  "status": "verified",
+  "headline": "台美股市止跌回穩，但Fed利率決策、輝達延遲財報及AI融資成本仍為市場變數。",
+  "articles": [
+    {
+      "category": "台灣市場",
+      "title": "台股震盪逾千點，終場小漲90點",
+      "summary": "12月8日收38,976.81點，上漲90.53點（0.23%），成交6,077.08億元。台積電收2,130元，盤中指數區間38,243.98至39,253.95。",
+      "importance": "指數止跌但震盪仍大，尚不足以確認市場恢復穩定。",
+      "impact": "關注外資期貨部位、海外ETF申贖及實際換匯需求；反彈不代表外資必然匯入。",
+      "sources": [
+        {
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612080135.aspx",
+          "publishedDate": "2026-12-08"
+        },
+        {
+          "publisher": "Taiwan News",
+          "url": "https://www.taiwannews.com.tw/news/6486170",
+          "publishedDate": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "category": "全球利率",
+      "title": "美股科技股反彈，市場聚焦Fed利率決策",
+      "summary": "美國主要股指週二回升。道瓊+0.63%、S&P 500 +0.48%、Nasdaq +0.84%。市場預期Fed升息25bp，並非已公布決議。",
+      "importance": "通膨壓力與就業放緩可能使政策選擇更困難。",
+      "impact": "關注2027年政策路徑、點陣圖及美元利率曲線，企業浮動利率負債避險需求可能改變。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/",
+          "publishedDate": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "category": "金融市場",
+      "title": "全球債務攀升至372兆美元，AI融資與政府發債競爭加劇",
+      "summary": "Reuters引述IIF研究：第三季全球債務372兆美元，前九月增加逾16兆美元，約占GDP 311%；2027年AI相關融資預估1兆美元，非實際發行量。",
+      "importance": "政府與科技企業競爭長期資金，既有低利率負債到期後再融資成本值得關注。",
+      "impact": "銀行與壽險應關注長天期債券供給、存續期間與信用曝險；企業可能增加IRS及CCS需求。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/business/global-debt-hits-record-372-trillion-ai-sovereigns-compete-cash-2026-12-08/",
+          "publishedDate": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "category": "銀行金融",
+      "title": "金管會公布2027年金檢重點，新增公司治理及槓桿信用風險",
+      "summary": "12月8日公布111項金檢重點，涵蓋5大面向、11類業別，新增公司治理及槓桿信用風險，並關注AI風險評估及資安治理。",
+      "importance": "直接涉及台灣銀行內控、風險管理及AI導入。",
+      "impact": "留意授信集中度、客戶槓桿、交易權限、AI規範及稽核紀錄；商品適合度與交易對手風險亦值得檢視。此為分析而非逐條規定。",
+      "sources": [
+        {
+          "publisher": "中央社／Yahoo",
+          "url": "https://tw.stock.yahoo.com/news/%E9%87%91%E7%AE%A1%E6%9C%83%E6%8F%AD2027%E5%B9%B4%E9%87%91%E6%AA%A2%E9%87%8D%E9%BB%9E-%E7%B7%8A%E7%9B%AF%E5%85%AC%E5%8F%B8%E6%B2%BB%E7%90%86%E8%88%87%E6%A7%93%E6%A1%BF%E4%BF%A1%E7%94%A8%E9%A2%A8%E9%9A%AA-134311017.html",
+          "publishedDate": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "category": "AI 科技",
+      "title": "AI企業融資環境轉趨嚴峻，輝達財報仍是關鍵",
+      "summary": "Reuters訪談指出利率上升可能增加2027年AI基建融資難度；輝達延遲提交的季度財報仍受關注。",
+      "importance": "評價重心可能轉向現金流、融資能力與投資回收效率。",
+      "impact": "台灣供應鏈可能出現企業表現分化；FCN及ELI須關注波動率、相關係數與KI風險。尚未核實最新正式財報。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/video/watch/idRW400408122026RP1/",
+          "publishedDate": "2026-12-08"
+        },
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/",
+          "publishedDate": "2026-12-08"
+        }
+      ]
+    }
+  ],
+  "marketMonitor": [
+    {
+      "label": "台股",
+      "value": "38,976.81"
+    },
+    {
+      "label": "台積電",
+      "value": "NT$2,130"
+    },
+    {
+      "label": "道瓊",
+      "value": "50,738.80"
+    },
+    {
+      "label": "S&P 500",
+      "value": "7,257.08"
+    },
+    {
+      "label": "Nasdaq",
+      "value": "24,026.11"
+    },
+    {
+      "label": "美債2Y",
+      "value": "4.811%"
+    },
+    {
+      "label": "美債10Y",
+      "value": "4.996%"
+    },
+    {
+      "label": "2Y–10Y利差",
+      "value": "18.5 bp"
+    },
+    {
+      "label": "美元指數",
+      "value": "104.73"
+    },
+    {
+      "label": "USD/JPY",
+      "value": "160.75"
+    },
+    {
+      "label": "Brent",
+      "value": "US$90.75"
+    },
+    {
+      "label": "WTI",
+      "value": "US$82.29"
+    }
+  ],
+  "tmuRadar": [
+    {
+      "label": "FX Spot",
+      "detail": "日圓干預風險與美元資金流"
+    },
+    {
+      "label": "FX Forward",
+      "detail": "科技出口商及海外投資避險"
+    },
+    {
+      "label": "USD IRS",
+      "detail": "Fed決策及利率曲線"
+    },
+    {
+      "label": "TWD IRS",
+      "detail": "國內企業再融資"
+    },
+    {
+      "label": "CCS",
+      "detail": "AI企業跨幣別融資"
+    },
+    {
+      "label": "公司債",
+      "detail": "政府債券供給與信用利差"
+    },
+    {
+      "label": "FCN／ELI",
+      "detail": "科技股波動率及KI風險"
+    },
+    {
+      "label": "ETF",
+      "detail": "初級市場申贖與實際換匯"
+    }
+  ],
+  "conclusion": "全球債務創新高與金管會2027年金檢重點值得深入研究；短期以Fed決策及輝達財務資訊為主要變數。",
+  "verificationNote": "已搜尋Reuters及中央社等報導，未逐項與交易所原始資料核對。股票及原油為12月8日收盤或結算，外匯與美債為報導時點行情。USD/TWD、實際匯出入及IRS報價未充分核實，不填入推測數字。"
+}
