@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-10",
+  "status": "verified",
+  "headline": "Fed升息一碼並預示進一步緊縮；台灣出口維持強勁，但股市資金、金融資安及AI出口管制仍是重要風險。",
+  "articles": [
+    {
+      "category": "全球利率",
+      "title": "Fed升息一碼至4.00%–4.25%，明年仍可能升息",
+      "summary": "美國12月9日聯準會一致決議升息25基點，主席Kevin Warsh指出通膨仍過高。Reuters報導，新預測顯示至2027年底至少再升息半個百分點；官方執行公告確認準備金利率自12月10日起為4.15%。",
+      "importance": "政策重心仍是物價穩定，市場不能將本次升息視為緊縮終點。",
+      "impact": "美元浮動利率融資成本可能維持高檔；應觀察SOFR IRS曲線及企業固定利率避險需求。政策預測不是承諾。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/",
+          "publishedDate": "2026-12-09"
+        },
+        {
+          "publisher": "Fed",
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf?ftag=MSFd61514f#page=2",
+          "publishedDate": "2026-12-09"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "政策利率",
+          "value": "4.00%–4.25%"
+        },
+        {
+          "label": "本次升息",
+          "value": "25 bp"
+        },
+        {
+          "label": "準備金利率",
+          "value": "4.15%"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "category": "台灣經濟",
+      "title": "台灣出口連37紅，前11月出口年增47.4%",
+      "summary": "財政部12月9日公布初步統計，前11月出口8510.2億美元、進口6465.5億美元，分別年增47.4%與46.3%，累計出超2044.7億美元。財部預估全年出口有望突破9000億美元。",
+      "importance": "強勁貿易表現支持企業外幣現金流，但出口金額不等於即期結匯金額。",
+      "impact": "留意出口商遠期避險、海外資本支出及美元存款需求；新台幣方向仍取決於金融帳與實際換匯。",
+      "sources": [
+        {
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612090292.aspx",
+          "publishedDate": "2026-12-09"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "累計出口",
+          "value": "8,510.2 億美元"
+        },
+        {
+          "label": "累計出超",
+          "value": "2,044.7 億美元"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "前11月進出口年增率",
+          "unit": "%",
+          "data": [
+            {
+              "label": "出口",
+              "value": 47.4
+            },
+            {
+              "label": "進口",
+              "value": 46.3
+            }
+          ],
+          "caption": "2026年前11月，財政部初步統計。"
+        }
+      ]
+    },
+    {
+      "category": "金融市場",
+      "title": "台股量縮下跌，美股在Fed決策後漲跌互見",
+      "summary": "中央社12月9日報導台股跌343.52點、成交約5395億元，外資連四日賣超，當日約357億元。Reuters報導美國同日收盤道瓊跌0.01%、S&P 500漲0.01%、Nasdaq漲0.16%。",
+      "importance": "台美市場反應不一，不能只以美股收盤推斷台股資金方向。",
+      "impact": "觀察台股期貨、外資實際匯出入與ETF申贖；股權結構商品需留意波動率與相關係數。",
+      "sources": [
+        {
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/list/ass.aspx",
+          "publishedDate": "2026-12-09"
+        },
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/business/us-stock-futures-edge-down-after-recovery-fed-focus-2026-12-09/",
+          "publishedDate": "2026-12-09"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "台股跌點",
+          "value": "343.52 點"
+        },
+        {
+          "label": "外資賣超",
+          "value": "約357 億元"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "美股12月9日收盤漲跌幅",
+          "unit": "%",
+          "data": [
+            {
+              "label": "道瓊",
+              "value": -0.01
+            },
+            {
+              "label": "S&P 500",
+              "value": 0.01
+            },
+            {
+              "label": "Nasdaq",
+              "value": 0.16
+            }
+          ],
+          "caption": "長條長度代表絕對漲跌幅，紅漲綠跌。"
+        }
+      ]
+    },
+    {
+      "category": "銀行金融",
+      "title": "金管會要求兩家壽險提出客戶保障方案",
+      "summary": "12月9日報導指出，金管會要求台灣人壽及新光人壽於一個月內提出客戶保障方案。台壽初估545329筆個資外洩，新壽約540名要保人受影響；實際範圍仍待鑑識確認。",
+      "importance": "金融機構資安風險已涉及客戶權益、營運韌性與監理責任。",
+      "impact": "銀行應檢視對外服務、權限控管、異常交易監測與事件應變流程；兩案統計單位不同，不宜直接比較規模。",
+      "sources": [
+        {
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612080295.aspx",
+          "publishedDate": "2026-12-08"
+        },
+        {
+          "publisher": "品傳媒",
+          "url": "https://pinnews.com.tw/archives/157478",
+          "publishedDate": "2026-12-09"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "台壽初估外洩",
+          "value": "545,329 筆"
+        },
+        {
+          "label": "新壽受影響",
+          "value": "約540 名"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "category": "AI科技",
+      "title": "美國起訴三人涉違規轉運輝達晶片",
+      "summary": "Reuters於美國12月8日報導，美國司法部對三人提出涉及將輝達技術轉往中國的指控，案件涉及Megaspeed。ABC報導檢方表示尚未看到輝達共謀的證據。指控不代表定罪。",
+      "importance": "出口管制合規與終端客戶查核是AI供應鏈的重要風險。",
+      "impact": "觀察後續司法程序及出口政策；若審查收緊，可能影響訂單交付、貿易融資及企業現金流。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/technology/three-people-charged-with-conspiring-divert-nvidia-technology-china-justice-2026-12-08/",
+          "publishedDate": "2026-12-08"
+        },
+        {
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/US/3-charged-federal-prosecutors-allegedly-diverting-nvidia-tech/story?id=138757715",
+          "publishedDate": "2026-12-08"
+        }
+      ],
+      "metrics": [],
+      "visuals": [
+        {
+          "type": "flow",
+          "title": "出口管制風險傳導",
+          "steps": [
+            "終端客戶審查可能收緊",
+            "交付及收款時程可能改變",
+            "貿易融資與外匯避險需求可能調整"
+          ],
+          "caption": "情境分析，非已確認結果。"
+        }
+      ]
+    }
+  ],
+  "marketMonitor": [
+    {
+      "label": "Fed政策利率（12/9決議）",
+      "value": "4.00%–4.25%"
+    },
+    {
+      "label": "台股（12/9收盤）",
+      "value": "跌343.52點"
+    },
+    {
+      "label": "道瓊（12/9收盤）",
+      "value": "-0.01%"
+    },
+    {
+      "label": "S&P 500（12/9收盤）",
+      "value": "+0.01%"
+    },
+    {
+      "label": "Nasdaq（12/9收盤）",
+      "value": "+0.16%"
+    }
+  ],
+  "tmuRadar": [
+    {
+      "label": "USD IRS",
+      "detail": "追蹤升息後SOFR曲線與固定利率避險需求"
+    },
+    {
+      "label": "FX Forward",
+      "detail": "出口商結匯及海外資本支出"
+    },
+    {
+      "label": "ETF／FCN",
+      "detail": "申贖、波動率及相關係數"
+    }
+  ],
+  "conclusion": "今日優先觀察Fed升息後美元利率曲線，以及台灣出口強勁與外資賣超並存下的實際換匯需求。",
+  "verificationNote": "已實際搜尋Reuters、中央社及Fed公告；台股與美股數據採新聞報導，未逐項核對交易所原始資料。未核實即時匯率、美債殖利率及IRS報價，故不填列。",
+  "marketVisuals": []
+}
