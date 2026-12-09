@@ -21,6 +21,36 @@
           "url": "https://www.taiwannews.com.tw/news/6486170",
           "publishedDate": "2026-12-08"
         }
+      ],
+      "metrics": [
+        {
+          "label": "台股加權指數",
+          "value": "38,976.81",
+          "change": "+0.23%"
+        },
+        {
+          "label": "台積電收盤價",
+          "value": "2,130 元",
+          "change": "-0.47%"
+        },
+        {
+          "label": "成交金額",
+          "value": "6,077.08 億元"
+        },
+        {
+          "label": "盤中高低點差距",
+          "value": "1,009.97 點"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "range",
+          "title": "12月8日台股價格區間",
+          "low": 38243.98,
+          "high": 39253.95,
+          "close": 38976.81,
+          "caption": "價格區間示意，非分時走勢圖。"
+        }
       ]
     },
     {
@@ -34,6 +64,27 @@
           "publisher": "Reuters",
           "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/",
           "publishedDate": "2026-12-08"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "12月8日美股漲跌幅",
+          "unit": "%",
+          "data": [
+            {
+              "label": "道瓊",
+              "value": 0.63
+            },
+            {
+              "label": "S&P 500",
+              "value": 0.48
+            },
+            {
+              "label": "Nasdaq",
+              "value": 0.84
+            }
+          ]
         }
       ]
     },
@@ -49,6 +100,37 @@
           "url": "https://www.reuters.com/business/global-debt-hits-record-372-trillion-ai-sovereigns-compete-cash-2026-12-08/",
           "publishedDate": "2026-12-08"
         }
+      ],
+      "metrics": [
+        {
+          "label": "全球債務總額",
+          "value": "372 兆美元"
+        },
+        {
+          "label": "前九個月增加",
+          "value": "逾16 兆美元"
+        },
+        {
+          "label": "債務占 GDP",
+          "value": "約311%"
+        },
+        {
+          "label": "2027 AI 融資預估",
+          "value": "1 兆美元"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "flow",
+          "title": "潛在金融市場傳導機制",
+          "steps": [
+            "政府公債供給 ＋ AI 企業融資",
+            "競爭有限的長期投資資金",
+            "再融資成本及信用利差可能上升",
+            "企業利率避險與資產負債管理需求"
+          ],
+          "caption": "情境分析，非已確認市場結果；AI 融資為預測值。"
+        }
       ]
     },
     {
@@ -62,6 +144,20 @@
           "publisher": "中央社／Yahoo",
           "url": "https://tw.stock.yahoo.com/news/%E9%87%91%E7%AE%A1%E6%9C%83%E6%8F%AD2027%E5%B9%B4%E9%87%91%E6%AA%A2%E9%87%8D%E9%BB%9E-%E7%B7%8A%E7%9B%AF%E5%85%AC%E5%8F%B8%E6%B2%BB%E7%90%86%E8%88%87%E6%A7%93%E6%A1%BF%E4%BF%A1%E7%94%A8%E9%A2%A8%E9%9A%AA-134311017.html",
           "publishedDate": "2026-12-08"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "金檢重點",
+          "value": "111 項"
+        },
+        {
+          "label": "監理面向",
+          "value": "5 大"
+        },
+        {
+          "label": "涵蓋業別",
+          "value": "11 類"
         }
       ]
     },
@@ -81,6 +177,19 @@
           "publisher": "Reuters",
           "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/",
           "publishedDate": "2026-12-08"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "flow",
+          "title": "AI 融資與供應鏈風險",
+          "steps": [
+            "利率上升情境",
+            "融資成本增加",
+            "現金流與投資回收效率受關注",
+            "供應鏈表現可能分化"
+          ],
+          "caption": "情境分析，非已確認市場結果。"
         }
       ]
     }
@@ -170,5 +279,23 @@
     }
   ],
   "conclusion": "全球債務創新高與金管會2027年金檢重點值得深入研究；短期以Fed決策及輝達財務資訊為主要變數。",
-  "verificationNote": "已搜尋Reuters及中央社等報導，未逐項與交易所原始資料核對。股票及原油為12月8日收盤或結算，外匯與美債為報導時點行情。USD/TWD、實際匯出入及IRS報價未充分核實，不填入推測數字。"
+  "verificationNote": "已搜尋Reuters及中央社等報導，未逐項與交易所原始資料核對。股票及原油為12月8日收盤或結算，外匯與美債為報導時點行情。USD/TWD、實際匯出入及IRS報價未充分核實，不填入推測數字。 本次圖表依既有報告數字重製，未另行查證原始行情。",
+  "marketVisuals": [
+    {
+      "type": "bars",
+      "title": "美債殖利率比較｜利差 +18.5 bp",
+      "unit": "%",
+      "data": [
+        {
+          "label": "2Y",
+          "value": 4.811
+        },
+        {
+          "label": "10Y",
+          "value": 4.996
+        }
+      ],
+      "caption": "12月8日報導時點數據，非即時行情。"
+    }
+  ]
 }
