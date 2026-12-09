@@ -1,18 +1,18 @@
 {
-  "as_of": "2026-12-08T19:10:05.621474+00:00",
+  "as_of": "2026-12-09T04:11:09.123657+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
   "items": [
     {
-      "title": "罕見！美債、美元、黃金齊跌 國際油價連三黑 市場進入全面防守模式",
-      "summary": "罕見！美債、美元、黃金齊跌 國際油價連三黑 市場進入全面防守模式 鉅亨網",
+      "title": "美銀示警全球升息潮恐引爆美股修正！美債實質殖利率逼近3% AI股面臨考驗",
+      "summary": "美銀示警全球升息潮恐引爆美股修正！美債實質殖利率逼近3% AI股面臨考驗 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IR1NMX3Aza21fZURYcS1JZzI4WGNIYTAwUnIxcENYQm90ajJnelNZbkRLMUhBVFpxTFFsRFdodks3Y1R4V19ZczNYY0gta28?oc=5",
-      "published": "Tue, 08 Dec 2026 04:00:48 GMT",
-      "topic": "美債",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1DOG8tMF9PVUQtTXdOWDg4WVU0dlJXOWdoczF3OHpXYWU4S2NmdWwxeHFYUm40a2JzWGpLNkF1OFZJd0lMNVdRazBBdTlIbGc?oc=5",
+      "published": "Sun, 06 Dec 2026 12:10:06 GMT",
+      "topic": "Fed / 利率",
       "rank": 1,
-      "importance_score": 84,
+      "importance_score": 100,
       "related_assets": [
         "UST",
         "USD",
@@ -21,14 +21,14 @@
       "why_selected": "高市場影響主題、高品質財經來源、時效性高"
     },
     {
-      "title": "AI風暴疊加利率轉向：23H美股、黃金與比特幣迎來關鍵周",
-      "summary": "AI風暴疊加利率轉向：23H美股、黃金與比特幣迎來關鍵周 鉅亨網",
+      "title": "罕見！美債、美元、黃金齊跌 國際油價連三黑 市場進入全面防守模式",
+      "summary": "罕見！美債、美元、黃金齊跌 國際油價連三黑 市場進入全面防守模式 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xNDY1d3R6OGptYmUxMVYyYnNlVWNjemYxTGx2S0JUZExOY01rVGNoN3ROYTVsVkoxS2pXeHAtdWRvY3BHUWdzTUMxUF8yeDg?oc=5",
-      "published": "Tue, 08 Dec 2026 07:01:13 GMT",
-      "topic": "Fed / 利率",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IR1NMX3Aza21fZURYcS1JZzI4WGNIYTAwUnIxcENYQm90ajJnelNZbkRLMUhBVFpxTFFsRFdodks3Y1R4V19ZczNYY0gta28?oc=5",
+      "published": "Tue, 08 Dec 2026 04:00:48 GMT",
+      "topic": "美債",
       "rank": 2,
-      "importance_score": 86,
+      "importance_score": 82,
       "related_assets": [
         "UST",
         "USD",
