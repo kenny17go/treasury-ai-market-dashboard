@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-09T04:11:09.123657+00:00",
+  "as_of": "2026-12-09T10:10:24.665137+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
@@ -69,18 +69,18 @@
       "why_selected": "高市場影響主題、高品質財經來源、具明確資產關聯"
     },
     {
-      "title": "加拿大學者預言2027年大宗商品大行情！黃金、白銀、原油首季有望同步飆漲",
-      "summary": "加拿大學者預言2027年大宗商品大行情！黃金、白銀、原油首季有望同步飆漲 鉅亨網",
+      "title": "全球股市跌近9%它卻創高！8成藥廠導入AI研發 生技股逆襲迎2027年黃金期",
+      "summary": "全球股市跌近9%它卻創高！8成藥廠導入AI研發 生技股逆襲迎2027年黃金期 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BaWx3SjYtUlpXeEI2ZDMwT2lMZlJXZFhoSHI1X2hlTXQ3aTlWdGd0RnZ1MWh4TDNJaGpudVY4RTJrYXg1VzhMTE5qVGcxYkU?oc=5",
-      "published": "Sun, 06 Dec 2026 11:10:02 GMT",
-      "topic": "能源",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9uWmZySmdxelRoYlJWaVJOTWxtYmotTVY3dzRUUWx5aDJLNzBydmVmSmNTdVU5LVNkNF9BODZveTVMMXdYRVRPdFQ4VUFlYzA?oc=5",
+      "published": "Wed, 09 Dec 2026 08:03:12 GMT",
+      "topic": "黃金",
       "rank": 5,
-      "importance_score": 72,
+      "importance_score": 69,
       "related_assets": [
-        "WTI / Brent",
-        "Inflation",
-        "Equity"
+        "Gold",
+        "USD",
+        "UST"
       ],
       "why_selected": "高品質財經來源、具明確資產關聯"
     }
