@@ -1,25 +1,9 @@
 {
-  "as_of": "2026-12-09T10:10:24.665137+00:00",
+  "as_of": "2026-12-09T21:51:46.190749+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
   "items": [
-    {
-      "title": "美銀示警全球升息潮恐引爆美股修正！美債實質殖利率逼近3% AI股面臨考驗",
-      "summary": "美銀示警全球升息潮恐引爆美股修正！美債實質殖利率逼近3% AI股面臨考驗 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1DOG8tMF9PVUQtTXdOWDg4WVU0dlJXOWdoczF3OHpXYWU4S2NmdWwxeHFYUm40a2JzWGpLNkF1OFZJd0lMNVdRazBBdTlIbGc?oc=5",
-      "published": "Sun, 06 Dec 2026 12:10:06 GMT",
-      "topic": "Fed / 利率",
-      "rank": 1,
-      "importance_score": 100,
-      "related_assets": [
-        "UST",
-        "USD",
-        "Equity"
-      ],
-      "why_selected": "高市場影響主題、高品質財經來源、時效性高"
-    },
     {
       "title": "罕見！美債、美元、黃金齊跌 國際油價連三黑 市場進入全面防守模式",
       "summary": "罕見！美債、美元、黃金齊跌 國際油價連三黑 市場進入全面防守模式 鉅亨網",
@@ -27,8 +11,8 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IR1NMX3Aza21fZURYcS1JZzI4WGNIYTAwUnIxcENYQm90ajJnelNZbkRLMUhBVFpxTFFsRFdodks3Y1R4V19ZczNYY0gta28?oc=5",
       "published": "Tue, 08 Dec 2026 04:00:48 GMT",
       "topic": "美債",
-      "rank": 2,
-      "importance_score": 82,
+      "rank": 1,
+      "importance_score": 84,
       "related_assets": [
         "UST",
         "USD",
@@ -43,11 +27,27 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE54dW5maVJnZHlabjdHQl9VWGh1WkgweGdoakJURk5oenh2Qlh5WjlkVTFhaHkzeVdNRnNvSFVoSzZIZDZwZFJub0laRTZyRk0?oc=5",
       "published": "Mon, 07 Dec 2026 21:29:26 GMT",
       "topic": "能源",
-      "rank": 3,
-      "importance_score": 85,
+      "rank": 2,
+      "importance_score": 87,
       "related_assets": [
         "WTI / Brent",
         "Inflation",
+        "Equity"
+      ],
+      "why_selected": "高市場影響主題、高品質財經來源、時效性高"
+    },
+    {
+      "title": "資金回流六週就熄火！日國債殖利率飆數十年高難敵美債反彈 日元反彈缺乏支撐",
+      "summary": "資金回流六週就熄火！日國債殖利率飆數十年高難敵美債反彈 日元反彈缺乏支撐 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1keE4tNFZIMF80b1N0SEgycmZDR2c4Mzl6dGNOZjhhY0ZfSnNIcklKanJ0bHFoNExiZ1FhZWFfRlFVQ0NMck5XWGFXMGdiVGM?oc=5",
+      "published": "Tue, 08 Dec 2026 05:35:07 GMT",
+      "topic": "Fed / 利率",
+      "rank": 3,
+      "importance_score": 79,
+      "related_assets": [
+        "UST",
+        "USD",
         "Equity"
       ],
       "why_selected": "高市場影響主題、高品質財經來源、時效性高"
@@ -69,11 +69,11 @@
       "why_selected": "高市場影響主題、高品質財經來源、具明確資產關聯"
     },
     {
-      "title": "全球股市跌近9%它卻創高！8成藥廠導入AI研發 生技股逆襲迎2027年黃金期",
-      "summary": "全球股市跌近9%它卻創高！8成藥廠導入AI研發 生技股逆襲迎2027年黃金期 鉅亨網",
+      "title": "中國連續25個月增持黃金 儲備躍居全球第三 僅次於美、德",
+      "summary": "中國連續25個月增持黃金 儲備躍居全球第三 僅次於美、德 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9uWmZySmdxelRoYlJWaVJOTWxtYmotTVY3dzRUUWx5aDJLNzBydmVmSmNTdVU5LVNkNF9BODZveTVMMXdYRVRPdFQ4VUFlYzA?oc=5",
-      "published": "Wed, 09 Dec 2026 08:03:12 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RSS04dFVJRzBZVU5vWE1iLU9UdXphWlFNT2ZTT285blNjTzVvS20xM21MTmFmdS1wZHZEMVg4QmJ6c1h1X1RZUzZDT1FjajQ?oc=5",
+      "published": "Wed, 09 Dec 2026 12:20:07 GMT",
       "topic": "黃金",
       "rank": 5,
       "importance_score": 69,
