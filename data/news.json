@@ -1,25 +1,9 @@
 {
-  "as_of": "2026-12-10T10:02:52.326886+00:00",
+  "as_of": "2026-12-10T13:30:38.456320+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
   "items": [
-    {
-      "title": "美債跌亞債撐！聯準會升息1碼加劇分化 貝萊德曝2027年「鎖利」心法",
-      "summary": "美債跌亞債撐！聯準會升息1碼加劇分化 貝萊德曝2027年「鎖利」心法 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9pempuNFBCeXY1LUxmY3BIeFE1RzhtXy1JTFBwcHJpbDU3RGhPLURLc2dwXzRtaHVzQXFIdjkxb0FpWXlZelJERVZJS3ZIbEE?oc=5",
-      "published": "Thu, 10 Dec 2026 03:18:37 GMT",
-      "topic": "Fed / 利率",
-      "rank": 1,
-      "importance_score": 89,
-      "related_assets": [
-        "UST",
-        "USD",
-        "Equity"
-      ],
-      "why_selected": "高市場影響主題、高品質財經來源、時效性高"
-    },
     {
       "title": "Fed二度升息！美11月CPI今晚登場 專家：股債金迎來大考 0.3%核心CPI成關鍵紅線",
       "summary": "Fed二度升息！美11月CPI今晚登場 專家：股債金迎來大考 0.3%核心CPI成關鍵紅線 鉅亨網",
@@ -27,8 +11,8 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1EcXRXMlZwRjFBTVVmdjV6X3VwVXpKWnB0aUJFd1Z6RC1pSEY5VGROY0E0LTVVZnlDakpyX1ZCQ2o2NU5RQXNwVFQwNy01Ync?oc=5",
       "published": "Thu, 10 Dec 2026 07:00:07 GMT",
       "topic": "Fed / 利率",
-      "rank": 2,
-      "importance_score": 86,
+      "rank": 1,
+      "importance_score": 88,
       "related_assets": [
         "UST",
         "USD",
@@ -43,8 +27,24 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IR1NMX3Aza21fZURYcS1JZzI4WGNIYTAwUnIxcENYQm90ajJnelNZbkRLMUhBVFpxTFFsRFdodks3Y1R4V19ZczNYY0gta28?oc=5",
       "published": "Tue, 08 Dec 2026 04:00:48 GMT",
       "topic": "美債",
+      "rank": 2,
+      "importance_score": 82,
+      "related_assets": [
+        "UST",
+        "USD",
+        "Equity"
+      ],
+      "why_selected": "高市場影響主題、高品質財經來源、時效性高"
+    },
+    {
+      "title": "AI風暴疊加利率轉向：23H美股、黃金與比特幣迎來關鍵周",
+      "summary": "AI風暴疊加利率轉向：23H美股、黃金與比特幣迎來關鍵周 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xNDY1d3R6OGptYmUxMVYyYnNlVWNjemYxTGx2S0JUZExOY01rVGNoN3ROYTVsVkoxS2pXeHAtdWRvY3BHUWdzTUMxUF8yeDg?oc=5",
+      "published": "Tue, 08 Dec 2026 07:01:13 GMT",
+      "topic": "Fed / 利率",
       "rank": 3,
-      "importance_score": 80,
+      "importance_score": 84,
       "related_assets": [
         "UST",
         "USD",
