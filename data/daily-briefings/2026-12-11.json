@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-11",
+  "status": "verified",
+  "headline": "美股重挫，AI融資風險升溫；美國通膨月減但年增仍高，台積電營收強勁，台灣銀行業內控與資金需求值得關注。",
+  "articles": [
+    {
+      "category": "全球市場",
+      "title": "美股三大指數跌近3%，AI融資疑慮引發避險",
+      "summary": "Reuters報導12月10日美股大幅下跌，道瓊跌3.13%、S&P 500跌2.91%、Nasdaq跌3.03%。輝達跌5.5%，Caterpillar跌7.8%；AI資料中心業者Nscale暫停西維吉尼亞州一項工程以尋求融資。美債獲避險買盤，美元走強。",
+      "importance": "市場開始重新衡量AI資本支出的融資可持續性，而非只看營收成長。",
+      "impact": "台股今日可能面臨科技股賣壓；FCN應重新檢視波動率、相關係數及障礙價格距離，企業融資則關注信用利差。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+          "publishedDate": "2026-12-10"
+        }
+      ],
+      "metrics": [],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "12月10日美股漲跌幅",
+          "data": [
+            {
+              "label": "道瓊",
+              "value": -3.13
+            },
+            {
+              "label": "S&P 500",
+              "value": -2.91
+            },
+            {
+              "label": "Nasdaq",
+              "value": -3.03
+            }
+          ],
+          "unit": "%",
+          "caption": "Reuters報導數據，非即時行情。"
+        }
+      ]
+    },
+    {
+      "category": "全球利率",
+      "title": "美國11月CPI月減0.1%，核心通膨年增2.9%",
+      "summary": "美國勞工統計局12月10日公布，11月CPI經季調月減0.1%，未季調年增3.7%；核心CPI月增0.2%、年增2.9%。汽油價格月減8.6%，住宅成本月增0.4%。",
+      "importance": "整體通膨下降主要受能源價格帶動，核心物價仍在上升，不能直接推論Fed將轉向降息。",
+      "impact": "美元IRS應同時觀察通膨與避險買盤造成的曲線變化，避免將單日美債反彈解讀為政策轉向。",
+      "sources": [
+        {
+          "publisher": "美國勞工統計局",
+          "url": "https://www.bls.gov/news.release/cpi.htm",
+          "publishedDate": "2026-12-10"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "整體CPI年增",
+          "value": "3.7%"
+        },
+        {
+          "label": "核心CPI年增",
+          "value": "2.9%"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "11月物價月變動（季調）",
+          "data": [
+            {
+              "label": "整體",
+              "value": -0.1
+            },
+            {
+              "label": "核心",
+              "value": 0.2
+            },
+            {
+              "label": "汽油",
+              "value": -8.6
+            },
+            {
+              "label": "住宅",
+              "value": 0.4
+            }
+          ],
+          "unit": "%",
+          "caption": "物價變動，非投資報酬。"
+        }
+      ]
+    },
+    {
+      "category": "AI科技",
+      "title": "台積電11月營收年增63.5%，但較10月下降",
+      "summary": "台積電12月10日公告11月合併營收5,619.07億元，月減4.3%、年增63.5%；前11月累計5兆475.24億元，年增45.3%。中央社指出11月為歷年同期新高。",
+      "importance": "實際營收仍強勁，與海外AI股估值及融資疑慮形成對照；單月下滑也不等於需求反轉。",
+      "impact": "觀察先進製程訂單、出口管制及資本支出，並追蹤供應鏈美元收款、遠期避險及設備融資需求。",
+      "sources": [
+        {
+          "publisher": "台積電",
+          "url": "https://pr.tsmc.com/chinese/news/3361",
+          "publishedDate": "2026-12-10"
+        },
+        {
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612100136.aspx",
+          "publishedDate": "2026-12-10"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "11月營收",
+          "value": "5,619.07億元"
+        },
+        {
+          "label": "年增率",
+          "value": "63.5%"
+        },
+        {
+          "label": "月增率",
+          "value": "-4.3%"
+        },
+        {
+          "label": "累計年增率",
+          "value": "45.3%"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "單月營收比較",
+          "data": [
+            {
+              "label": "2025/11",
+              "value": 3436.14
+            },
+            {
+              "label": "2026/10",
+              "value": 5868.9
+            },
+            {
+              "label": "2026/11",
+              "value": 5619.07
+            }
+          ],
+          "unit": "億元",
+          "caption": "台積電官方營收表。"
+        }
+      ]
+    },
+    {
+      "category": "台灣市場",
+      "title": "台股反彈246.83點，外資仍連五賣",
+      "summary": "中央社報導12月10日加權指數收38,880.12點，漲0.64%，成交5,825.1億元，盤中高低點為39,600.83與38,738.29點。外資賣超約83億元，連續第五日賣超。",
+      "importance": "台股反彈發生於美股隔夜重挫之前，不能視為已消化最新海外風險；外資賣超亦不等於實際匯出。",
+      "impact": "今日優先監測台指期、USD/TWD及海外ETF初級市場申贖，區分價格變動與實際資金流。",
+      "sources": [
+        {
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612100133.aspx",
+          "publishedDate": "2026-12-10"
+        },
+        {
+          "publisher": "中央社證券新聞列表",
+          "url": "https://www.cna.com.tw/list/asc.aspx",
+          "publishedDate": "2026-12-10"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "加權指數",
+          "value": "38,880.12"
+        },
+        {
+          "label": "成交金額",
+          "value": "5,825.1億元"
+        },
+        {
+          "label": "外資賣超",
+          "value": "約83億元"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "range",
+          "title": "12月10日台股價格區間",
+          "low": 38738.29,
+          "high": 39600.83,
+          "close": 38880.12,
+          "caption": "價格區間，非分時走勢。"
+        }
+      ]
+    },
+    {
+      "category": "銀行金融",
+      "title": "15家銀行因行員收取回扣遭罰，國銀放款增量創高",
+      "summary": "中央社12月10日金融新聞列表顯示，65名行員涉及地政士回扣，金管會對15家銀行合計裁罰3,800萬元；另有新光銀行授信內控案遭罰1,000萬元。同日報導國銀10月放款月增6,316億元，創新高。",
+      "importance": "授信業務擴張與內控要求同時升高，業務成長不能取代利益衝突及授信流程管理。",
+      "impact": "銀行應檢視轉介費用、授信獨立性及異常交易監控；放款增量可作為企業融資商機線索，但不能直接等同IRS需求。",
+      "sources": [
+        {
+          "publisher": "中央社金融新聞列表",
+          "url": "https://www.cna.com.tw/list/abk.aspx",
+          "publishedDate": "2026-12-10"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "回扣案涉及銀行",
+          "value": "15家"
+        },
+        {
+          "label": "涉及行員",
+          "value": "65名"
+        },
+        {
+          "label": "合計裁罰",
+          "value": "3,800萬元"
+        },
+        {
+          "label": "國銀10月放款月增",
+          "value": "6,316億元"
+        }
+      ],
+      "visuals": []
+    }
+  ],
+  "marketMonitor": [
+    {
+      "label": "台股（12/10收盤）",
+      "value": "38,880.12（+0.64%）"
+    },
+    {
+      "label": "道瓊（12/10報導）",
+      "value": "-3.13%"
+    },
+    {
+      "label": "S&P 500（12/10報導）",
+      "value": "-2.91%"
+    },
+    {
+      "label": "Nasdaq（12/10報導）",
+      "value": "-3.03%"
+    },
+    {
+      "label": "美國11月CPI年增",
+      "value": "3.7%"
+    },
+    {
+      "label": "Brent（12/10報導時點）",
+      "value": "90.18美元／桶"
+    }
+  ],
+  "tmuRadar": [
+    {
+      "label": "USD IRS",
+      "detail": "追蹤通膨與避險買盤對曲線的相反作用"
+    },
+    {
+      "label": "FX／ETF",
+      "detail": "區分外資賣超、ETF申贖及實際換匯"
+    },
+    {
+      "label": "FCN／ELI",
+      "detail": "重評科技股波動率、相關係數與KI距離"
+    },
+    {
+      "label": "企業融資",
+      "detail": "追蹤AI資本支出、信用利差與固定利率需求"
+    }
+  ],
+  "conclusion": "今日優先關注AI融資風險是否由股票市場擴散至信用市場，以及台股開盤後實際外匯資金流。台積電營收仍強，但不代表估值風險消失。",
+  "verificationNote": "已查詢Reuters、中央社、美國勞工統計局及台積電官方公告。美股採Reuters報導數字，台股採中央社收盤報導，未逐項核對交易所原始資料。銀行裁罰及外資資料採中央社新聞列表，未取得個別公告全文。未核實即時匯率、IRS及美債殖利率，不填列。",
+  "marketVisuals": []
+}
