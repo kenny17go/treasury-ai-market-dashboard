@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-12",
+  "status": "verified",
+  "headline": "台股重挫5.31%，AI融資疑慮擴散至信用市場；美股局部反彈、油價回落，但美元強勢與利率風險仍值得關注。",
+  "articles": [
+    {
+      "category": "台灣市場",
+      "title": "台股重挫2065.73點，金管會持續監測",
+      "summary": "12月11日加權指數收36,814.39點，跌5.31%，成交5,761.73億元，盤中最高37,758.85、最低36,743.82。金管會表示穩定措施實施期間借券賣出占比由1.19%降至0.68%。",
+      "importance": "跌勢廣泛，不能單靠放空限制判斷市場是否止穩。",
+      "impact": "下週觀察期貨未平倉、信用交易維持率與ETF申贖，區分停損、去槓桿及實際外匯流量。",
+      "sources": [
+        {
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612110237.aspx",
+          "publishedDate": "2026-12-11"
+        },
+        {
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612110129.aspx",
+          "publishedDate": "2026-12-11"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "加權指數",
+          "value": "36,814.39"
+        },
+        {
+          "label": "跌幅",
+          "value": "-5.31%"
+        },
+        {
+          "label": "成交額",
+          "value": "5,761.73億元"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "range",
+          "title": "台股12月11日價格區間",
+          "low": 36743.82,
+          "high": 37758.85,
+          "close": 36814.39,
+          "caption": "非分時走勢"
+        }
+      ]
+    },
+    {
+      "category": "信用市場",
+      "title": "AI債務擴張開始衝擊信用市場",
+      "summary": "Reuters引述ICE-BofA資料，美國非投資等級債券利差三個月擴大117基點。資金競爭及高利率增加低評級借款人的融資壓力。",
+      "importance": "信用利差擴大反映風險溢酬變化，不能全數歸因於AI企業。",
+      "impact": "銀行應追蹤企業再融資、授信集中度及債券利差；IRS只能管理利率風險，不能消除信用風險。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/legal/transactional/ai-debt-binge-is-starting-rattle-credit-markets-2026-12-11/",
+          "publishedDate": "2026-12-11"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "非投資等級債利差三個月變動",
+          "value": "+117 bp"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "category": "全球市場",
+      "title": "美股科技賣壓暫歇，亞洲股市仍重挫",
+      "summary": "Reuters報導12月11日Nasdaq及S&P 500收高。亞洲交易時段則遭遇科技股賣壓；金管會統計截至台灣下午3時南韓跌5.36%、日經跌3.78%、新加坡跌2.33%。",
+      "importance": "不同市場交易時段不一致，美股反彈不代表亞洲市場已完成風險調整。",
+      "impact": "下週觀察反彈廣度及科技股波動率，FCN應重新檢視KI距離及相關係數。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/",
+          "publishedDate": "2026-12-11"
+        },
+        {
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612110237.aspx",
+          "publishedDate": "2026-12-11"
+        }
+      ],
+      "metrics": [],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "亞洲市場跌幅",
+          "unit": "%",
+          "data": [
+            {
+              "label": "南韓",
+              "value": -5.36
+            },
+            {
+              "label": "台灣",
+              "value": -5.31
+            },
+            {
+              "label": "日本",
+              "value": -3.78
+            },
+            {
+              "label": "新加坡",
+              "value": -2.33
+            }
+          ],
+          "caption": "12月11日台灣收盤及其他市場下午3時報價，非同步收盤。"
+        }
+      ]
+    },
+    {
+      "category": "國際能源",
+      "title": "中東政治發展帶動油價回落",
+      "summary": "Reuters報導美國眾議院限制伊朗戰事的表決及以色列政治變化降低市場對地緣風險的定價；Brent於報導時點跌逾5%至84.72美元。",
+      "importance": "能源風險溢酬下降有助減輕通膨壓力，但不代表衝突已結束。",
+      "impact": "若油價持續回落，進口商成本可能下降；仍須觀察供應與航運風險。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/",
+          "publishedDate": "2026-12-11"
+        },
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+          "publishedDate": "2026-12-11"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "Brent報導時點",
+          "value": "84.72美元／桶"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "category": "外匯市場",
+      "title": "美元兌歐元有望連八週走強，日圓干預風險受關注",
+      "summary": "Reuters於12月11日指出，美國利率預期及避險需求支撐美元，美元兌歐元有望連續第八週上漲，交易員也留意日本可能干預匯市。",
+      "importance": "美元強勢可能增加非美元借款人的負擔，干預風險則可能放大短期波動。",
+      "impact": "追蹤USD/JPY、USD/TWD及換匯點，評估企業遠期避險及美元流動性需求。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/africa/king-dollar-reigns-ai-trade-turns-sour-2026-12-11/",
+          "publishedDate": "2026-12-11"
+        }
+      ],
+      "metrics": [],
+      "visuals": []
+    }
+  ],
+  "marketMonitor": [
+    {
+      "label": "台股12/11收盤",
+      "value": "36,814.39（-5.31%）"
+    },
+    {
+      "label": "Brent 12/11報導時點",
+      "value": "84.72美元／桶"
+    },
+    {
+      "label": "美債10Y 12/11報導時點",
+      "value": "4.88%"
+    }
+  ],
+  "tmuRadar": [
+    {
+      "label": "FX／ETF",
+      "detail": "區分外資交易、ETF申贖及實際換匯"
+    },
+    {
+      "label": "IRS／信用",
+      "detail": "分別監測利率曲線與信用利差"
+    },
+    {
+      "label": "FCN",
+      "detail": "重評波動率、相關係數及KI距離"
+    }
+  ],
+  "conclusion": "下週優先觀察台股去槓桿是否延續，以及AI融資疑慮是否進一步擴散至信用市場。",
+  "verificationNote": "已查詢12月11日Reuters及中央社報導；未逐項核對交易所原始資料。美股精確收盤漲跌幅、即時匯率及IRS未核實，不填列。油價及美債為報導時點，非結算或即時行情。",
+  "marketVisuals": []
+}
