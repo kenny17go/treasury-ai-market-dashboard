@@ -1,23 +1,11 @@
 {
-  "as_of": "2026-12-10T13:33:11.953716+00:00",
+  "as_of": "2026-12-11T03:42:23.816861+00:00",
   "status": "ok",
   "source": "BEA + Federal Reserve + 中央銀行（台灣） + Bank of Japan + European Central Bank + Eurostat",
   "source_mode": "Official global central banks + official statistics + market-calendar enrichment",
   "window_days": 60,
   "cost_note": "央行動態以 Fed、台灣央行、BOJ、ECB 官方日程為優先；重要數據以 BLS、BEA、Eurostat 及鉅亨／M平方等來源補強。",
   "items": [
-    {
-      "date": "2026-12-10",
-      "time": "21:30",
-      "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
-      "country": "United States",
-      "flag": "🇺🇸",
-      "importance": 3,
-      "actual": "",
-      "forecast": "",
-      "previous": "",
-      "source": "BEA"
-    },
     {
       "date": "2026-12-17",
       "time": "—",
@@ -46,6 +34,18 @@
       "date": "2026-12-18",
       "time": "21:30",
       "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "importance": 3,
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "source": "BEA"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "23:00",
+      "title": "Experimental Quarterly Consumer Spending by State",
       "country": "United States",
       "flag": "🇺🇸",
       "importance": 3,

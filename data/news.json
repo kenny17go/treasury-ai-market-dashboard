@@ -1,18 +1,18 @@
 {
-  "as_of": "2026-12-10T13:30:38.456320+00:00",
+  "as_of": "2026-12-11T03:39:45.759809+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
   "items": [
     {
-      "title": "Fed二度升息！美11月CPI今晚登場 專家：股債金迎來大考 0.3%核心CPI成關鍵紅線",
-      "summary": "Fed二度升息！美11月CPI今晚登場 專家：股債金迎來大考 0.3%核心CPI成關鍵紅線 鉅亨網",
+      "title": "罕見！美債、美元、黃金齊跌 國際油價連三黑 市場進入全面防守模式",
+      "summary": "罕見！美債、美元、黃金齊跌 國際油價連三黑 市場進入全面防守模式 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1EcXRXMlZwRjFBTVVmdjV6X3VwVXpKWnB0aUJFd1Z6RC1pSEY5VGROY0E0LTVVZnlDakpyX1ZCQ2o2NU5RQXNwVFQwNy01Ync?oc=5",
-      "published": "Thu, 10 Dec 2026 07:00:07 GMT",
-      "topic": "Fed / 利率",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IR1NMX3Aza21fZURYcS1JZzI4WGNIYTAwUnIxcENYQm90ajJnelNZbkRLMUhBVFpxTFFsRFdodks3Y1R4V19ZczNYY0gta28?oc=5",
+      "published": "Tue, 08 Dec 2026 04:00:48 GMT",
+      "topic": "美債",
       "rank": 1,
-      "importance_score": 88,
+      "importance_score": 84,
       "related_assets": [
         "UST",
         "USD",
@@ -21,14 +21,14 @@
       "why_selected": "高市場影響主題、高品質財經來源、時效性高"
     },
     {
-      "title": "罕見！美債、美元、黃金齊跌 國際油價連三黑 市場進入全面防守模式",
-      "summary": "罕見！美債、美元、黃金齊跌 國際油價連三黑 市場進入全面防守模式 鉅亨網",
+      "title": "Fed二度升息！美11月CPI今晚登場 專家：股債金迎來大考 0.3%核心CPI成關鍵紅線",
+      "summary": "Fed二度升息！美11月CPI今晚登場 專家：股債金迎來大考 0.3%核心CPI成關鍵紅線 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IR1NMX3Aza21fZURYcS1JZzI4WGNIYTAwUnIxcENYQm90ajJnelNZbkRLMUhBVFpxTFFsRFdodks3Y1R4V19ZczNYY0gta28?oc=5",
-      "published": "Tue, 08 Dec 2026 04:00:48 GMT",
-      "topic": "美債",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1EcXRXMlZwRjFBTVVmdjV6X3VwVXpKWnB0aUJFd1Z6RC1pSEY5VGROY0E0LTVVZnlDakpyX1ZCQ2o2NU5RQXNwVFQwNy01Ync?oc=5",
+      "published": "Thu, 10 Dec 2026 07:00:07 GMT",
+      "topic": "Fed / 利率",
       "rank": 2,
-      "importance_score": 82,
+      "importance_score": 86,
       "related_assets": [
         "UST",
         "USD",
@@ -53,34 +53,34 @@
       "why_selected": "高市場影響主題、高品質財經來源、時效性高"
     },
     {
-      "title": "〈能源盤後〉油價連跌3天！Brent失守90美元、WTI跌近2% 中東遇襲仍難敵供應過剩",
-      "summary": "〈能源盤後〉油價連跌3天！Brent失守90美元、WTI跌近2% 中東遇襲仍難敵供應過剩 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE54dW5maVJnZHlabjdHQl9VWGh1WkgweGdoakJURk5oenh2Qlh5WjlkVTFhaHkzeVdNRnNvSFVoSzZIZDZwZFJub0laRTZyRk0?oc=5",
-      "published": "Mon, 07 Dec 2026 21:29:26 GMT",
-      "topic": "能源",
-      "rank": 4,
-      "importance_score": 83,
-      "related_assets": [
-        "WTI / Brent",
-        "Inflation",
-        "Equity"
-      ],
-      "why_selected": "高市場影響主題、高品質財經來源、具明確資產關聯"
-    },
-    {
       "title": "中國連續25個月增持黃金 儲備躍居全球第三 僅次於美、德",
       "summary": "中國連續25個月增持黃金 儲備躍居全球第三 僅次於美、德 鉅亨網",
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RSS04dFVJRzBZVU5vWE1iLU9UdXphWlFNT2ZTT285blNjTzVvS20xM21MTmFmdS1wZHZEMVg4QmJ6c1h1X1RZUzZDT1FjajQ?oc=5",
       "published": "Wed, 09 Dec 2026 12:20:07 GMT",
       "topic": "黃金",
-      "rank": 5,
-      "importance_score": 69,
+      "rank": 4,
+      "importance_score": 71,
       "related_assets": [
         "Gold",
         "USD",
         "UST"
+      ],
+      "why_selected": "高品質財經來源、具明確資產關聯"
+    },
+    {
+      "title": "〈美股早盤〉輝達反彈救援AI股！主要指數開高 道瓊拚終結連三黑",
+      "summary": "〈美股早盤〉輝達反彈救援AI股！主要指數開高 道瓊拚終結連三黑 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IR2UwVmE0d01LZkZnajR3OUNnWjF5ZGYxXzNiVTZha2lIMV80TlQ3OUllUXlQTHlrcFJ1SmRXaUZpdkNjWFZhM09aSVoxZ1E?oc=5",
+      "published": "Tue, 08 Dec 2026 14:40:37 GMT",
+      "topic": "AI / 半導體",
+      "rank": 5,
+      "importance_score": 67,
+      "related_assets": [
+        "SOX",
+        "Nasdaq",
+        "TSM / NVDA"
       ],
       "why_selected": "高品質財經來源、具明確資產關聯"
     }
