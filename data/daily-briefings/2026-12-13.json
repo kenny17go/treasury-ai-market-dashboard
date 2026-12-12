@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-13",
+  "status": "verified",
+  "headline": "下週全球央行決策密集，台灣算力投資與美國科技指數調整帶來新商機，銀行股風險及跨境資金流值得關注。",
+  "articles": [
+    {
+      "category": "全球利率",
+      "title": "歐英日央行下週決策，市場預期升息",
+      "summary": "Reuters 12月11日預告，歐洲央行、英國央行及日本央行下週將公布利率決策，市場預期三者升息；挪威及瑞典則預期維持利率。美國零售銷售及企業財報亦將公布。",
+      "importance": "各國政策差異可能改變跨幣別利差及避險成本。",
+      "impact": "關注 EUR、GBP、JPY 利率曲線與 CCS 報價；升息仍是預期而非決議。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/business/take-five/global-markets-themes-graphic-2026-12-11/",
+          "publishedDate": "2026-12-11"
+        }
+      ],
+      "metrics": [],
+      "visuals": [
+        {
+          "type": "flow",
+          "title": "下週政策預期",
+          "steps": [
+            "歐洲、英國、日本：預期升息",
+            "挪威、瑞典：預期持平"
+          ],
+          "caption": "市場預期，非正式決議。"
+        }
+      ]
+    },
+    {
+      "category": "台灣經濟",
+      "title": "台灣規劃十年3.3兆元先進算力投資",
+      "summary": "聯合新聞網12月12日報導，總統於11日算力中心動土典禮提出公私協力帶動約1,000億美元投資，建置至少2GW先進算力設施，並發展自主AI模型及應用平台。",
+      "importance": "長期算力建設涉及電力、設備及資本密集型融資。",
+      "impact": "可追蹤專案融資、聯貸、公司債及利率避險需求；政策目標不等於已承諾資金。",
+      "sources": [
+        {
+          "publisher": "聯合新聞網",
+          "url": "https://udn.com/news/index?f_ART_ID=402753",
+          "publishedDate": "2026-12-12"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "投資目標",
+          "value": "約3.3兆元"
+        },
+        {
+          "label": "算力設施目標",
+          "value": "至少2 GW"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "category": "AI科技",
+      "title": "Anthropic 將於12月21日納入 Nasdaq 100",
+      "summary": "Reuters 12月12日報導，Anthropic 將於12月21日加入 Nasdaq 100 指數。指數成分調整可能引發追蹤基金重新配置。",
+      "importance": "被動基金的調整需求與公司基本面是不同的價格驅動因素。",
+      "impact": "留意生效日前後成交量及ETF調整；尚未核實權重與實際買盤金額。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/",
+          "publishedDate": "2026-12-12"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "預定生效",
+          "value": "12月21日"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "category": "銀行金融",
+      "title": "美國銀行股指數較高點回落20.6%",
+      "summary": "Reuters 12月11日報導，美國銀行股指數較8月高點下跌20.6%，即使科技股當日反彈，銀行股仍承壓。",
+      "importance": "銀行股價格反映投資人對獲利與風險的預期，但不等於銀行已發生信用損失。",
+      "impact": "關注銀行信用利差、融資成本及授信品質，不以股價跌幅直接推算損失。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/",
+          "publishedDate": "2026-12-11"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "較8月高點跌幅",
+          "value": "20.6%"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "category": "台灣資金流",
+      "title": "外資賣超501億元，賣超前八名均為ETF",
+      "summary": "中央社12月11日晚間股市新聞列表指出，外資當日賣超501億元，賣超前八名均為ETF；三大法人合計賣超707.89億元。",
+      "importance": "ETF次級市場交易不等於初級市場贖回，更不等於外匯匯出。",
+      "impact": "下週比對ETF流通單位數及實際申贖，才能評估投信換匯需求。",
+      "sources": [
+        {
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/list/ass.aspx",
+          "publishedDate": "2026-12-11"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "外資賣超",
+          "value": "501億元"
+        },
+        {
+          "label": "三大法人賣超",
+          "value": "707.89億元"
+        }
+      ],
+      "visuals": []
+    }
+  ],
+  "marketMonitor": [
+    {
+      "label": "道瓊 12/11收盤",
+      "value": "-0.31%"
+    },
+    {
+      "label": "S&P 500 12/11收盤",
+      "value": "+0.28%"
+    },
+    {
+      "label": "Nasdaq 12/11收盤",
+      "value": "+1.09%"
+    }
+  ],
+  "marketVisuals": [
+    {
+      "type": "bars",
+      "title": "12月11日美股收盤漲跌幅",
+      "unit": "%",
+      "data": [
+        {
+          "label": "道瓊",
+          "value": -0.31
+        },
+        {
+          "label": "S&P 500",
+          "value": 0.28
+        },
+        {
+          "label": "Nasdaq",
+          "value": 1.09
+        }
+      ],
+      "caption": "Reuters報導，非即時行情。"
+    }
+  ],
+  "tmuRadar": [
+    {
+      "label": "IRS／CCS",
+      "detail": "追蹤歐英日央行決策及跨幣別利差"
+    },
+    {
+      "label": "企業融資",
+      "detail": "追蹤台灣算力建設的實際招標及融資"
+    },
+    {
+      "label": "ETF／FX",
+      "detail": "區分次級市場交易、初級市場申贖與換匯"
+    }
+  ],
+  "conclusion": "下週優先觀察歐英日央行決策與ETF實際申贖，並追蹤算力投資是否轉化為具體融資需求。",
+  "verificationNote": "本次搜尋取得12月11至12日報導，未取得12月13日新發布的可靠新聞。台灣資金流採中央社新聞列表，算力政策採媒體報導，未核對個別官方公告。美股數據採Reuters收盤報導，未核對交易所原始資料。未核實即時匯率及IRS，不填列。"
+}
