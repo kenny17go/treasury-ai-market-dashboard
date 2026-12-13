@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-14",
+  "status": "verified",
+  "headline": "G20今日登場，台灣金融業股票部位縮水，本週央行決策與科技財報牽動風險定價。",
+  "articles": [
+    {
+      "category": "國際經貿",
+      "title": "G20今日登場，美中貿易休戰延長成焦點",
+      "summary": "Reuters 12月13日報導，G20領袖將於週一在佛州會面，美中預計討論延長明年1月10日到期的貿易休戰，但期限與條件尚未確定。AI安全與晶片管制也是議題。",
+      "importance": "關稅政策的不確定性影響企業訂單及跨境投資。",
+      "impact": "若休戰延長，企業可能調整避險期限；若談判不順，匯率波動可能增加。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/china/what-expect-this-weeks-g20-summit-2026-12-13/",
+          "publishedDate": "2026-12-13"
+        }
+      ],
+      "metrics": [],
+      "visuals": []
+    },
+    {
+      "category": "銀行金融",
+      "title": "金融三業10月股票市價減少5200億元",
+      "summary": "中央社12月13日引述金管會統計，10月底金融三業股票部位為5兆5245億元，月減5200億元或8.6%；債券部位32兆7117億元，月增7370億元。壽險海外投資占資金58.1%。",
+      "importance": "市價變動包含評價因素，不能直接視為實際賣出或匯出。",
+      "impact": "追蹤壽險避險比例、銀行債券配置及外幣流動性。",
+      "sources": [
+        {
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612130152.aspx",
+          "publishedDate": "2026-12-13"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "股票部位月減",
+          "value": "5200億元"
+        },
+        {
+          "label": "債券部位月增",
+          "value": "7370億元"
+        },
+        {
+          "label": "壽險海外投資占比",
+          "value": "58.1%"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "10月部位市價變動",
+          "unit": "億元",
+          "data": [
+            {
+              "label": "股票",
+              "value": -5200
+            },
+            {
+              "label": "債券",
+              "value": 7370
+            }
+          ],
+          "caption": "非實際交易流量。"
+        }
+      ]
+    },
+    {
+      "category": "台灣利率",
+      "title": "央行17日決策，學者預期可能升息半碼",
+      "summary": "中央社12月13日報導，學者認為匯率與通膨考量可能促使央行升息半碼，但經濟分化及貸款負擔仍是限制，房市信用管制預期維持審慎。",
+      "importance": "台幣利率與企業籌資成本可能重新定價。",
+      "impact": "關注TWD IRS與浮動利率負債避險；半碼為預測而非決議。",
+      "sources": [
+        {
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/list/aie.aspx",
+          "publishedDate": "2026-12-13"
+        }
+      ],
+      "metrics": [],
+      "visuals": []
+    },
+    {
+      "category": "AI科技",
+      "title": "Oracle與Micron本週財報，AI投資回收受檢驗",
+      "summary": "Barron's 12月13日報導，Oracle預定週一公布財報，Micron預定週四公布；美國商務部長亦預定週四就AI晶片出口監管作證。",
+      "importance": "財報與政策可能同時影響科技股風險溢酬。",
+      "impact": "觀察資本支出、現金流及記憶體需求，並重評FCN波動率與KI距離。",
+      "sources": [
+        {
+          "publisher": "Barron's",
+          "url": "https://www.barrons.com/articles/inflation-home-sales-oracle-micron-stock-market-cea1cf92",
+          "publishedDate": "2026-12-13"
+        }
+      ],
+      "metrics": [],
+      "visuals": []
+    },
+    {
+      "category": "全球市場",
+      "title": "英日升息預期升溫，年底匯率風險仍高",
+      "summary": "金融時報12月13日報導，市場估計英國央行升息一碼機率為75%，日本央行則普遍預期由1.25%升至1.5%；美股12月迄今約跌3.8%。",
+      "importance": "政策預期已部分反映在價格，決議後指引可能比升息本身更重要。",
+      "impact": "追蹤GBP及JPY利率曲線、CCS與匯率波動；預測不代表正式決議。",
+      "sources": [
+        {
+          "publisher": "Financial Times",
+          "url": "https://www.ft.com/content/60e601ab-491f-4203-a3ac-46c48cd3e8c6",
+          "publishedDate": "2026-12-13"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "英央行升息機率（市場估計）",
+          "value": "75%"
+        },
+        {
+          "label": "日本政策利率預期",
+          "value": "1.5%"
+        }
+      ],
+      "visuals": []
+    }
+  ],
+  "marketMonitor": [
+    {
+      "label": "台股12/11收盤跌幅",
+      "value": "-5.31%"
+    },
+    {
+      "label": "美股12月迄今（12/13報導）",
+      "value": "約-3.8%"
+    }
+  ],
+  "tmuRadar": [
+    {
+      "label": "TWD IRS",
+      "detail": "關注17日央行決策與企業避險需求"
+    },
+    {
+      "label": "FX／CCS",
+      "detail": "追蹤G20談判及英日政策指引"
+    },
+    {
+      "label": "FCN",
+      "detail": "觀察科技財報與波動率"
+    }
+  ],
+  "conclusion": "優先關注G20貿易談判及台灣央行決策，並區分金融業部位市價變動與實際資金流。",
+  "verificationNote": "查詢12月13日報導及中央社新聞列表；台股跌幅由中央社12月11日報導支持，未核對交易所原始資料。未核實即時匯率及IRS，不填列。央行預期非決議。",
+  "marketVisuals": []
+}
