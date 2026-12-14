@@ -1,18 +1,18 @@
 {
-  "as_of": "2026-12-11T23:58:49.030841+00:00",
+  "as_of": "2026-12-14T12:57:37.218129+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
   "items": [
     {
-      "title": "〈貴金屬盤後〉Fed明年預料進一步升息 黃金周線下跌1.7%",
-      "summary": "〈貴金屬盤後〉Fed明年預料進一步升息 黃金周線下跌1.7% 鉅亨網",
+      "title": "川普要求降息遭Fed沃勒無視！警告：過早降息恐推高美債殖利率、反增借貸成本",
+      "summary": "川普要求降息遭Fed沃勒無視！警告：過早降息恐推高美債殖利率、反增借貸成本 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nZ01oR0NkZ1NUQkFDcHREYkFSaU5UQUVLaDhWclZHV2lZd2Zkb2R3aUpOUEkwU2d5TWlIblVDZnoyODBqZlJoLTlYdFNCUmM?oc=5",
-      "published": "Fri, 11 Dec 2026 22:57:16 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYbURUMUdXNFBhNElWNHhhellOLXhvb1JUQ2FWeDRUc0E1TTNPcEI3MnIyaVpvZWRxTk9HY1A5T19kcGV4NzR2amM1N0lNQWM?oc=5",
+      "published": "Sat, 12 Dec 2026 05:10:09 GMT",
       "topic": "Fed / 利率",
       "rank": 1,
-      "importance_score": 87,
+      "importance_score": 100,
       "related_assets": [
         "UST",
         "USD",
@@ -21,14 +21,14 @@
       "why_selected": "高市場影響主題、高品質財經來源、時效性高"
     },
     {
-      "title": "Fed二度升息！美11月CPI今晚登場 專家：股債金迎來大考 0.3%核心CPI成關鍵紅線",
-      "summary": "Fed二度升息！美11月CPI今晚登場 專家：股債金迎來大考 0.3%核心CPI成關鍵紅線 鉅亨網",
+      "title": "Fed再升息 為何美股牛市仍可望延續？",
+      "summary": "Fed再升息 為何美股牛市仍可望延續？ 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1EcXRXMlZwRjFBTVVmdjV6X3VwVXpKWnB0aUJFd1Z6RC1pSEY5VGROY0E0LTVVZnlDakpyX1ZCQ2o2NU5RQXNwVFQwNy01Ync?oc=5",
-      "published": "Thu, 10 Dec 2026 07:00:07 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LWl9GZ3NpS0NHMGpTMWptdXgycVpiWjNLMHlGNDFnaF9qNHUzOW1pQzdQa09pNXUwQjlBZ3pFVWhIS3FGMVpmenRpbk9wSnc?oc=5",
+      "published": "Sat, 12 Dec 2026 02:50:04 GMT",
       "topic": "Fed / 利率",
       "rank": 2,
-      "importance_score": 86,
+      "importance_score": 83,
       "related_assets": [
         "UST",
         "USD",
@@ -37,14 +37,14 @@
       "why_selected": "高市場影響主題、高品質財經來源、時效性高"
     },
     {
-      "title": "AI基建虛胖？德州67%資料中心計畫還沒找到客戶",
-      "summary": "AI基建虛胖？德州67%資料中心計畫還沒找到客戶 鉅亨網",
+      "title": "〈美股盤後〉黃仁勳國會致歉、AI融資警報響 道瓊狂瀉逾1580點 台積ADR摔近5%",
+      "summary": "〈美股盤後〉黃仁勳國會致歉、AI融資警報響 道瓊狂瀉逾1580點 台積ADR摔近5% 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE93NU0tQXNDcGloc1ZJT0YyMDRqMmYxWTZZQkZncHFTd1FvRmtsdlpqU2JBeFpnOXBibUMxQ3FYd3JqWXZGZndhel9zOEYtWkE?oc=5",
-      "published": "Fri, 11 Dec 2026 21:34:29 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAtRkdUVGROY1ZNbF9fR0Y0ZXdCODhoYUxWQl9Ta1ZsUWd0S2trREQzNkNOcDlacFJweEF6aE53V1FJVGc1OUlETUNRVkduSjQ?oc=5",
+      "published": "Fri, 11 Dec 2026 15:59:39 GMT",
       "topic": "AI / 半導體",
       "rank": 3,
-      "importance_score": 66,
+      "importance_score": 71,
       "related_assets": [
         "SOX",
         "Nasdaq",
@@ -53,30 +53,30 @@
       "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
     {
-      "title": "〈房產〉房市爆冷 房仲全聯會急喊話台灣央行修訂標準並再放寬換屋管制",
-      "summary": "〈房產〉房市爆冷 房仲全聯會急喊話台灣央行修訂標準並再放寬換屋管制 鉅亨網",
+      "title": "〈美股盤後〉晶片股反彈仍難翻身！道瓊、標普週跌逾3% 那指終止連二週漲",
+      "summary": "〈美股盤後〉晶片股反彈仍難翻身！道瓊、標普週跌逾3% 那指終止連二週漲 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3aldxZ1dWV3dfQXVFOV9xUFQ2X0ZYWTFqV3EteXFrRVBPaTh2X0xKYWNOY3BWVVVXQ3BYZ3FrS001dlRTdzJLanRqWUlnaHc?oc=5",
-      "published": "Fri, 11 Dec 2026 04:48:56 GMT",
-      "topic": "台灣",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xQ01IX1BvMmoxb3FMQUhfOUdXOG80VGNlaFFEOV9RMGFMc1A0N0FuTHd5ekRORzg2Vl9CT0I2SHM1b2lDN2xzUGlTbTUzQXM?oc=5",
+      "published": "Fri, 11 Dec 2026 21:45:20 GMT",
+      "topic": "AI / 半導體",
       "rank": 4,
-      "importance_score": 61,
+      "importance_score": 69,
       "related_assets": [
-        "TAIEX",
-        "TWD",
-        "TSM"
+        "SOX",
+        "Nasdaq",
+        "TSM / NVDA"
       ],
       "why_selected": "高品質財經來源、具明確資產關聯"
     },
     {
-      "title": "〈能源盤後〉中東油輪遇襲支撐油價！布蘭特站回90美元 供應過剩仍壓抑漲勢",
-      "summary": "〈能源盤後〉中東油輪遇襲支撐油價！布蘭特站回90美元 供應過剩仍壓抑漲勢 鉅亨網",
+      "title": "油價暴跌送佳節驚喜！美國航空股飆出今年最猛漲勢 明年成本壓力仍大",
+      "summary": "油價暴跌送佳節驚喜！美國航空股飆出今年最猛漲勢 明年成本壓力仍大 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CR0xmWHJ4NnJtazZGdFR2SnFIR0NzVnZfVnJGWXZmWmVlaEptbW5KdkU2Q3FlQ2ZRWUdMem5aZ3ZaMld5X3FHV3Y2a2pNUms?oc=5",
-      "published": "Thu, 10 Dec 2026 21:21:02 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9nSG5iekdvajBuTGx6NlZ1ZnRQeXNxdnhyREhFWUNSU3RteDQycDRpa3AxZWtkOFdya1ZyTXQxMDhTN044TmVWS2d0WncxMHM?oc=5",
+      "published": "Sat, 12 Dec 2026 10:30:05 GMT",
       "topic": "能源",
       "rank": 5,
-      "importance_score": 65,
+      "importance_score": 61,
       "related_assets": [
         "WTI / Brent",
         "Inflation",
