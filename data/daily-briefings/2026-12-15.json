@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-15",
+  "status": "verified",
+  "headline": "G20美中談判待揭曉，台股反彈力道有限，Oracle新增合約與出口管制形成對照。",
+  "articles": [
+    {
+      "category": "國際經貿",
+      "title": "G20美中關稅談判在即",
+      "summary": "Reuters 12月14日報導，美中領袖在佛州G20峰會期間預定於週二會談，關稅立場仍有分歧，貿易休戰能否延長尚未確定。",
+      "importance": "關稅不確定性影響跨境訂單與資本支出。",
+      "impact": "若休戰延長，企業可能調整避險期限；若談判受阻，匯率波動可能增加。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/",
+          "publishedDate": "2026-12-14"
+        }
+      ],
+      "metrics": [],
+      "visuals": []
+    },
+    {
+      "category": "AI科技",
+      "title": "Oracle新增420億美元合約，積壓訂單卻下降",
+      "summary": "Reuters 12月14日報導，Oracle最新季度新增420億美元合約，但因美國先進AI晶片遠端存取新規而移除部分交易，積壓訂單下降。第三季營收展望高於市場預期，盤後股價約漲1%。",
+      "importance": "新增訂單不等於已實現營收，出口管制可能影響合約轉換。",
+      "impact": "追蹤資料中心現金流、融資成本與合約履行，評估信用及利率避險需求。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/",
+          "publishedDate": "2026-12-14"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "新增合約",
+          "value": "420億美元"
+        },
+        {
+          "label": "盤後股價",
+          "value": "約+1%"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "category": "台灣市場",
+      "title": "台股收漲213.78點，櫃買逆勢下跌",
+      "summary": "中央社12月14日報導，加權指數收37028.17點，漲0.58%，成交6153.7億元；櫃買跌1.28%，台積電收2050元、漲1.99%。早盤漲近千點後收斂。",
+      "importance": "權值股反彈未帶動中小型股同步走強。",
+      "impact": "觀察市場廣度、期貨籌碼及ETF申贖，不宜單憑指數反彈判斷資金回流。",
+      "sources": [
+        {
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612140145.aspx",
+          "publishedDate": "2026-12-14"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "加權指數",
+          "value": "37,028.17",
+          "change": "+0.58%"
+        },
+        {
+          "label": "成交金額",
+          "value": "6,153.7億元"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "12月14日台股收盤比較",
+          "unit": "%",
+          "data": [
+            {
+              "label": "加權",
+              "value": 0.58
+            },
+            {
+              "label": "櫃買",
+              "value": -1.28
+            },
+            {
+              "label": "台積電",
+              "value": 1.99
+            }
+          ],
+          "caption": "收盤漲跌幅"
+        }
+      ]
+    },
+    {
+      "category": "銀行金融",
+      "title": "金融三業與上市櫃前11月裁罰1.92億元",
+      "summary": "中央社12月14日引述金管會統計，前11月合計裁罰297案、1億9246萬元，金額年增12.23%。銀行業20案、8055萬元；保險3923萬元、證券期貨投信2536萬元、上市櫃4732萬元。",
+      "importance": "銀行業占裁罰金額約41.9%，內控與客戶資產保護仍是重點。",
+      "impact": "應檢視開戶審查、帳戶監控、理專權限及客訴處理；裁罰金額不等於全部營運損失。",
+      "sources": [
+        {
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612140257.aspx",
+          "publishedDate": "2026-12-14"
+        }
+      ],
+      "metrics": [],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "前11月裁罰金額",
+          "unit": "萬元",
+          "data": [
+            {
+              "label": "銀行",
+              "value": 8055
+            },
+            {
+              "label": "保險",
+              "value": 3923
+            },
+            {
+              "label": "證券期貨投信",
+              "value": 2536
+            },
+            {
+              "label": "上市櫃",
+              "value": 4732
+            }
+          ],
+          "caption": "金管會統計，中央社報導"
+        }
+      ]
+    },
+    {
+      "category": "全球市場",
+      "title": "美元走強，美股承壓，央行決策前市場審慎",
+      "summary": "Reuters 12月14日全球市場報導，Nasdaq跌0.4%、S&P 500跌0.6%，歐元跌0.35%至1.07美元，Brent約85美元，黃金跌1.8%至3663美元。市場估計Fed明年1月升息機率80%。上述為報導時點，非確認收盤。",
+      "importance": "美元利率預期與跨國央行政策差異可能影響避險成本。",
+      "impact": "追蹤SOFR、EUR及JPY利率曲線與CCS；升息機率並非正式決議。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-14/",
+          "publishedDate": "2026-12-14"
+        }
+      ],
+      "metrics": [],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "全球市場報導時點漲跌幅",
+          "unit": "%",
+          "data": [
+            {
+              "label": "Nasdaq",
+              "value": -0.4
+            },
+            {
+              "label": "S&P 500",
+              "value": -0.6
+            },
+            {
+              "label": "歐元",
+              "value": -0.35
+            },
+            {
+              "label": "黃金",
+              "value": -1.8
+            }
+          ],
+          "caption": "非同步收盤或即時行情"
+        }
+      ]
+    }
+  ],
+  "marketMonitor": [
+    {
+      "label": "台股12/14收盤",
+      "value": "37,028.17（+0.58%）"
+    },
+    {
+      "label": "歐元12/14報導時點",
+      "value": "1.07美元"
+    },
+    {
+      "label": "Brent 12/14報導時點",
+      "value": "約85美元/桶"
+    }
+  ],
+  "tmuRadar": [
+    {
+      "label": "IRS／CCS",
+      "detail": "追蹤美元與歐日利率曲線及跨幣別避險成本。"
+    },
+    {
+      "label": "FX／ETF",
+      "detail": "觀察美中談判及ETF實際申贖。"
+    },
+    {
+      "label": "企業融資",
+      "detail": "追蹤AI合約履行與資料中心現金流。"
+    }
+  ],
+  "conclusion": "優先關注美中談判、AI合約轉換及台股反彈廣度。",
+  "verificationNote": "查詢12月14日Reuters及中央社報導，未逐項核對官方原始公告；未核實美股最終收盤、即時匯率及IRS，不填列。",
+  "marketVisuals": []
+}
