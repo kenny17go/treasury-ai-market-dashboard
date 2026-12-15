@@ -1,57 +1,57 @@
 {
-  "as_of": "2026-12-14T12:57:35.639441+00:00",
+  "as_of": "2026-12-15T02:55:56.278638+00:00",
   "source": "U.S. Treasury / ECB",
   "rates": [
     {
       "series": "DGS2",
       "name": "美債 2年",
-      "value": 4.74,
+      "value": 4.72,
       "unit": "%",
-      "change_bps": -4.0000000000000036,
-      "date": "2026-12-11T00:00:00",
+      "change_bps": -2.000000000000046,
+      "date": "2026-12-14T00:00:00",
       "source": "U.S. Treasury"
     },
     {
       "series": "DGS5",
       "name": "美債 5年",
-      "value": 4.73,
+      "value": 4.7,
       "unit": "%",
-      "change_bps": -4.999999999999982,
-      "date": "2026-12-11T00:00:00",
+      "change_bps": -3.000000000000025,
+      "date": "2026-12-14T00:00:00",
       "source": "U.S. Treasury"
     },
     {
       "series": "DGS10",
       "name": "美債 10年",
-      "value": 4.88,
+      "value": 4.86,
       "unit": "%",
-      "change_bps": -4.999999999999982,
-      "date": "2026-12-11T00:00:00",
+      "change_bps": -1.9999999999999574,
+      "date": "2026-12-14T00:00:00",
       "source": "U.S. Treasury"
     },
     {
       "series": "DGS30",
       "name": "美債 30年",
-      "value": 5.26,
+      "value": 5.24,
       "unit": "%",
-      "change_bps": -4.0000000000000036,
-      "date": "2026-12-11T00:00:00",
+      "change_bps": -1.9999999999999574,
+      "date": "2026-12-14T00:00:00",
       "source": "U.S. Treasury"
     },
     {
       "series": "2S10S",
       "name": "2Y10Y 利差",
-      "value": 13.999999999999968,
+      "value": 14.000000000000057,
       "unit": "bps",
-      "change_bps": -0.9999999999999787,
+      "change_bps": 8.881784197001252e-14,
       "source": "U.S. Treasury derived"
     },
     {
       "series": "5S30S",
       "name": "5Y30Y 利差",
-      "value": 52.999999999999936,
+      "value": 54.0,
       "unit": "bps",
-      "change_bps": 0.9999999999999787,
+      "change_bps": 1.000000000000064,
       "source": "U.S. Treasury derived"
     },
     {

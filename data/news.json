@@ -1,88 +1,88 @@
 {
-  "as_of": "2026-12-14T12:57:37.218129+00:00",
+  "as_of": "2026-12-15T02:55:58.223386+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
   "items": [
     {
-      "title": "川普要求降息遭Fed沃勒無視！警告：過早降息恐推高美債殖利率、反增借貸成本",
-      "summary": "川普要求降息遭Fed沃勒無視！警告：過早降息恐推高美債殖利率、反增借貸成本 鉅亨網",
+      "title": "〈貴金屬盤後〉Fed徘徊在高點打壓金價 現貨黃金盤中一度挫2%",
+      "summary": "〈貴金屬盤後〉Fed徘徊在高點打壓金價 現貨黃金盤中一度挫2% 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYbURUMUdXNFBhNElWNHhhellOLXhvb1JUQ2FWeDRUc0E1TTNPcEI3MnIyaVpvZWRxTk9HY1A5T19kcGV4NzR2amM1N0lNQWM?oc=5",
-      "published": "Sat, 12 Dec 2026 05:10:09 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mTXZ4cnNHYlZTSDNJSEpVWDhYSXNSNV83YXZNZFRIZlo0bXFmNElKM0pZN01ub1Y3VVI5QWZ5cUQtbDYzWGJkV2l0OGwteXM?oc=5",
+      "published": "Mon, 14 Dec 2026 23:12:12 GMT",
       "topic": "Fed / 利率",
       "rank": 1,
-      "importance_score": 100,
+      "importance_score": 80,
       "related_assets": [
         "UST",
         "USD",
         "Equity"
-      ],
-      "why_selected": "高市場影響主題、高品質財經來源、時效性高"
-    },
-    {
-      "title": "Fed再升息 為何美股牛市仍可望延續？",
-      "summary": "Fed再升息 為何美股牛市仍可望延續？ 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LWl9GZ3NpS0NHMGpTMWptdXgycVpiWjNLMHlGNDFnaF9qNHUzOW1pQzdQa09pNXUwQjlBZ3pFVWhIS3FGMVpmenRpbk9wSnc?oc=5",
-      "published": "Sat, 12 Dec 2026 02:50:04 GMT",
-      "topic": "Fed / 利率",
-      "rank": 2,
-      "importance_score": 83,
-      "related_assets": [
-        "UST",
-        "USD",
-        "Equity"
-      ],
-      "why_selected": "高市場影響主題、高品質財經來源、時效性高"
-    },
-    {
-      "title": "〈美股盤後〉黃仁勳國會致歉、AI融資警報響 道瓊狂瀉逾1580點 台積ADR摔近5%",
-      "summary": "〈美股盤後〉黃仁勳國會致歉、AI融資警報響 道瓊狂瀉逾1580點 台積ADR摔近5% 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAtRkdUVGROY1ZNbF9fR0Y0ZXdCODhoYUxWQl9Ta1ZsUWd0S2trREQzNkNOcDlacFJweEF6aE53V1FJVGc1OUlETUNRVkduSjQ?oc=5",
-      "published": "Fri, 11 Dec 2026 15:59:39 GMT",
-      "topic": "AI / 半導體",
-      "rank": 3,
-      "importance_score": 71,
-      "related_assets": [
-        "SOX",
-        "Nasdaq",
-        "TSM / NVDA"
       ],
       "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
     {
-      "title": "〈美股盤後〉晶片股反彈仍難翻身！道瓊、標普週跌逾3% 那指終止連二週漲",
-      "summary": "〈美股盤後〉晶片股反彈仍難翻身！道瓊、標普週跌逾3% 那指終止連二週漲 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xQ01IX1BvMmoxb3FMQUhfOUdXOG80VGNlaFFEOV9RMGFMc1A0N0FuTHd5ekRORzg2Vl9CT0I2SHM1b2lDN2xzUGlTbTUzQXM?oc=5",
-      "published": "Fri, 11 Dec 2026 21:45:20 GMT",
-      "topic": "AI / 半導體",
-      "rank": 4,
-      "importance_score": 69,
+      "title": "滙豐估Fed明年僅3月升息1碼 新台幣走貶非關台美利差",
+      "summary": "滙豐估Fed明年僅3月升息1碼 新台幣走貶非關台美利差 經濟日報",
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxdHpvTGtzNG9yN0VwdVFSWUVrYXB5UFQtWjRNY1BXVG1TZ3ZvNUYzY2NQbUxwRkZLUk01X0tMRTRGZDA2UmQ4R0tCa3FGVF9ZRDN3OGFnVDBLQdIBX0FVX3lxTE5FVkpPMlZOOS0teDJkbGtxck9malZULVk5a0hJd2FOWDgwTDhRWERmY2pXX1F2TE1McnhPWXNNTk5LN1FCWERrZWlEU2p4R0hXSmN2RHR5OEstLURrcU1V?oc=5",
+      "published": "Mon, 14 Dec 2026 08:36:45 GMT",
+      "topic": "Fed / 利率",
+      "rank": 2,
+      "importance_score": 77,
       "related_assets": [
-        "SOX",
-        "Nasdaq",
-        "TSM / NVDA"
+        "UST",
+        "USD",
+        "Equity"
       ],
-      "why_selected": "高品質財經來源、具明確資產關聯"
+      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
     {
-      "title": "油價暴跌送佳節驚喜！美國航空股飆出今年最猛漲勢 明年成本壓力仍大",
-      "summary": "油價暴跌送佳節驚喜！美國航空股飆出今年最猛漲勢 明年成本壓力仍大 鉅亨網",
+      "title": "網路安全成年度最強主題：美股「網安三巨頭」股價全部翻倍",
+      "summary": "網路安全成年度最強主題：美股「網安三巨頭」股價全部翻倍 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9nSG5iekdvajBuTGx6NlZ1ZnRQeXNxdnhyREhFWUNSU3RteDQycDRpa3AxZWtkOFdya1ZyTXQxMDhTN044TmVWS2d0WncxMHM?oc=5",
-      "published": "Sat, 12 Dec 2026 10:30:05 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sRnhQNW81SnhFbkZoWXJNNkMycWJCTlhULTBXdl8zMFdBRTNFTHRwdHdzNWNxbGt6TldJVGRybGtjSlA5ZVdkV0hiNDZ5VGs?oc=5",
+      "published": "Sat, 12 Dec 2026 11:00:21 GMT",
+      "topic": "美股",
+      "rank": 3,
+      "importance_score": 62,
+      "related_assets": [
+        "S&P 500",
+        "Nasdaq",
+        "UST"
+      ],
+      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
+    },
+    {
+      "title": "油價重挫近 6% 緩解通膨壓力，台股夜盤勁揚 779 點、BTC 持穩 47K - 鏈新聞 ABMedia",
+      "summary": "油價重挫近 6% 緩解通膨壓力，台股夜盤勁揚 779 點、BTC 持穩 47K 鏈新聞 ABMedia",
+      "source": "鏈新聞 ABMedia",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Sb1FaWnBRdnZXZ251dlpjRUNkX3BYdVlSUlY0dkxEQzdVSmdKMW5oVS1pdWdIQlFjNzM3WjZEN05sTW9oTVVPQUtBOUp4SmRYY3dscm1FZWVzdnc0dUZYSEt3?oc=5",
+      "published": "Sun, 13 Dec 2026 23:44:38 GMT",
       "topic": "能源",
-      "rank": 5,
-      "importance_score": 61,
+      "rank": 4,
+      "importance_score": 47,
       "related_assets": [
         "WTI / Brent",
         "Inflation",
         "Equity"
       ],
-      "why_selected": "高品質財經來源、具明確資產關聯"
+      "why_selected": "具明確資產關聯"
+    },
+    {
+      "title": "12/14盤後：賺了指數賠了差價！早盤看大漲衝進去追 AI，結果華通跌停、技嘉重摔逾 8%，這根本是標準「拉積出貨盤」吧？ - 鉅亨號",
+      "summary": "12/14盤後：賺了指數賠了差價！早盤看大漲衝進去追 AI，結果華通跌停、技嘉重摔逾 8%，這根本是標準「拉積出貨盤」吧？ 鉅亨號",
+      "source": "鉅亨號",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9hMFd6Mm4xeDRyTmZWT0lzMUxWMUxmaWlsdTB5UFpralZhaWxETzdTY0RDdmRlU053VWVpbDVKMk1OTFBFZ2s3QQ?oc=5",
+      "published": "Mon, 14 Dec 2026 09:00:46 GMT",
+      "topic": "AI / 半導體",
+      "rank": 5,
+      "importance_score": 37,
+      "related_assets": [
+        "SOX",
+        "Nasdaq",
+        "TSM / NVDA"
+      ],
+      "why_selected": "具明確資產關聯"
     }
   ]
 }
