@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-15T02:55:58.223386+00:00",
+  "as_of": "2026-12-15T18:47:20.252464+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
@@ -24,8 +24,8 @@
       "title": "滙豐估Fed明年僅3月升息1碼 新台幣走貶非關台美利差",
       "summary": "滙豐估Fed明年僅3月升息1碼 新台幣走貶非關台美利差 經濟日報",
       "source": "經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxdHpvTGtzNG9yN0VwdVFSWUVrYXB5UFQtWjRNY1BXVG1TZ3ZvNUYzY2NQbUxwRkZLUk01X0tMRTRGZDA2UmQ4R0tCa3FGVF9ZRDN3OGFnVDBLQdIBX0FVX3lxTE5FVkpPMlZOOS0teDJkbGtxck9malZULVk5a0hJd2FOWDgwTDhRWERmY2pXX1F2TE1McnhPWXNNTk5LN1FCWERrZWlEU2p4R0hXSmN2RHR5OEstLURrcU1V?oc=5",
-      "published": "Mon, 14 Dec 2026 08:36:45 GMT",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FMHItSFNOXzdzd19YRGtJY3EyLWNRTm9fRkJQZV9jQ0Q2MGxaLVB0ckxfd1JQYkMyMTJOX2NfZWxoNENmUmFpS1l6VFgybFRxTGlfdER2QzNqNV9uWEZjVElYNzZ1TzF3d3U0UEJ2a05RUjlCYzU00gFfQVVfeXFMTkVWSk8yVk45LS14MmRsa3FyT2ZqVlQtWTlrSEl3YU5YODBMOFFYRGZjaldfUXZMTUxyeE9Zc01OTks3UUJYRGtlaURTanhHSFdKY3ZEdHk4Sy0tRGtxTVU?oc=5",
+      "published": "Mon, 14 Dec 2026 08:38:45 GMT",
       "topic": "Fed / 利率",
       "rank": 2,
       "importance_score": 77,
@@ -37,52 +37,52 @@
       "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
     {
-      "title": "網路安全成年度最強主題：美股「網安三巨頭」股價全部翻倍",
-      "summary": "網路安全成年度最強主題：美股「網安三巨頭」股價全部翻倍 鉅亨網",
+      "title": "澳洲央行拋售36噸黃金！為何減持近半儲備？30年前錯誤將再度上演？",
+      "summary": "澳洲央行拋售36噸黃金！為何減持近半儲備？30年前錯誤將再度上演？ 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sRnhQNW81SnhFbkZoWXJNNkMycWJCTlhULTBXdl8zMFdBRTNFTHRwdHdzNWNxbGt6TldJVGRybGtjSlA5ZVdkV0hiNDZ5VGs?oc=5",
-      "published": "Sat, 12 Dec 2026 11:00:21 GMT",
-      "topic": "美股",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5uUEpiOW5rY21IZU8tREJfalZJZHhFOS1KNnhVNWVZUk5HaXFTWFZmMEhMUnc3aENabkFuVXNxd3FyTVlibWZLWElVTDZSdW8?oc=5",
+      "published": "Tue, 15 Dec 2026 05:20:04 GMT",
+      "topic": "黃金",
       "rank": 3,
+      "importance_score": 73,
+      "related_assets": [
+        "Gold",
+        "USD",
+        "UST"
+      ],
+      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
+    },
+    {
+      "title": "本周美股六大觀察變數",
+      "summary": "本周美股六大觀察變數 經濟日報",
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9odzQ2bktONzdfUkRUS0RIN2hrRXMwMS1UbVlrUzdsbU1pWTVDQy0zT21FQ0RHR1hfd3NoZ3N1am9nZWk2ci1Qc2tTLXhhZDkyc1RMbjJEMlhZd9IBX0FVX3lxTE9Ha0ZwSlhRbGtNME5ZWk9QQURrNEE3cUIzbUdNWmZDOE5zOXI4NThJbDJPTVRDN0doSXBKV0hDaFBjYTJqaExxdy1WWl9EOFREdGRGTktod2xORUJmOFdV?oc=5",
+      "published": "Mon, 14 Dec 2026 05:05:30 GMT",
+      "topic": "美股",
+      "rank": 4,
+      "importance_score": 59,
+      "related_assets": [
+        "S&P 500",
+        "Nasdaq",
+        "UST"
+      ],
+      "why_selected": "高品質財經來源、具明確資產關聯"
+    },
+    {
+      "title": "台日韓手握2.49兆美元美股 「科技美元」成美元新隱憂",
+      "summary": "台日韓手握2.49兆美元美股 「科技美元」成美元新隱憂 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53cjExSGdHOExtVW1lRFRQLWVLazBtQ1BaQlR0T3ktMmVVR2E0V0RiZTNNbmtUVDd5cHVpWWZVRlA4M25TQmRHS3VuVVhqS0k?oc=5",
+      "published": "Tue, 15 Dec 2026 01:11:01 GMT",
+      "topic": "美股",
+      "rank": 5,
       "importance_score": 62,
       "related_assets": [
         "S&P 500",
         "Nasdaq",
         "UST"
       ],
-      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
-    },
-    {
-      "title": "油價重挫近 6% 緩解通膨壓力，台股夜盤勁揚 779 點、BTC 持穩 47K - 鏈新聞 ABMedia",
-      "summary": "油價重挫近 6% 緩解通膨壓力，台股夜盤勁揚 779 點、BTC 持穩 47K 鏈新聞 ABMedia",
-      "source": "鏈新聞 ABMedia",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Sb1FaWnBRdnZXZ251dlpjRUNkX3BYdVlSUlY0dkxEQzdVSmdKMW5oVS1pdWdIQlFjNzM3WjZEN05sTW9oTVVPQUtBOUp4SmRYY3dscm1FZWVzdnc0dUZYSEt3?oc=5",
-      "published": "Sun, 13 Dec 2026 23:44:38 GMT",
-      "topic": "能源",
-      "rank": 4,
-      "importance_score": 47,
-      "related_assets": [
-        "WTI / Brent",
-        "Inflation",
-        "Equity"
-      ],
-      "why_selected": "具明確資產關聯"
-    },
-    {
-      "title": "12/14盤後：賺了指數賠了差價！早盤看大漲衝進去追 AI，結果華通跌停、技嘉重摔逾 8%，這根本是標準「拉積出貨盤」吧？ - 鉅亨號",
-      "summary": "12/14盤後：賺了指數賠了差價！早盤看大漲衝進去追 AI，結果華通跌停、技嘉重摔逾 8%，這根本是標準「拉積出貨盤」吧？ 鉅亨號",
-      "source": "鉅亨號",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9hMFd6Mm4xeDRyTmZWT0lzMUxWMUxmaWlsdTB5UFpralZhaWxETzdTY0RDdmRlU053VWVpbDVKMk1OTFBFZ2s3QQ?oc=5",
-      "published": "Mon, 14 Dec 2026 09:00:46 GMT",
-      "topic": "AI / 半導體",
-      "rank": 5,
-      "importance_score": 37,
-      "related_assets": [
-        "SOX",
-        "Nasdaq",
-        "TSM / NVDA"
-      ],
-      "why_selected": "具明確資產關聯"
+      "why_selected": "高品質財經來源、具明確資產關聯"
     }
   ]
 }
