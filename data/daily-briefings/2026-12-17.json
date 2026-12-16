@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-17",
+  "status": "complete",
+  "headline": "中信金宣布收購安泰銀，台美股市反彈，美元仍強；今日台灣及歐洲央行決策值得關注。",
+  "articles": [
+    {
+      "category": "銀行金融",
+      "title": "中信金宣布310億元收購安泰銀，尚待主管機關核准",
+      "summary": "中信金12月16日宣布擬以310億元取得安泰銀行全部股權。私募股份占39.2%，每股8.43812元；其餘60.8%每股20.6元。預計2027年3月12日召開股東會，2027年6月底至7月初交割，仍須主管機關核准。金管會表示尚未收到申請案。",
+      "importance": "不同股份的交易定價及整併後的資產規模，是銀行競爭格局的重要變化。",
+      "impact": "追蹤審查、資本籌措、員工安置與交易室整合；目前不能視為已完成併購。",
+      "sources": [
+        {
+          "publisher": "中央社／聯合新聞網",
+          "url": "https://udn.com/news/story/7239/9944606",
+          "publishedDate": "2026-12-16"
+        },
+        {
+          "publisher": "中央社／經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9944638",
+          "publishedDate": "2026-12-16"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "收購股份比例",
+          "unit": "%",
+          "data": [
+            {
+              "label": "私募股份",
+              "value": 39.2
+            },
+            {
+              "label": "其餘股份",
+              "value": 60.8
+            }
+          ],
+          "caption": "公告交易架構，尚未交割。"
+        }
+      ]
+    },
+    {
+      "category": "台灣市場",
+      "title": "台股V型反轉漲764點，新台幣收33.098",
+      "summary": "中央社12月16日報導，台股早盤一度跌逾千點，終場上漲764.46點至36,866.52點。新台幣升2分，收33.098元，兩大外匯市場成交22.985億美元。出口商在33.1元上方拋匯，外資未見大舉匯出，為交易員觀察。",
+      "importance": "股匯同步回穩，但外資回補有限，不能直接認定資金全面回流。",
+      "impact": "今日央行決策前，追蹤出口商避險、外資匯款及ETF申贖，區分反彈與持續性資金流。",
+      "sources": [
+        {
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612160280.aspx",
+          "publishedDate": "2026-12-16"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "range",
+          "title": "美元兌新台幣12月16日區間",
+          "low": 33.086,
+          "high": 33.19,
+          "close": 33.098,
+          "caption": "以每美元新台幣計價，非即時行情。"
+        }
+      ]
+    },
+    {
+      "category": "AI科技",
+      "title": "美光與蘋果達成85億美元協議，半導體股反彈",
+      "summary": "Reuters 12月16日報導，美光與蘋果達成85億美元美國製記憶體供應協議，美光收漲7.9%，費城半導體指數漲6%，輝達漲3.4%。另有媒體報導美方可能擴大對中國晶片出口，尚非正式政策。",
+      "importance": "供應鏈在地化與出口政策同時影響半導體企業訂單及資本支出。",
+      "impact": "追蹤實際交付、資本支出與現金流；FCN應重評個股波動率與KI距離。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/",
+          "publishedDate": "2026-12-16"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "12月16日半導體收盤漲幅",
+          "unit": "%",
+          "data": [
+            {
+              "label": "美光",
+              "value": 7.9
+            },
+            {
+              "label": "費半",
+              "value": 6
+            },
+            {
+              "label": "輝達",
+              "value": 3.4
+            }
+          ],
+          "caption": "美國當地收盤。"
+        }
+      ]
+    },
+    {
+      "category": "全球金融",
+      "title": "美股反彈但美元創21個月高點，利率風險未退",
+      "summary": "Reuters 12月16日報導，道瓊、S&P 500及Nasdaq分別上漲0.43%、1.17%及1.48%。美元指數報106.59、升0.72%，美債殖利率上升；美國11月零售銷售持平。",
+      "importance": "股票反彈與美元走強並存，顯示風險偏好改善不必然伴隨貨幣政策轉鬆。",
+      "impact": "追蹤SOFR曲線及美元融資成本；美元指數為報導時點，不視為即時或正式收盤。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-16/",
+          "publishedDate": "2026-12-16"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "美股12月16日收盤漲幅",
+          "unit": "%",
+          "data": [
+            {
+              "label": "道瓊",
+              "value": 0.43
+            },
+            {
+              "label": "S&P 500",
+              "value": 1.17
+            },
+            {
+              "label": "Nasdaq",
+              "value": 1.48
+            }
+          ],
+          "caption": "美國當地收盤。"
+        }
+      ]
+    },
+    {
+      "category": "國際經濟",
+      "title": "歐元區12月綜合PMI降至51.3，央行決策受關注",
+      "summary": "Reuters 12月16日報導，歐元區12月綜合PMI初值51.3，低於11月51.9及市場預期52.0，為六個月低點，但新訂單改善。Reuters調查預期歐洲央行週四將存款利率提高至2.75%，尚非正式決議。",
+      "importance": "景氣擴張放慢與升息預期並存，增加利率曲線重新定價的不確定性。",
+      "impact": "關注ECB政策指引、EUR IRS及EUR/USD跨幣別避險成本。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/euro-zone-growth-slows-six-month-low-december-new-orders-confidence-improve-pmi-2026-12-16/",
+          "publishedDate": "2026-12-16"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "歐元區綜合PMI",
+          "unit": "指數",
+          "data": [
+            {
+              "label": "11月",
+              "value": 51.9
+            },
+            {
+              "label": "12月初值",
+              "value": 51.3
+            },
+            {
+              "label": "12月預期",
+              "value": 52
+            }
+          ],
+          "caption": "預期值非實際數據；50為榮枯分界。"
+        }
+      ]
+    }
+  ],
+  "marketMonitor": [
+    {
+      "label": "台股12/16收盤",
+      "value": "36,866.52，+764.46點"
+    },
+    {
+      "label": "USD/TWD 12/16收盤",
+      "value": "33.098"
+    },
+    {
+      "label": "美元指數12/16報導時點",
+      "value": "106.59（+0.72%）"
+    },
+    {
+      "label": "美股12/16收盤",
+      "value": "道瓊+0.43%、S&P 500 +1.17%、Nasdaq +1.48%"
+    }
+  ],
+  "tmuRadar": [
+    {
+      "label": "銀行整併",
+      "detail": "追蹤資本籌措、交易室整合及主管機關審查。"
+    },
+    {
+      "label": "FX／ETF",
+      "detail": "比對實際申贖、外資匯款及出口商避險。"
+    },
+    {
+      "label": "IRS／CCS",
+      "detail": "追蹤台灣及歐洲央行決策與美元融資成本。"
+    },
+    {
+      "label": "FCN",
+      "detail": "重評半導體標的波動率及KI距離。"
+    }
+  ],
+  "conclusion": "優先追蹤銀行整併及央行決策；股市反彈不代表美元利率風險消失。",
+  "verificationNote": "實際查詢12月16日Reuters及中央社報導，未逐項核對官方原始公告及交易所資料；未核實即時匯率、美債殖利率點位與IRS報價，不填列。",
+  "marketVisuals": [
+    {
+      "type": "bars",
+      "title": "美股12月16日收盤漲幅",
+      "unit": "%",
+      "data": [
+        {
+          "label": "道瓊",
+          "value": 0.43
+        },
+        {
+          "label": "S&P 500",
+          "value": 1.17
+        },
+        {
+          "label": "Nasdaq",
+          "value": 1.48
+        }
+      ],
+      "caption": "美國當地收盤。"
+    }
+  ]
+}
