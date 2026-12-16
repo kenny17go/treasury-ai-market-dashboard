@@ -1,9 +1,25 @@
 {
-  "as_of": "2026-12-15T18:47:20.252464+00:00",
+  "as_of": "2026-12-16T02:41:50.162280+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
   "items": [
+    {
+      "title": "滙豐估Fed明年僅3月升息1碼 新台幣走貶非關台美利差",
+      "summary": "滙豐估Fed明年僅3月升息1碼 新台幣走貶非關台美利差 經濟日報",
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxdHpvTGtzNG9yN0VwdVFSWUVrYXB5UFQtWjRNY1BXVG1TZ3ZvNUYzY2NQbUxwRkZLUk01X0tMRTRGZDA2UmQ4R0tCa3FGVF9ZRDN3OGFnVDBLQdIBX0FVX3lxTE5FVkpPMlZOOS0teDJkbGtxck9malZULVk5a0hJd2FOWDgwTDhRWERmY2pXX1F2TE1McnhPWXNNTk5LN1FCWERrZWlEU2p4R0hXSmN2RHR5OEstLURrcU1V?oc=5",
+      "published": "Mon, 14 Dec 2026 08:36:45 GMT",
+      "topic": "Fed / 利率",
+      "rank": 1,
+      "importance_score": 79,
+      "related_assets": [
+        "UST",
+        "USD",
+        "Equity"
+      ],
+      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
+    },
     {
       "title": "〈貴金屬盤後〉Fed徘徊在高點打壓金價 現貨黃金盤中一度挫2%",
       "summary": "〈貴金屬盤後〉Fed徘徊在高點打壓金價 現貨黃金盤中一度挫2% 鉅亨網",
@@ -11,24 +27,8 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mTXZ4cnNHYlZTSDNJSEpVWDhYSXNSNV83YXZNZFRIZlo0bXFmNElKM0pZN01ub1Y3VVI5QWZ5cUQtbDYzWGJkV2l0OGwteXM?oc=5",
       "published": "Mon, 14 Dec 2026 23:12:12 GMT",
       "topic": "Fed / 利率",
-      "rank": 1,
-      "importance_score": 80,
-      "related_assets": [
-        "UST",
-        "USD",
-        "Equity"
-      ],
-      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
-    },
-    {
-      "title": "滙豐估Fed明年僅3月升息1碼 新台幣走貶非關台美利差",
-      "summary": "滙豐估Fed明年僅3月升息1碼 新台幣走貶非關台美利差 經濟日報",
-      "source": "經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FMHItSFNOXzdzd19YRGtJY3EyLWNRTm9fRkJQZV9jQ0Q2MGxaLVB0ckxfd1JQYkMyMTJOX2NfZWxoNENmUmFpS1l6VFgybFRxTGlfdER2QzNqNV9uWEZjVElYNzZ1TzF3d3U0UEJ2a05RUjlCYzU00gFfQVVfeXFMTkVWSk8yVk45LS14MmRsa3FyT2ZqVlQtWTlrSEl3YU5YODBMOFFYRGZjaldfUXZMTUxyeE9Zc01OTks3UUJYRGtlaURTanhHSFdKY3ZEdHk4Sy0tRGtxTVU?oc=5",
-      "published": "Mon, 14 Dec 2026 08:38:45 GMT",
-      "topic": "Fed / 利率",
       "rank": 2,
-      "importance_score": 77,
+      "importance_score": 78,
       "related_assets": [
         "UST",
         "USD",
@@ -37,34 +37,34 @@
       "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
     {
-      "title": "澳洲央行拋售36噸黃金！為何減持近半儲備？30年前錯誤將再度上演？",
-      "summary": "澳洲央行拋售36噸黃金！為何減持近半儲備？30年前錯誤將再度上演？ 鉅亨網",
+      "title": "〈能源盤後〉中國數據疲弱、供應過剩壓過航運攻擊 原油跌至8月低點 布油失守84美元",
+      "summary": "〈能源盤後〉中國數據疲弱、供應過剩壓過航運攻擊 原油跌至8月低點 布油失守84美元 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5uUEpiOW5rY21IZU8tREJfalZJZHhFOS1KNnhVNWVZUk5HaXFTWFZmMEhMUnc3aENabkFuVXNxd3FyTVlibWZLWElVTDZSdW8?oc=5",
-      "published": "Tue, 15 Dec 2026 05:20:04 GMT",
-      "topic": "黃金",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5zdFVHODdXZjVTX1M2V2lrWHVlRjQwQWFMajdfTDZRYVpnUmRLWGhnUDBnSjRIV19rNEIxMDJpUVJtRGdhbEZ3a1VDdmgweWM?oc=5",
+      "published": "Tue, 15 Dec 2026 21:21:29 GMT",
+      "topic": "能源",
       "rank": 3,
-      "importance_score": 73,
+      "importance_score": 74,
       "related_assets": [
-        "Gold",
-        "USD",
-        "UST"
+        "WTI / Brent",
+        "Inflation",
+        "Equity"
       ],
       "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
     {
-      "title": "本周美股六大觀察變數",
-      "summary": "本周美股六大觀察變數 經濟日報",
-      "source": "經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9odzQ2bktONzdfUkRUS0RIN2hrRXMwMS1UbVlrUzdsbU1pWTVDQy0zT21FQ0RHR1hfd3NoZ3N1am9nZWk2ci1Qc2tTLXhhZDkyc1RMbjJEMlhZd9IBX0FVX3lxTE9Ha0ZwSlhRbGtNME5ZWk9QQURrNEE3cUIzbUdNWmZDOE5zOXI4NThJbDJPTVRDN0doSXBKV0hDaFBjYTJqaExxdy1WWl9EOFREdGRGTktod2xORUJmOFdV?oc=5",
-      "published": "Mon, 14 Dec 2026 05:05:30 GMT",
-      "topic": "美股",
+      "title": "台股韓股領先全球！新興市場拚連3年勝美股 美國資金卻仍死守本土",
+      "summary": "台股韓股領先全球！新興市場拚連3年勝美股 美國資金卻仍死守本土 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ZeDVraUEyZkRmQ2o1eGJFamhJb3cwVnBmVHJYTXhDbjl6OG55a3VwU21zYkFJVmVvLTRTbGpsZWI2NUliUHFwZ1ZVU254ZWs?oc=5",
+      "published": "Tue, 15 Dec 2026 22:09:46 GMT",
+      "topic": "台灣",
       "rank": 4,
-      "importance_score": 59,
+      "importance_score": 69,
       "related_assets": [
-        "S&P 500",
-        "Nasdaq",
-        "UST"
+        "TAIEX",
+        "TWD",
+        "TSM"
       ],
       "why_selected": "高品質財經來源、具明確資產關聯"
     },
