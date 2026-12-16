@@ -1,18 +1,18 @@
 {
-  "as_of": "2026-12-16T02:41:50.162280+00:00",
+  "as_of": "2026-12-16T11:16:49.067143+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
   "items": [
     {
-      "title": "滙豐估Fed明年僅3月升息1碼 新台幣走貶非關台美利差",
-      "summary": "滙豐估Fed明年僅3月升息1碼 新台幣走貶非關台美利差 經濟日報",
-      "source": "經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxdHpvTGtzNG9yN0VwdVFSWUVrYXB5UFQtWjRNY1BXVG1TZ3ZvNUYzY2NQbUxwRkZLUk01X0tMRTRGZDA2UmQ4R0tCa3FGVF9ZRDN3OGFnVDBLQdIBX0FVX3lxTE5FVkpPMlZOOS0teDJkbGtxck9malZULVk5a0hJd2FOWDgwTDhRWERmY2pXX1F2TE1McnhPWXNNTk5LN1FCWERrZWlEU2p4R0hXSmN2RHR5OEstLURrcU1V?oc=5",
-      "published": "Mon, 14 Dec 2026 08:36:45 GMT",
+      "title": "展新投顧估聯準會2027下半年重啟降息 股債迎布局契機",
+      "summary": "展新投顧估聯準會2027下半年重啟降息 股債迎布局契機 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE03bnVKV0VnT0NQdHBXV3I3WDlGcG5GNUgySWxhTWMzbUJNRWRBX2h0eWxGajBGM2Z2R0pMUWo0UUxQR2ZTQ3ViOHNXeDVkU2s?oc=5",
+      "published": "Wed, 16 Dec 2026 10:25:07 GMT",
       "topic": "Fed / 利率",
       "rank": 1,
-      "importance_score": 79,
+      "importance_score": 81,
       "related_assets": [
         "UST",
         "USD",
@@ -69,14 +69,14 @@
       "why_selected": "高品質財經來源、具明確資產關聯"
     },
     {
-      "title": "台日韓手握2.49兆美元美股 「科技美元」成美元新隱憂",
-      "summary": "台日韓手握2.49兆美元美股 「科技美元」成美元新隱憂 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53cjExSGdHOExtVW1lRFRQLWVLazBtQ1BaQlR0T3ktMmVVR2E0V0RiZTNNbmtUVDd5cHVpWWZVRlA4M25TQmRHS3VuVVhqS0k?oc=5",
-      "published": "Tue, 15 Dec 2026 01:11:01 GMT",
+      "title": "本周美股六大觀察變數",
+      "summary": "本周美股六大觀察變數 經濟日報",
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9odzQ2bktONzdfUkRUS0RIN2hrRXMwMS1UbVlrUzdsbU1pWTVDQy0zT21FQ0RHR1hfd3NoZ3N1am9nZWk2ci1Qc2tTLXhhZDkyc1RMbjJEMlhZd9IBX0FVX3lxTE9Ha0ZwSlhRbGtNME5ZWk9QQURrNEE3cUIzbUdNWmZDOE5zOXI4NThJbDJPTVRDN0doSXBKV0hDaFBjYTJqaExxdy1WWl9EOFREdGRGTktod2xORUJmOFdV?oc=5",
+      "published": "Mon, 14 Dec 2026 05:05:30 GMT",
       "topic": "美股",
       "rank": 5,
-      "importance_score": 62,
+      "importance_score": 57,
       "related_assets": [
         "S&P 500",
         "Nasdaq",

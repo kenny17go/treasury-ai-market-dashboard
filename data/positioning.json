@@ -1,17 +1,17 @@
 {
-  "as_of": "2026-12-16T02:43:40.521899+00:00",
+  "as_of": "2026-12-16T11:19:03.510477+00:00",
   "source": "TAIFEX 三大法人-區分各期貨契約",
   "source_url": "https://www.taifex.com.tw/cht/3/futContractsDateExcel",
   "status": "ok",
   "tx_foreign": {
     "product": "臺股期貨",
     "identity": "外資",
-    "date": "2026/12/15",
-    "trade_net_contracts": -1467,
-    "oi_long_contracts": 13557,
-    "oi_short_contracts": 106986,
-    "oi_net_contracts": -93429,
-    "trade_long_contracts": 105845,
-    "trade_short_contracts": 107312
+    "date": "2026/12/16",
+    "trade_net_contracts": -8472,
+    "oi_long_contracts": 6211,
+    "oi_short_contracts": 105782,
+    "oi_net_contracts": -99571,
+    "trade_long_contracts": 79785,
+    "trade_short_contracts": 88257
   }
 }
