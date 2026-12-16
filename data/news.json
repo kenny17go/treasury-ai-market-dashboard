@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16T17:39:32.445695+00:00",
+  "as_of": "2026-12-16T23:37:23.274506+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
@@ -37,14 +37,14 @@
       "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
     {
-      "title": "2027年市場大驚奇預測：油價摔至50美元 日債表現冠全球",
-      "summary": "2027年市場大驚奇預測：油價摔至50美元 日債表現冠全球 經濟日報",
-      "source": "經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Ia2ZkYnBQTE1oT3YybzZ3NFdqVUpVaGxOVDFRM1NKRFdEMGN1YmlEV0pvTXJzSlE1ZTJGa05NekRmTjBTT2piNEhfa1lxM0hKekJ4R3puckZMd9IBX0FVX3lxTE5oY1dYWmpoWXRBUlVwc0s3NTFGSU1TTkJHZ183SjFXMXNBa3RLb3BFOTVfVjBVdXhTWjJST001Rlowc245QmVzclNyRFNMUkI4RnVGdWJFclJIcUM2MVZZ?oc=5",
-      "published": "Wed, 16 Dec 2026 12:43:50 GMT",
+      "title": "2027年十大潛在市場驚奇！油價恐崩至50美元、白銀暴漲、日債稱霸全球",
+      "summary": "2027年十大潛在市場驚奇！油價恐崩至50美元、白銀暴漲、日債稱霸全球 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE52SHBFdEhWVE9CTW53NHcwM01uZi00ekRlZTFyZFlfWndnbjVDYS1QRmRkejZWRk9BalQ4bS1ZLXBnLUhkVlJYVk9xaEhUSWs?oc=5",
+      "published": "Wed, 16 Dec 2026 22:05:17 GMT",
       "topic": "能源",
       "rank": 3,
-      "importance_score": 68,
+      "importance_score": 69,
       "related_assets": [
         "WTI / Brent",
         "Inflation",
@@ -53,34 +53,34 @@
       "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
     {
-      "title": "台日韓手握2.49兆美元美股 「科技美元」成美元新隱憂",
-      "summary": "台日韓手握2.49兆美元美股 「科技美元」成美元新隱憂 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53cjExSGdHOExtVW1lRFRQLWVLazBtQ1BaQlR0T3ktMmVVR2E0V0RiZTNNbmtUVDd5cHVpWWZVRlA4M25TQmRHS3VuVVhqS0k?oc=5",
-      "published": "Tue, 15 Dec 2026 01:11:01 GMT",
-      "topic": "美股",
+      "title": "2027年市場大驚奇預測：油價摔至50美元 日債表現冠全球",
+      "summary": "2027年市場大驚奇預測：油價摔至50美元 日債表現冠全球 經濟日報",
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Ia2ZkYnBQTE1oT3YybzZ3NFdqVUpVaGxOVDFRM1NKRFdEMGN1YmlEV0pvTXJzSlE1ZTJGa05NekRmTjBTT2piNEhfa1lxM0hKekJ4R3puckZMd9IBX0FVX3lxTE5oY1dYWmpoWXRBUlVwc0s3NTFGSU1TTkJHZ183SjFXMXNBa3RLb3BFOTVfVjBVdXhTWjJST001Rlowc245QmVzclNyRFNMUkI4RnVGdWJFclJIcUM2MVZZ?oc=5",
+      "published": "Wed, 16 Dec 2026 12:43:50 GMT",
+      "topic": "能源",
       "rank": 4,
-      "importance_score": 64,
+      "importance_score": 66,
       "related_assets": [
-        "S&P 500",
-        "Nasdaq",
-        "UST"
+        "WTI / Brent",
+        "Inflation",
+        "Equity"
       ],
       "why_selected": "高品質財經來源、具明確資產關聯"
     },
     {
-      "title": "〈美股早盤〉上周賣壓過後主要指數開局平淡 甲骨文財報成反彈首道考驗",
-      "summary": "〈美股早盤〉上周賣壓過後主要指數開局平淡 甲骨文財報成反彈首道考驗 鉅亨網",
+      "title": "道瓊、那指今年漲幅全吐光！台股大漲27.3% 居19項指數之首",
+      "summary": "道瓊、那指今年漲幅全吐光！台股大漲27.3% 居19項指數之首 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qdVNiRTJsZ1V4SHl1a1hBUzFMeF9UM2VfdS1PamdWOTltRUhjVktORWlCbURIT0dEMjZYTVJGOGlzZi16LTBXTzQyQkxwZnc?oc=5",
-      "published": "Mon, 14 Dec 2026 14:38:03 GMT",
-      "topic": "美股",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HQ3FrNUZhMnhudVhDenFjTV94REYzMHJfQmtZOHM2Q3BLd1lsODdnQkJRcFdral9ia1RacjdTa3Q0dGpfc0hGazA1T2JtMzg?oc=5",
+      "published": "Wed, 16 Dec 2026 12:58:57 GMT",
+      "topic": "台灣",
       "rank": 5,
-      "importance_score": 58,
+      "importance_score": 62,
       "related_assets": [
-        "S&P 500",
-        "Nasdaq",
-        "UST"
+        "TAIEX",
+        "TWD",
+        "TSM"
       ],
       "why_selected": "高品質財經來源、具明確資產關聯"
     }
