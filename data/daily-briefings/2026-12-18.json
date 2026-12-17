@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-18",
+  "status": "complete",
+  "headline": "台灣與歐洲央行同步宣布升息，台美股市強彈，但台幣仍貶值。",
+  "headlineMetrics": [
+    {
+      "label": "台灣重貼現率",
+      "value": "2.125%"
+    },
+    {
+      "label": "ECB新存款利率",
+      "value": "2.75%"
+    },
+    {
+      "label": "台股收盤",
+      "value": "38,267.23",
+      "change": "+3.80%"
+    },
+    {
+      "label": "Nasdaq收盤",
+      "value": "+4.14%"
+    }
+  ],
+  "articles": [
+    {
+      "category": "台灣金融",
+      "title": "央行升息半碼至2.125%，同步鬆綁房市管制",
+      "summary": "台灣央行12月17日決議升息12.5個基點，18日起生效，重貼現率升至2.125%，結束連續十次維持利率不變。央行將2026年經濟成長預測由11.48%上修至13.50%，2027年預估7.08%；兩年CPI年增率預測分別為2.07%及2.02%。同時放寬部分不動產信用管制。",
+      "importance": "政策利率與信用管制分別處理通膨及房市問題，不能將房貸管制鬆綁解讀為全面貨幣寬鬆。",
+      "impact": "追蹤台幣IRS、存放款重新定價及銀行資金成本；後續升息並非既定路徑。",
+      "sources": [
+        {
+          "publisher": "中央銀行",
+          "url": "https://www.cbc.gov.tw/tw/cp-357-197347-b0c83-1.html",
+          "publishedDate": "2026-12-17"
+        },
+        {
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612170233.aspx",
+          "publishedDate": "2026-12-17"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "重貼現率",
+          "value": "2.125%"
+        },
+        {
+          "label": "升息幅度",
+          "value": "12.5 bp"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "央行GDP成長預測",
+          "unit": "%",
+          "data": [
+            {
+              "label": "2026年9月預測",
+              "value": 11.48
+            },
+            {
+              "label": "2026年最新預測",
+              "value": 13.5
+            },
+            {
+              "label": "2027年預測",
+              "value": 7.08
+            }
+          ],
+          "caption": "均為預測，非實際全年成長率。"
+        }
+      ]
+    },
+    {
+      "category": "全球利率",
+      "title": "ECB升息一碼，存款利率將升至2.75%",
+      "summary": "歐洲央行12月17日宣布三項政策利率各調升25個基點，23日起存款利率、主要再融資利率及邊際貸款利率分別為2.75%、2.90%及3.15%。能源價格壓力持續，央行預測2026及2027年通膨均為3.1%，2028年2.3%，2029年2.0%。",
+      "importance": "能源供給衝擊與景氣放緩並存，ECB未承諾固定利率路徑。",
+      "impact": "追蹤EUR IRS及EUR/USD跨幣別基差；不能僅憑升息推論歐元必然升值。",
+      "sources": [
+        {
+          "publisher": "ECB",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+          "publishedDate": "2026-12-17"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "新存款利率",
+          "value": "2.75%"
+        },
+        {
+          "label": "升息幅度",
+          "value": "25 bp"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "ECB通膨預測",
+          "unit": "%",
+          "data": [
+            {
+              "label": "2026",
+              "value": 3.1
+            },
+            {
+              "label": "2027",
+              "value": 3.1
+            },
+            {
+              "label": "2028",
+              "value": 2.3
+            },
+            {
+              "label": "2029",
+              "value": 2
+            }
+          ],
+          "caption": "官方預測，非實際通膨。"
+        }
+      ]
+    },
+    {
+      "category": "台灣市場",
+      "title": "台股大漲1400點，新台幣反而貶至33.12",
+      "summary": "12月17日台股收38,267.23點，上漲1,400.71點（3.8%），成交7,366.66億元；台積電收2,090元。新台幣兌美元收33.12元，貶2.2分。三大法人合計買超129.5億元，但外資賣超96.22億元。",
+      "importance": "股匯不同調顯示股市反彈不等同外資回流，須區分國內買盤與跨境資金。",
+      "impact": "比對ETF申贖、外資匯款及期貨部位，避免單憑指數反彈判斷換匯方向。",
+      "sources": [
+        {
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612170291.aspx",
+          "publishedDate": "2026-12-17"
+        },
+        {
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612170159.aspx",
+          "publishedDate": "2026-12-17"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "台股收盤",
+          "value": "38,267.23",
+          "change": "+3.80%"
+        },
+        {
+          "label": "USD/TWD收盤",
+          "value": "33.120"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "range",
+          "title": "台股12月17日價格區間",
+          "low": 37487.85,
+          "high": 38411.45,
+          "close": 38267.23,
+          "caption": "當日現貨指數，非即時行情。"
+        }
+      ]
+    },
+    {
+      "category": "全球市場",
+      "title": "美股科技股強彈，Nasdaq上漲4.14%",
+      "summary": "Reuters報導12月17日美股大幅反彈，道瓊上漲2.21%、S&P 500上漲3.19%、Nasdaq上漲4.14%，科技股領漲，輝達錄得近一個月最大單日漲幅。",
+      "importance": "科技股反彈幅度顯示風險偏好快速修復，但單日漲幅不能證明波動率已回歸常態。",
+      "impact": "重新評估FCN及ELI標的波動率、相關係數與障礙價距離，避免將反彈視為風險解除。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/",
+          "publishedDate": "2026-12-17"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "美股12月17日收盤漲幅",
+          "unit": "%",
+          "data": [
+            {
+              "label": "道瓊",
+              "value": 2.21
+            },
+            {
+              "label": "S&P 500",
+              "value": 3.19
+            },
+            {
+              "label": "Nasdaq",
+              "value": 4.14
+            }
+          ],
+          "caption": "美國當地交易日收盤，非即時行情。"
+        }
+      ]
+    },
+    {
+      "category": "AI與科技",
+      "title": "美國研擬晶片位置驗證要求，出口合規風險升高",
+      "summary": "Reuters報導，美國商務部長12月17日表示正在研擬晶片追蹤要求，可能要求製造商加入位置驗證軟體，並在晶片流入中國時停用。相關立法仍有障礙，實施時程未明。",
+      "importance": "出口管制可能由出貨端延伸至部署及使用端，增加供應鏈合規與客戶審查成本。",
+      "impact": "追蹤正式規則、適用產品與生效日期；對半導體客戶的訂單、應收帳款及融資風險進行情境評估。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/",
+          "publishedDate": "2026-12-17"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "flow",
+          "title": "出口合規傳導",
+          "steps": [
+            "研擬位置驗證規則",
+            "若正式實施，增加部署端合規要求",
+            "可能影響訂單與融資風險"
+          ],
+          "caption": "情境分析，非已生效規則。"
+        }
+      ]
+    }
+  ],
+  "marketMonitor": [
+    {
+      "label": "台股",
+      "value": "38,267.23",
+      "change": "+3.80%",
+      "asOf": "12/17收盤"
+    },
+    {
+      "label": "USD/TWD",
+      "value": "33.120",
+      "asOf": "12/17收盤"
+    },
+    {
+      "label": "道瓊",
+      "value": "+2.21%",
+      "asOf": "12/17美國收盤"
+    },
+    {
+      "label": "S&P 500",
+      "value": "+3.19%",
+      "asOf": "12/17美國收盤"
+    },
+    {
+      "label": "Nasdaq",
+      "value": "+4.14%",
+      "asOf": "12/17美國收盤"
+    }
+  ],
+  "tmuRadar": [
+    {
+      "label": "IRS／CCS",
+      "detail": "追蹤台幣及歐元利率曲線重新定價與跨幣別避險成本。"
+    },
+    {
+      "label": "FX／ETF",
+      "detail": "股匯不同調，核對實際申贖與跨境資金流。"
+    },
+    {
+      "label": "FCN／ELI",
+      "detail": "重新評估科技股波動率及障礙價風險。"
+    }
+  ],
+  "conclusion": "優先觀察央行升息後的利率曲線及股匯資金流，勿將股市反彈等同貨幣寬鬆。",
+  "verificationNote": "查詢12月17日央行、ECB、中央社及Reuters。股匯行情採媒體收盤報導，未逐項核對交易所原始資料；未取得即時IRS及美債報價，不填列。未核實圖片授權，採數據圖表。",
+  "marketVisuals": [
+    {
+      "type": "bars",
+      "title": "美股12月17日收盤漲幅",
+      "unit": "%",
+      "data": [
+        {
+          "label": "道瓊",
+          "value": 2.21
+        },
+        {
+          "label": "S&P 500",
+          "value": 3.19
+        },
+        {
+          "label": "Nasdaq",
+          "value": 4.14
+        }
+      ],
+      "caption": "美國當地交易日收盤，非即時行情。"
+    }
+  ]
+}
