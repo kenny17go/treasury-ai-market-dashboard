@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17T18:43:59.016252+00:00",
+  "as_of": "2026-12-17T22:36:14.625988+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
@@ -69,20 +69,20 @@
       "why_selected": "高品質財經來源、具明確資產關聯"
     },
     {
-      "title": "亞洲 AI 熱潮催動相關資產需求 「科技美元」榮景背後藏隱憂",
-      "summary": "亞洲 AI 熱潮催動相關資產需求 「科技美元」榮景背後藏隱憂 經濟日報",
-      "source": "經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FRGlSb0lMajgtazJjRFZJRnRGYUE5WnFGSTlMOVl6bmt4a0tMaUV1UmlheUhtUnQtdFh5bURmUGo5djI0UkN3UWN1OG9mUHZ0TnRFSHM5cmplUdIBX0FVX3lxTE9iQlZqbUtnN2FTTTZ6ZU9IQU9EWlRpTzljYnVraXJ4Q1F1NnJUSnNtbHUxMlRpQWR0ZHNIVnBRUGhMMXZham14c3FYMlRfQlBNZ3JwZDc1WHo1SlphOU5N?oc=5",
-      "published": "Tue, 15 Dec 2026 18:04:04 GMT",
-      "topic": "AI / 半導體",
+      "title": "台灣央行升息半碼！房貸試算、房市管制鬆綁、台股影響一次看 - 商業周刊",
+      "summary": "台灣央行升息半碼！房貸試算、房市管制鬆綁、台股影響一次看 商業周刊",
+      "source": "商業周刊",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mNjl0N2Vwb2RUWE95aHI4WWtOcGhXNTVJNkxsSFVUOTNRVmQ3UjAzYmV6V0syZm5ueENGZ0hHc0JqTDhhd2FDbFc5MTdKVWZxVkt4ZUFXdFRpbm5jckR2d0M4RkJIdw?oc=5",
+      "published": "Thu, 17 Dec 2026 19:42:07 GMT",
+      "topic": "Fed / 利率",
       "rank": 5,
-      "importance_score": 61,
+      "importance_score": 46,
       "related_assets": [
-        "SOX",
-        "Nasdaq",
-        "TSM / NVDA"
+        "UST",
+        "USD",
+        "Equity"
       ],
-      "why_selected": "高品質財經來源、具明確資產關聯"
+      "why_selected": "具明確資產關聯"
     }
   ]
 }
