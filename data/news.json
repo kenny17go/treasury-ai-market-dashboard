@@ -1,9 +1,25 @@
 {
-  "as_of": "2026-12-16T23:37:23.274506+00:00",
+  "as_of": "2026-12-17T04:58:53.560382+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
   "items": [
+    {
+      "title": "高盛預警：美國衰退機率上升至20% AI投資降溫+Fed升息拖累明年經濟",
+      "summary": "高盛預警：美國衰退機率上升至20% AI投資降溫+Fed升息拖累明年經濟 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5yN2dQT1F0dlQ1d1hRS05JVzY0clRzaWVDaExSSkZ5ZnhVeGRJSWhHWmFmNGJqQkM0NWxhMmRJek03NGo1RmZfZzNqOTdiX2c?oc=5",
+      "published": "Thu, 17 Dec 2026 01:15:14 GMT",
+      "topic": "Fed / 利率",
+      "rank": 1,
+      "importance_score": 85,
+      "related_assets": [
+        "UST",
+        "USD",
+        "Equity"
+      ],
+      "why_selected": "高市場影響主題、高品質財經來源、時效性高"
+    },
     {
       "title": "展新投顧估聯準會2027下半年重啟降息 股債迎布局契機",
       "summary": "展新投顧估聯準會2027下半年重啟降息 股債迎布局契機 鉅亨網",
@@ -11,24 +27,8 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE03bnVKV0VnT0NQdHBXV3I3WDlGcG5GNUgySWxhTWMzbUJNRWRBX2h0eWxGajBGM2Z2R0pMUWo0UUxQR2ZTQ3ViOHNXeDVkU2s?oc=5",
       "published": "Wed, 16 Dec 2026 10:25:07 GMT",
       "topic": "Fed / 利率",
-      "rank": 1,
-      "importance_score": 81,
-      "related_assets": [
-        "UST",
-        "USD",
-        "Equity"
-      ],
-      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
-    },
-    {
-      "title": "〈貴金屬盤後〉Fed徘徊在高點打壓金價 現貨黃金盤中一度挫2%",
-      "summary": "〈貴金屬盤後〉Fed徘徊在高點打壓金價 現貨黃金盤中一度挫2% 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mTXZ4cnNHYlZTSDNJSEpVWDhYSXNSNV83YXZNZFRIZlo0bXFmNElKM0pZN01ub1Y3VVI5QWZ5cUQtbDYzWGJkV2l0OGwteXM?oc=5",
-      "published": "Mon, 14 Dec 2026 23:12:12 GMT",
-      "topic": "Fed / 利率",
       "rank": 2,
-      "importance_score": 78,
+      "importance_score": 79,
       "related_assets": [
         "UST",
         "USD",
@@ -69,18 +69,18 @@
       "why_selected": "高品質財經來源、具明確資產關聯"
     },
     {
-      "title": "道瓊、那指今年漲幅全吐光！台股大漲27.3% 居19項指數之首",
-      "summary": "道瓊、那指今年漲幅全吐光！台股大漲27.3% 居19項指數之首 鉅亨網",
+      "title": "〈貴金屬盤後〉美元徘徊在高點打壓金價 現貨黃金盤中一度挫2%",
+      "summary": "〈貴金屬盤後〉美元徘徊在高點打壓金價 現貨黃金盤中一度挫2% 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HQ3FrNUZhMnhudVhDenFjTV94REYzMHJfQmtZOHM2Q3BLd1lsODdnQkJRcFdral9ia1RacjdTa3Q0dGpfc0hGazA1T2JtMzg?oc=5",
-      "published": "Wed, 16 Dec 2026 12:58:57 GMT",
-      "topic": "台灣",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mTXZ4cnNHYlZTSDNJSEpVWDhYSXNSNV83YXZNZFRIZlo0bXFmNElKM0pZN01ub1Y3VVI5QWZ5cUQtbDYzWGJkV2l0OGwteXM?oc=5",
+      "published": "Mon, 14 Dec 2026 23:12:12 GMT",
+      "topic": "黃金",
       "rank": 5,
-      "importance_score": 62,
+      "importance_score": 63,
       "related_assets": [
-        "TAIEX",
-        "TWD",
-        "TSM"
+        "Gold",
+        "USD",
+        "UST"
       ],
       "why_selected": "高品質財經來源、具明確資產關聯"
     }
