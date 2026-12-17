@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17T11:34:25.141058+00:00",
+  "as_of": "2026-12-17T13:52:12.091833+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
@@ -21,30 +21,14 @@
       "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
     {
-      "title": "韓國央行睽違13年重啟購金 首次買入350公斤國產實物黃金",
-      "summary": "韓國央行睽違13年重啟購金 首次買入350公斤國產實物黃金 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NYnhNYmJ5d21QZ0FMbnhEbWNOTklKVkt4RlNhS2h3Q0tvcnlFSVRaandzbWVWZzl5eGktZEdXUEsyYWlkM2xwbGx1QWRiZ28?oc=5",
-      "published": "Mon, 14 Dec 2026 12:42:49 GMT",
-      "topic": "黃金",
-      "rank": 2,
-      "importance_score": 75,
-      "related_assets": [
-        "Gold",
-        "USD",
-        "UST"
-      ],
-      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
-    },
-    {
       "title": "2027年十大潛在市場驚奇！油價恐崩至50美元、白銀暴漲、日債稱霸全球",
       "summary": "2027年十大潛在市場驚奇！油價恐崩至50美元、白銀暴漲、日債稱霸全球 鉅亨網",
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE52SHBFdEhWVE9CTW53NHcwM01uZi00ekRlZTFyZFlfWndnbjVDYS1QRmRkejZWRk9BalQ4bS1ZLXBnLUhkVlJYVk9xaEhUSWs?oc=5",
       "published": "Wed, 16 Dec 2026 22:05:17 GMT",
       "topic": "能源",
-      "rank": 3,
-      "importance_score": 69,
+      "rank": 2,
+      "importance_score": 71,
       "related_assets": [
         "WTI / Brent",
         "Inflation",
@@ -59,14 +43,14 @@
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Ia2ZkYnBQTE1oT3YybzZ3NFdqVUpVaGxOVDFRM1NKRFdEMGN1YmlEV0pvTXJzSlE1ZTJGa05NekRmTjBTT2piNEhfa1lxM0hKekJ4R3puckZMd9IBX0FVX3lxTE5oY1dYWmpoWXRBUlVwc0s3NTFGSU1TTkJHZ183SjFXMXNBa3RLb3BFOTVfVjBVdXhTWjJST001Rlowc245QmVzclNyRFNMUkI4RnVGdWJFclJIcUM2MVZZ?oc=5",
       "published": "Wed, 16 Dec 2026 12:43:50 GMT",
       "topic": "能源",
-      "rank": 4,
-      "importance_score": 66,
+      "rank": 3,
+      "importance_score": 68,
       "related_assets": [
         "WTI / Brent",
         "Inflation",
         "Equity"
       ],
-      "why_selected": "高品質財經來源、具明確資產關聯"
+      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
     {
       "title": "〈貴金屬盤後〉美元徘徊在高點打壓金價 現貨黃金盤中一度挫2%",
@@ -75,12 +59,28 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mTXZ4cnNHYlZTSDNJSEpVWDhYSXNSNV83YXZNZFRIZlo0bXFmNElKM0pZN01ub1Y3VVI5QWZ5cUQtbDYzWGJkV2l0OGwteXM?oc=5",
       "published": "Mon, 14 Dec 2026 23:12:12 GMT",
       "topic": "黃金",
-      "rank": 5,
-      "importance_score": 63,
+      "rank": 4,
+      "importance_score": 65,
       "related_assets": [
         "Gold",
         "USD",
         "UST"
+      ],
+      "why_selected": "高品質財經來源、具明確資產關聯"
+    },
+    {
+      "title": "亞洲 AI 熱潮催動相關資產需求 「科技美元」榮景背後藏隱憂",
+      "summary": "亞洲 AI 熱潮催動相關資產需求 「科技美元」榮景背後藏隱憂 經濟日報",
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FRGlSb0lMajgtazJjRFZJRnRGYUE5WnFGSTlMOVl6bmt4a0tMaUV1UmlheUhtUnQtdFh5bURmUGo5djI0UkN3UWN1OG9mUHZ0TnRFSHM5cmplUdIBX0FVX3lxTE9iQlZqbUtnN2FTTTZ6ZU9IQU9EWlRpTzljYnVraXJ4Q1F1NnJUSnNtbHUxMlRpQWR0ZHNIVnBRUGhMMXZham14c3FYMlRfQlBNZ3JwZDc1WHo1SlphOU5N?oc=5",
+      "published": "Tue, 15 Dec 2026 18:04:04 GMT",
+      "topic": "AI / 半導體",
+      "rank": 5,
+      "importance_score": 61,
+      "related_assets": [
+        "SOX",
+        "Nasdaq",
+        "TSM / NVDA"
       ],
       "why_selected": "高品質財經來源、具明確資產關聯"
     }

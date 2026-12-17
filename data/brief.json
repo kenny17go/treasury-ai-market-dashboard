@@ -12,7 +12,7 @@
   "yesterday_top": [
     "美股主要指數平均 +2.19%，風險情緒偏多。",
     "10Y 美債殖利率 4.900%。",
-    "DXY 日變動 -0.32%。"
+    "DXY 日變動 -0.38%。"
   ],
   "today_top": [
     "🇹🇼 — Taiwan｜台灣央行理監事聯席會議 / 會後記者會",
@@ -21,11 +21,11 @@
   ],
   "todays_watch": [
     "利率：10Y 日變動 +6.0 bps。",
-    "美元：DXY 日變動 -0.32%。",
-    "波動率：VIX 22.06。",
+    "美元：DXY 日變動 -0.38%。",
+    "波動率：VIX 22.21。",
     "曲線：2Y10Y +19.0 bps。"
   ],
   "today_date_taipei": "2026-12-17",
   "today_filter": "calendar date == Taipei today; news published date == Taipei today; future events forbidden",
-  "as_of": "2026-12-17T11:36:29.493017+00:00"
+  "as_of": "2026-12-17T13:54:12.887803+00:00"
 }
