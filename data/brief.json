@@ -4,7 +4,7 @@
   "bullets": [
     "主要美股指數平均變動 +4.56%。",
     "美債10年殖利率 4.990%，日變動 +9.0 bps。",
-    "自選股強勢 ARM +23.13%；較弱 SWKS -0.24%。",
+    "自選股強勢 ARM +12.79%；較弱 SWKS -0.24%。",
     "2Y10Y 利差 +18.0 bps。"
   ],
   "risk_score": 100,
@@ -12,7 +12,7 @@
   "yesterday_top": [
     "美股主要指數平均 +4.56%，風險情緒偏多。",
     "10Y 美債殖利率 4.990%。",
-    "DXY 日變動 -0.61%。"
+    "DXY 日變動 +0.03%。"
   ],
   "today_top": [
     "🇺🇸 21:30 United States｜U.S. International Transactions and Investment Position, 3rd Quarter 2026",
@@ -21,11 +21,11 @@
   ],
   "todays_watch": [
     "利率：10Y 日變動 +9.0 bps。",
-    "美元：DXY 日變動 -0.61%。",
-    "波動率：VIX 20.38。",
+    "美元：DXY 日變動 +0.03%。",
+    "波動率：VIX 20.84。",
     "曲線：2Y10Y +18.0 bps。"
   ],
   "today_date_taipei": "2026-12-18",
   "today_filter": "calendar date == Taipei today; news published date == Taipei today; future events forbidden",
-  "as_of": "2026-12-18T04:26:30.407938+00:00"
+  "as_of": "2026-12-18T10:45:36.658849+00:00"
 }
