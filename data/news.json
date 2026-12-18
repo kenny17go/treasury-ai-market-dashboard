@@ -1,88 +1,40 @@
 {
-  "as_of": "2026-12-18T10:42:41.824779+00:00",
-  "source": "Bing News RSS + Google News RSS",
+  "as_of": "2026-12-18T13:30:17.578977+00:00",
+  "source": "Bing News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
   "items": [
     {
-      "title": "2027年十大潛在市場驚奇！油價恐崩至50美元、白銀暴漲、日債稱霸全球",
-      "summary": "2027年十大潛在市場驚奇！油價恐崩至50美元、白銀暴漲、日債稱霸全球 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE52SHBFdEhWVE9CTW53NHcwM01uZi00ekRlZTFyZFlfWndnbjVDYS1QRmRkejZWRk9BalQ4bS1ZLXBnLUhkVlJYVk9xaEhUSWs?oc=5",
-      "published": "Wed, 16 Dec 2026 22:05:17 GMT",
-      "topic": "能源",
-      "rank": 1,
-      "importance_score": 73,
-      "related_assets": [
-        "WTI / Brent",
-        "Inflation",
-        "Equity"
-      ],
-      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
-    },
-    {
-      "title": "2027年市場大驚奇預測：油價摔至50美元 日債表現冠全球",
-      "summary": "2027年市場大驚奇預測：油價摔至50美元 日債表現冠全球 經濟日報",
-      "source": "經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Ia2ZkYnBQTE1oT3YybzZ3NFdqVUpVaGxOVDFRM1NKRFdEMGN1YmlEV0pvTXJzSlE1ZTJGa05NekRmTjBTT2piNEhfa1lxM0hKekJ4R3puckZMd9IBX0FVX3lxTE5oY1dYWmpoWXRBUlVwc0s3NTFGSU1TTkJHZ183SjFXMXNBa3RLb3BFOTVfVjBVdXhTWjJST001Rlowc245QmVzclNyRFNMUkI4RnVGdWJFclJIcUM2MVZZ?oc=5",
-      "published": "Wed, 16 Dec 2026 12:43:50 GMT",
-      "topic": "能源",
-      "rank": 2,
-      "importance_score": 70,
-      "related_assets": [
-        "WTI / Brent",
-        "Inflation",
-        "Equity"
-      ],
-      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
-    },
-    {
-      "title": "道瓊、那指今年漲幅全吐光！台股大漲27.3% 居19項指數之首",
-      "summary": "道瓊、那指今年漲幅全吐光！台股大漲27.3% 居19項指數之首 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HQ3FrNUZhMnhudVhDenFjTV94REYzMHJfQmtZOHM2Q3BLd1lsODdnQkJRcFdral9ia1RacjdTa3Q0dGpfc0hGazA1T2JtMzg?oc=5",
-      "published": "Wed, 16 Dec 2026 12:58:57 GMT",
-      "topic": "台灣",
-      "rank": 3,
-      "importance_score": 66,
-      "related_assets": [
-        "TAIEX",
-        "TWD",
-        "TSM"
-      ],
-      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
-    },
-    {
-      "title": "迎戰 2027 投資新局 掌握全球投資脈動 英倫聯手鉅亨網舉辦前瞻講座圓滿落幕",
-      "summary": "迎戰 2027 投資新局 掌握全球投資脈動 英倫聯手鉅亨網舉辦前瞻講座圓滿落幕 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oQlVscG5QVy1zeHRyclI4cmk0SXlwOVRGZUFfYmhpR2xkdHltQVR4eTdOUi16Z1lRNE5HQ2Rhb3Q1ZEFkV0xGc3NQejk1dDg?oc=5",
-      "published": "Fri, 18 Dec 2026 09:54:24 GMT",
-      "topic": "全球市場",
-      "rank": 4,
-      "importance_score": 55,
-      "related_assets": [
-        "Global Equity",
-        "USD",
-        "UST"
-      ],
-      "why_selected": "高品質財經來源"
-    },
-    {
-      "title": "央行12月升息有譜？台經院估最多半碼 示警企業籌資壓力",
-      "summary": "將 Yahoo 設為首選來源，在 Google 上查看更多我們的精彩報導 加入首選來源（另開新視窗） 台灣經濟研究院院長張建一。資料照 市場評估美國聯準會（Fed）12月升息機率高達九成，新台幣盤中多 ...",
+      "title": "〈貴金屬盤後〉金價再度收黑 Fed高利率料維持更長時間",
+      "summary": "黃金周二(1日)收黑，美元升值加上對利率更高更久的預期，都打壓對黃金的需求，同時投資人正在等待本周五公布的非農就業人口，盼從中推敲聯準會(Fed)可能的利率走向。 〈貴金屬盤後〉金價 ...",
       "source": "Bing News",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b250e216da0449abbe91b69004e8247&url=https%3a%2f%2ftw.news.yahoo.com%2f%25E5%25A4%25AE%25E8%25A1%258C12%25E6%259C%2588%25E5%258D%2587%25E6%2581%25AF%25E6%259C%2589%25E8%25AD%259C-%25E5%258F%25B0%25E7%25B6%2593%25E9%2599%25A2%25E4%25BC%25B0%25E6%259C%2580%25E5%25A4%259A%25E5%258D%258A%25E7%25A2%25BC-%25E7%25A4%25BA%25E8%25AD%25A6%25E4%25BC%2581%25E6%25A5%25AD%25E7%25B1%258C%25E8%25B3%2587%25E5%25A3%2593%25E5%258A%259B-040616060.html&c=6372308853735749607&mkt=en-us",
-      "published": "Tue, 24 Nov 2026 20:06:00 GMT",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2535307d2f4effbaa14c2a9bb2e2b7&url=https%3a%2f%2fnews.cnyes.com%2fnews%2fid%2f6677066&c=3917598157134881767&mkt=en-us",
+      "published": "Tue, 01 Dec 2026 14:57:00 GMT",
       "topic": "Fed / 利率",
-      "rank": 5,
-      "importance_score": 62,
+      "rank": 1,
+      "importance_score": 75,
       "related_assets": [
         "UST",
         "USD",
         "Equity"
       ],
-      "why_selected": "高市場影響主題、具明確資產關聯"
+      "why_selected": "高市場影響主題、時效性高、具明確資產關聯"
+    },
+    {
+      "title": "〈貴金屬盤後〉金價摜破4000美元、本周重挫4% 油價漲勢鞏固Fed升息預期",
+      "summary": "黃金周五(23日)跌到三個月低點，本周累計下跌4%，是逾四個月來最差單周表現，主因是能源價格上漲引發通膨疑慮，並在聯準會(Fed )下周決策會議登場前，強化美國升息展望。 〈貴金屬盤後〉油 ...",
+      "source": "Bing News",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2535307d2f4effbaa14c2a9bb2e2b7&url=https%3a%2f%2fnews.cnyes.com%2fnews%2fid%2f6636625&c=6842398529481304199&mkt=en-us",
+      "published": "Fri, 23 Oct 2026 15:59:00 GMT",
+      "topic": "Fed / 利率",
+      "rank": 2,
+      "importance_score": 73,
+      "related_assets": [
+        "UST",
+        "USD",
+        "Equity"
+      ],
+      "why_selected": "高市場影響主題、時效性高、具明確資產關聯"
     }
   ]
 }
