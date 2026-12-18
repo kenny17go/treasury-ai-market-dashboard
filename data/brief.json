@@ -1,31 +1,29 @@
 {
   "mode": "rules",
-  "headline": "市場風險情緒：偏多",
+  "headline": "市場風險情緒：中性",
   "bullets": [
-    "主要美股指數平均變動 +4.56%。",
+    "主要美股指數平均變動 +0.90%。",
     "美債10年殖利率 4.990%，日變動 +9.0 bps。",
-    "自選股強勢 ARM +12.79%；較弱 SWKS -0.24%。",
+    "自選股強勢 TSLA +3.81%；較弱 SNDK -7.77%。",
     "2Y10Y 利差 +18.0 bps。"
   ],
-  "risk_score": 100,
-  "risk_label": "偏多",
+  "risk_score": 61,
+  "risk_label": "中性",
   "yesterday_top": [
-    "美股主要指數平均 +4.56%，風險情緒偏多。",
+    "美股主要指數平均 +0.90%，風險情緒中性。",
     "10Y 美債殖利率 4.990%。",
-    "DXY 日變動 +0.09%。"
+    "DXY 日變動 +0.20%。"
   ],
   "today_top": [
-    "🇺🇸 21:30 United States｜U.S. International Transactions and Investment Position, 3rd Quarter 2026",
-    "🇺🇸 23:00 United States｜Experimental Quarterly Consumer Spending by State",
-    "🇯🇵 — Japan｜日本銀行金融政策決定會合 / 政策聲明"
+    "今日暫無已確認的高重要性事件；不以未來日期事件補位。"
   ],
   "todays_watch": [
     "利率：10Y 日變動 +9.0 bps。",
-    "美元：DXY 日變動 +0.09%。",
-    "波動率：VIX 20.81。",
+    "美元：DXY 日變動 +0.20%。",
+    "波動率：VIX 18.22。",
     "曲線：2Y10Y +18.0 bps。"
   ],
-  "today_date_taipei": "2026-12-18",
+  "today_date_taipei": "2026-12-19",
   "today_filter": "calendar date == Taipei today; news published date == Taipei today; future events forbidden",
-  "as_of": "2026-12-18T13:32:09.028685+00:00"
+  "as_of": "2026-12-18T18:17:52.504349+00:00"
 }
