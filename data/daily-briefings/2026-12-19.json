@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-19",
+  "status": "complete",
+  "headline": "日本央行升息至1.5%，台美股市續彈，但美元偏強與AI財測風險仍在。",
+  "headlineMetrics": [
+    {
+      "label": "日本新政策利率",
+      "value": "1.50%"
+    },
+    {
+      "label": "台股收盤",
+      "value": "38,437.38",
+      "change": "+0.44%"
+    },
+    {
+      "label": "USD/TWD收盤",
+      "value": "33.105"
+    },
+    {
+      "label": "Nasdaq三日累漲",
+      "value": "+7.7%"
+    }
+  ],
+  "articles": [
+    {
+      "category": "全球利率",
+      "title": "日本央行升息一碼至1.5%，創31年新高",
+      "summary": "日本央行12月18日以7比2通過升息25個基點，將無擔保隔夜拆款利率目標提高至約1.5%，12月21日生效。央行指出經濟溫和復甦，但中東局勢仍造成部分壓力。Reuters報導日圓一度升至160.75兌一美元，隨後回落至161.68，為報導時點而非正式收盤。",
+      "importance": "升息已被市場預期，日圓反應顯示政策利差與未來升息路徑比單次決議更重要。",
+      "impact": "追蹤JPY OIS、USD/JPY及跨幣別基差；若日圓快速升值，須留意套利部位平倉風險。",
+      "sources": [
+        {
+          "publisher": "日本央行",
+          "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf#page=1",
+          "publishedDate": "2026-12-18"
+        },
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/markets/asia/boj-raises-interest-rates-31-year-high-2026-12-18/",
+          "publishedDate": "2026-12-18"
+        },
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
+          "publishedDate": "2026-12-18"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "新政策利率",
+          "value": "1.50%"
+        },
+        {
+          "label": "升息幅度",
+          "value": "25 bp"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "日本政策利率調整",
+          "unit": "%",
+          "data": [
+            {
+              "label": "調整前",
+              "value": 1.25
+            },
+            {
+              "label": "12/21生效",
+              "value": 1.5
+            }
+          ],
+          "caption": "政策利率，非市場報價。"
+        }
+      ]
+    },
+    {
+      "category": "台灣市場",
+      "title": "台股漲170點，外資回補207.71億元，新台幣小升",
+      "summary": "12月18日台股早盤漲逾千點，隨後回吐漲幅，終場上漲170.15點至38,437.38點。外資買超207.71億元。新台幣收33.105元，升1.5分；台北及元太外匯市場合計成交27.91億美元，但本週新台幣仍貶0.9分。",
+      "importance": "外資現貨回補與匯率升幅有限並存，反映股票交易與實際跨境資金移動不能直接畫上等號。",
+      "impact": "比對ETF申贖、外資匯款及期貨部位；年底流動性下降時，留意出口商拋匯與避險交易的價格衝擊。",
+      "sources": [
+        {
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612180199.aspx",
+          "publishedDate": "2026-12-18"
+        },
+        {
+          "publisher": "中央社／聯合新聞網",
+          "url": "https://udn.com/news/story/7239/9949067?list_ch2_index=",
+          "publishedDate": "2026-12-18"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "台股收盤",
+          "value": "38,437.38",
+          "change": "+0.44%"
+        },
+        {
+          "label": "外資買超",
+          "value": "207.71億元"
+        },
+        {
+          "label": "USD/TWD收盤",
+          "value": "33.105"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "range",
+          "title": "USD/TWD 12/18日內區間",
+          "low": 33.072,
+          "high": 33.161,
+          "close": 33.105,
+          "caption": "每美元新台幣，非即時行情。"
+        }
+      ]
+    },
+    {
+      "category": "全球市場",
+      "title": "美股連三日上漲，Nasdaq三日累漲7.7%",
+      "summary": "Reuters報導12月18日美國三大股指均上漲逾1%，全週收高；Nasdaq近三個交易日累漲7.7%，為2025年4月以來最強三日表現。美元指數連續第八週上漲，美債殖利率小幅走高，利率期貨反映明年約兩次升息的市場預期。",
+      "importance": "股票反彈與美元、利率偏強同時出現，不能將風險偏好回升視為金融條件全面放鬆。",
+      "impact": "追蹤SOFR曲線、美元融資成本及股票隱含波動率；利率期貨定價可能隨數據變化，並非聯準會承諾。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
+          "publishedDate": "2026-12-18"
+        },
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/",
+          "publishedDate": "2026-12-18"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "Nasdaq三日累計",
+          "value": "+7.7%"
+        },
+        {
+          "label": "美元指數連漲",
+          "value": "8週"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "category": "AI科技",
+      "title": "美光財報優於預期，但財測及出口限制引發疑慮",
+      "summary": "Reuters於12月18日報導，美光前一日公布的第一季獲利優於預期，但營收展望未達投資人期待。公司指出出口限制、中國消費需求疲弱及資料中心監管對部分產品需求造成壓力。18日美股盤中報導顯示股價跌逾7%，並非已核實的收盤跌幅。",
+      "importance": "AI需求成長不代表所有記憶體產品同步受惠，估值仍取決於未來訂單、產品組合與資本支出回報。",
+      "impact": "重新評估半導體客戶的營收敏感度與FCN標的波動率；追蹤正式財測及出口規則，不將單一企業展望直接套用整個產業。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/china/micron-shares-slide-export-curbs-weak-china-demand-cloud-outlook-2026-12-18/",
+          "publishedDate": "2026-12-18"
+        },
+        {
+          "publisher": "Reuters／Euronext",
+          "url": "https://live.euronext.com/en/financial-news/stock-indexes-more-1-yen-briefly-strengthens-after-boj-hike",
+          "publishedDate": "2026-12-18"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "美光盤中跌幅",
+          "value": "逾7%"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "flow",
+          "title": "AI供應鏈風險傳導",
+          "steps": [
+            "出口限制與需求變化",
+            "營收展望及估值重新評估",
+            "可能影響融資及結構型商品風險"
+          ],
+          "caption": "情境分析，非已確認結果。"
+        }
+      ]
+    },
+    {
+      "category": "國際經貿",
+      "title": "美印臨時貿易協議進入國內程序，尚未生效",
+      "summary": "印度商工部12月18日搜尋可見的聯合聲明顯示，美印領袖於12月14日確認臨時雙邊貿易協議談判已大致完成。雙方將展開各自必要的國內程序，準備協議簽署與生效；這只是更廣泛雙邊貿易談判的第一部分。聲明本身署期12月14日。",
+      "importance": "印度與美國貿易制度若進一步調整，可能改變亞洲製造業投資與供應鏈配置，但目前不能視為關稅已正式調降。",
+      "impact": "追蹤正式文本、關稅清單、原產地規則及生效日期；評估台商印度布局衍生的外匯避險與跨境融資需求。",
+      "sources": [
+        {
+          "publisher": "印度商工部",
+          "url": "https://www.commerce.gov.in/files/2026-12/Joint%20Statement%20on%20an%20Interim%20Bilateral%20Trade%20Agreement%20Between%20the%20USA%20and%20India.pdf#page=1",
+          "publishedDate": "2026-12-14"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "flow",
+          "title": "協議進程",
+          "steps": [
+            "談判大致完成（已確認）",
+            "各自國內程序",
+            "正式簽署及生效（待確認）"
+          ],
+          "caption": "情境分析，非已確認結果。"
+        }
+      ]
+    }
+  ],
+  "marketMonitor": [
+    {
+      "label": "台股",
+      "value": "38,437.38",
+      "change": "+0.44%",
+      "asOf": "12/18收盤"
+    },
+    {
+      "label": "USD/TWD",
+      "value": "33.105",
+      "asOf": "12/18收盤"
+    },
+    {
+      "label": "USD/JPY",
+      "value": "161.68",
+      "asOf": "12/18 Reuters報導時點"
+    },
+    {
+      "label": "美股三大指數",
+      "value": "均漲逾1%",
+      "asOf": "12/18美國收盤"
+    },
+    {
+      "label": "Nasdaq",
+      "value": "+7.7%",
+      "asOf": "截至12/18三日累計"
+    }
+  ],
+  "tmuRadar": [
+    {
+      "label": "JPY／CCS",
+      "detail": "追蹤日本升息後的日圓利率曲線、跨幣別基差及套利平倉風險。"
+    },
+    {
+      "label": "FX／ETF",
+      "detail": "核對外資現貨回補、ETF申贖與實際匯款。"
+    },
+    {
+      "label": "IRS／FCN",
+      "detail": "追蹤美元利率定價及半導體個股波動率。"
+    }
+  ],
+  "conclusion": "週末優先關注日本升息後的日圓資金成本與AI企業財測，避免把股市反彈視為利率風險消失。",
+  "verificationNote": "本次查詢12月18日Reuters、中央社及日本央行公告；美印聲明署期12月14日。未逐項核對交易所原始行情，未取得美股精確收盤漲幅及即時IRS報價，不填列。圖片授權未確認，採數據卡片及圖表。台股漲幅依前收及點數計算。",
+  "marketVisuals": []
+}
