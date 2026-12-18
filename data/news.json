@@ -1,25 +1,9 @@
 {
-  "as_of": "2026-12-17T22:36:14.625988+00:00",
+  "as_of": "2026-12-18T04:23:12.771228+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
   "items": [
-    {
-      "title": "展新投顧估聯準會2027下半年重啟降息 股債迎布局契機",
-      "summary": "展新投顧估聯準會2027下半年重啟降息 股債迎布局契機 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE03bnVKV0VnT0NQdHBXV3I3WDlGcG5GNUgySWxhTWMzbUJNRWRBX2h0eWxGajBGM2Z2R0pMUWo0UUxQR2ZTQ3ViOHNXeDVkU2s?oc=5",
-      "published": "Wed, 16 Dec 2026 10:25:07 GMT",
-      "topic": "Fed / 利率",
-      "rank": 1,
-      "importance_score": 81,
-      "related_assets": [
-        "UST",
-        "USD",
-        "Equity"
-      ],
-      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
-    },
     {
       "title": "2027年十大潛在市場驚奇！油價恐崩至50美元、白銀暴漲、日債稱霸全球",
       "summary": "2027年十大潛在市場驚奇！油價恐崩至50美元、白銀暴漲、日債稱霸全球 鉅亨網",
@@ -27,8 +11,8 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE52SHBFdEhWVE9CTW53NHcwM01uZi00ekRlZTFyZFlfWndnbjVDYS1QRmRkejZWRk9BalQ4bS1ZLXBnLUhkVlJYVk9xaEhUSWs?oc=5",
       "published": "Wed, 16 Dec 2026 22:05:17 GMT",
       "topic": "能源",
-      "rank": 2,
-      "importance_score": 71,
+      "rank": 1,
+      "importance_score": 73,
       "related_assets": [
         "WTI / Brent",
         "Inflation",
@@ -43,8 +27,8 @@
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Ia2ZkYnBQTE1oT3YybzZ3NFdqVUpVaGxOVDFRM1NKRFdEMGN1YmlEV0pvTXJzSlE1ZTJGa05NekRmTjBTT2piNEhfa1lxM0hKekJ4R3puckZMd9IBX0FVX3lxTE5oY1dYWmpoWXRBUlVwc0s3NTFGSU1TTkJHZ183SjFXMXNBa3RLb3BFOTVfVjBVdXhTWjJST001Rlowc245QmVzclNyRFNMUkI4RnVGdWJFclJIcUM2MVZZ?oc=5",
       "published": "Wed, 16 Dec 2026 12:43:50 GMT",
       "topic": "能源",
-      "rank": 3,
-      "importance_score": 68,
+      "rank": 2,
+      "importance_score": 70,
       "related_assets": [
         "WTI / Brent",
         "Inflation",
@@ -53,34 +37,50 @@
       "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
     {
-      "title": "〈貴金屬盤後〉美元徘徊在高點打壓金價 現貨黃金盤中一度挫2%",
-      "summary": "〈貴金屬盤後〉美元徘徊在高點打壓金價 現貨黃金盤中一度挫2% 鉅亨網",
+      "title": "道瓊、那指今年漲幅全吐光！台股大漲27.3% 居19項指數之首",
+      "summary": "道瓊、那指今年漲幅全吐光！台股大漲27.3% 居19項指數之首 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mTXZ4cnNHYlZTSDNJSEpVWDhYSXNSNV83YXZNZFRIZlo0bXFmNElKM0pZN01ub1Y3VVI5QWZ5cUQtbDYzWGJkV2l0OGwteXM?oc=5",
-      "published": "Mon, 14 Dec 2026 23:12:12 GMT",
-      "topic": "黃金",
-      "rank": 4,
-      "importance_score": 65,
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HQ3FrNUZhMnhudVhDenFjTV94REYzMHJfQmtZOHM2Q3BLd1lsODdnQkJRcFdral9ia1RacjdTa3Q0dGpfc0hGazA1T2JtMzg?oc=5",
+      "published": "Wed, 16 Dec 2026 12:58:57 GMT",
+      "topic": "台灣",
+      "rank": 3,
+      "importance_score": 66,
       "related_assets": [
-        "Gold",
-        "USD",
-        "UST"
+        "TAIEX",
+        "TWD",
+        "TSM"
       ],
-      "why_selected": "高品質財經來源、具明確資產關聯"
+      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
     {
       "title": "台灣央行升息半碼！房貸試算、房市管制鬆綁、台股影響一次看 - 商業周刊",
       "summary": "台灣央行升息半碼！房貸試算、房市管制鬆綁、台股影響一次看 商業周刊",
       "source": "商業周刊",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mNjl0N2Vwb2RUWE95aHI4WWtOcGhXNTVJNkxsSFVUOTNRVmQ3UjAzYmV6V0syZm5ueENGZ0hHc0JqTDhhd2FDbFc5MTdKVWZxVkt4ZUFXdFRpbm5jckR2d0M4RkJIdw?oc=5",
-      "published": "Thu, 17 Dec 2026 19:42:07 GMT",
+      "published": "Fri, 18 Dec 2026 02:35:00 GMT",
       "topic": "Fed / 利率",
-      "rank": 5,
-      "importance_score": 46,
+      "rank": 4,
+      "importance_score": 48,
       "related_assets": [
         "UST",
         "USD",
         "Equity"
+      ],
+      "why_selected": "具明確資產關聯"
+    },
+    {
+      "title": "美元走強代表什麼？美元升值如何影響股票、黃金、比特幣與全球市場？ - Mitrade",
+      "summary": "美元走強代表什麼？美元升值如何影響股票、黃金、比特幣與全球市場？ Mitrade",
+      "source": "Mitrade",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSXhKbTVBX2ppaHpjX1UzZFNSbVRqb21HQm9mc0VDRkszWWNVU2ZWT09pdEJYN1p2STRKUkRZVmNqVWEwWjhYa0xMckpjZWttS0w1YjRtXzBGZkpicUZnZVI4Zm1aSWNCeU5zVTRQTWU0TWxSODJDWXp0elBfWVYwRGRRSXgyX2luVUQ3cWVyZF9nVGdUMEcxcXZpaw?oc=5",
+      "published": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "topic": "黃金",
+      "rank": 5,
+      "importance_score": 38,
+      "related_assets": [
+        "Gold",
+        "USD",
+        "UST"
       ],
       "why_selected": "具明確資產關聯"
     }
