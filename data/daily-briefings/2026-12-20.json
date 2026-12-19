@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-20",
+  "status": "complete",
+  "headline": "出口管制與AI供應鏈合規升級，日本財政支出值得追蹤",
+  "articles": [
+    {
+      "category": "台灣／科技管制",
+      "title": "美國新增47個出口管制實體，台灣10家企業入列",
+      "summary": "美國商務部擴大出口管制實體清單，中央社12月19日報導，台灣有10家企業及2名個人入列，其中2家企業適用更嚴格的管制。台灣經濟部表示將調查相關企業。",
+      "importance": "管制重點延伸至物流、貿易及伺服器供應鏈，終端用途查核的重要性提高。",
+      "impact": "若審查時間延長，可能增加出貨延遲與營運資金需求；銀行應檢視貿易融資及交易對手合規風險，不宜直接推論所有科技企業營收受損。",
+      "sources": [
+        {
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612190024.aspx",
+          "publishedDate": "2026-12-19"
+        },
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/taiwan-investigate-companies-named-new-us-tech-blacklist-2026-12-19/",
+          "publishedDate": "2026-12-19"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "新增列管實體",
+          "value": "47"
+        },
+        {
+          "label": "台灣企業",
+          "value": "10家"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "flow",
+          "title": "可能的合規傳導",
+          "steps": [
+            "出口管制擴大",
+            "終端用途審查",
+            "交貨及資金週轉壓力"
+          ],
+          "caption": "情境分析，非已確認損失。"
+        }
+      ]
+    },
+    {
+      "category": "國際／日本",
+      "title": "日本新版安保戰略提高五年防衛支出",
+      "summary": "日本內閣12月18日通過新版安全戰略，未來五年防衛支出規劃約66.3兆日圓，較原計畫增加約54%，並強化國內產業供應能力。",
+      "importance": "長期財政支出與日本貨幣政策正常化可能共同影響公債供需。",
+      "impact": "需追蹤實際預算、發債計畫及日圓利率曲線；不能僅憑支出計畫推定日圓方向。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/china/japans-biggest-postwar-military-buildup-reaches-factories-homes-2026-12-18/",
+          "publishedDate": "2026-12-18"
+        },
+        {
+          "publisher": "AP",
+          "url": "https://apnews.com/article/21a2c3c076ff168d44835b94b8f86406",
+          "publishedDate": "2026-12-18"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "五年規劃支出",
+          "value": "66.3兆日圓"
+        },
+        {
+          "label": "較原計畫",
+          "value": "+54%"
+        }
+      ]
+    },
+    {
+      "category": "台灣／半導體",
+      "title": "矽格規劃89億元投資，布局先進晶片測試",
+      "summary": "Taiwan News於12月19日報導，矽格規劃新台幣89億元投資，因應集團AI晶片測試業務及先進晶片需求。",
+      "importance": "先進測試是AI供應鏈資本支出的另一個觀察窗口。",
+      "impact": "後續應核對公司公告、設備交付與產能利用率；若投資落實，可能形成設備付款及融資需求。",
+      "sources": [
+        {
+          "publisher": "Taiwan News",
+          "url": "https://www.taiwannews.com.tw/en/news/6490729",
+          "publishedDate": "2026-12-19"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "投資規劃",
+          "value": "89億元"
+        }
+      ]
+    },
+    {
+      "category": "AI／韓國",
+      "title": "韓國尋求輸出自主AI基礎設施與服務",
+      "summary": "Reuters經Taipei Times於12月19日刊載的報導指出，韓國副總理表示希望向海外輸出本國AI基礎設施、模型與應用，已有其他國家關注其國家AI服務。",
+      "importance": "AI競爭逐步延伸至整體基礎設施與國家級服務，而不只是模型。",
+      "impact": "若形成實際海外專案，可能帶動設備出口與跨境融資；目前不能將政策意向視為已簽約訂單。",
+      "sources": [
+        {
+          "publisher": "Reuters／Taipei Times",
+          "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/19/2003869714",
+          "publishedDate": "2026-12-19"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "flow",
+          "title": "可能的產業發展",
+          "steps": [
+            "自主AI服務",
+            "海外合作",
+            "設備及服務出口"
+          ],
+          "caption": "情境分析，尚非確定訂單。"
+        }
+      ]
+    },
+    {
+      "category": "金融／資安",
+      "title": "韓國擬提高駭客犯罪刑責，因應個資外洩增加",
+      "summary": "Reuters經Taipei Times於12月19日刊載的報導指出，韓國今年通報的個資外洩事件增至原先三倍以上，政府擬將駭客犯罪最高刑期加倍並強化調查。",
+      "importance": "金融業的第三方服務、資料治理及營運韌性面臨更高要求。",
+      "impact": "銀行應持續檢視供應商權限、事件通報及資安成本；韓國提案不等同台灣法規已變更。",
+      "sources": [
+        {
+          "publisher": "Reuters／Taipei Times",
+          "url": "https://www.taipeitimes.com/News/world/archives/2026/12/19/2003869756",
+          "publishedDate": "2026-12-19"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "個資外洩通報",
+          "value": "逾3倍"
+        },
+        {
+          "label": "最高刑期規劃",
+          "value": "加倍"
+        }
+      ]
+    }
+  ],
+  "marketMonitor": [
+    {
+      "label": "行情基準",
+      "value": "12月18日最近交易日；本次未獨立核實收盤報價，不列數字"
+    },
+    {
+      "label": "台灣重貼現率",
+      "value": "2.125%（Reuters 12月17日政策決議，非即時行情）"
+    }
+  ],
+  "tmuRadar": [
+    {
+      "label": "貿易融資",
+      "detail": "優先檢視受出口管制影響的交易對手與終端用途。"
+    },
+    {
+      "label": "JPY IRS／CCS",
+      "detail": "追蹤日本預算與發債對利率曲線的影響。"
+    },
+    {
+      "label": "企業融資",
+      "detail": "追蹤先進測試設備投資與實際付款時程。"
+    }
+  ],
+  "conclusion": "下週優先追蹤出口管制執行、AI資本支出落地與日本財政融資安排，不將規劃視為實際結果。",
+  "verificationNote": "已查詢12月18至19日公開報導；部分為單一媒體來源，未取得所有原始公告及收盤報價。台灣政策利率來源：https://www.reuters.com/markets/asia/taiwan-hikes-benchmark-interest-rate-expected-2026-12-17/",
+  "marketVisuals": []
+}
