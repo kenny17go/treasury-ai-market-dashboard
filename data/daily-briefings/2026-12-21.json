@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-21",
+  "status": "complete",
+  "headline": "AI融資紀律升高、晶片管制立法推進，國銀外幣存款須剔除匯率效果觀察。",
+  "articles": [
+    {
+      "category": "銀行金融",
+      "title": "國銀外幣存款創高，但美元換算餘額反而下降",
+      "summary": "中央社12月20日引述金管會統計，10月底國銀外幣存款17兆6731億元，月增971億元，前10月增加2兆2865億元。以10月底匯率32.478換算，餘額5442億美元，月減76億美元，反映法人付款、投資匯出及資金調度。",
+      "importance": "新台幣計價餘額創高不代表實質外幣資金流入，評估銀行外幣負債應分離匯率評價與資金流量。",
+      "impact": "追蹤法人美元存款流失、短期FX Swap及年底資金調度需求，不宜單憑存款總額推定流動性充裕。",
+      "sources": [
+        {
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612200098.aspx",
+          "publishedDate": "2026-12-20"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "外幣存款",
+          "value": "17.6731兆元"
+        },
+        {
+          "label": "美元換算月變動",
+          "value": "-76億美元"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "外幣存款前六大銀行",
+          "unit": "兆元新台幣",
+          "data": [
+            {
+              "label": "中信",
+              "value": 1.9008
+            },
+            {
+              "label": "兆豐",
+              "value": 1.5733
+            },
+            {
+              "label": "台銀",
+              "value": 1.3555
+            },
+            {
+              "label": "玉山",
+              "value": 1.3449
+            },
+            {
+              "label": "北富銀",
+              "value": 1.3134
+            },
+            {
+              "label": "一銀",
+              "value": 1.2422
+            }
+          ],
+          "caption": "2026年10月底，中央社引述金管會。"
+        }
+      ]
+    },
+    {
+      "category": "國際科技",
+      "title": "美國參院通過晶片出口管制法案，仍待眾院審議",
+      "summary": "Reuters 12月20日報導，美國參院一致通過跨黨派出口管制方案，內容涉及國會對先進晶片出口的監督、晶片追蹤及推動盟友限制對中國提供先進製程設備與服務。眾院預計週一審議，尚非已生效法律。",
+      "importance": "這是前日出口管制名單之外的新立法進展，可能提高供應鏈合規成本及政策不確定性。",
+      "impact": "若完成立法，台灣晶片及設備供應商須重新評估終端用途、交貨與收款條件；銀行應加強貿易融資合規審查。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
+          "publishedDate": "2026-12-20"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "flow",
+          "title": "立法進度",
+          "steps": [
+            "參院通過",
+            "眾院審議待完成",
+            "總統簽署待確認"
+          ],
+          "caption": "後兩階段尚未確認完成。"
+        }
+      ]
+    },
+    {
+      "category": "AI與融資",
+      "title": "OpenAI傳面臨更嚴格貸款條件，信用風險受關注",
+      "summary": "Reuters 12月20日轉述金融時報消息，OpenAI貸款方據報要求更嚴格條件，包括縮短融資合約期限。Reuters明言未能獨立證實，OpenAI當時未回應。此處僅確認媒體報導存在，不確認貸款條件已改變。",
+      "importance": "AI投資分析除了營收成長，也須考慮現金消耗、長期算力承諾與再融資風險。",
+      "impact": "若融資條件確實收緊，可能提高再融資頻率及資金成本，並影響設備投資節奏；仍待公司或貸款方確認。",
+      "sources": [
+        {
+          "publisher": "Reuters（轉述金融時報）",
+          "url": "https://www.reuters.com/business/finance/openai-faces-harsher-demands-lenders-ft-reports-2026-12-20/",
+          "publishedDate": "2026-12-20"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "flow",
+          "title": "條件式信用風險傳導",
+          "steps": [
+            "融資期限縮短（假設）",
+            "再融資頻率增加",
+            "資本支出重新評估"
+          ],
+          "caption": "情境分析，非已確認結果。"
+        }
+      ]
+    },
+    {
+      "category": "金融市場",
+      "title": "台股高檔回落逾兩成，美股反彈但半導體表現分化",
+      "summary": "中央社12月20日回顧，台股12月18日收38437點，低於今年高點49968點約23.1%，但較去年底28963點仍高約32.7%。同日美股道瓊、標普500、Nasdaq及費半分別上漲1.23%、1.46%、1.92%及0.14%。",
+      "importance": "大盤反彈不代表AI供應鏈全面復甦，需觀察企業獲利及資本支出是否支持估值。",
+      "impact": "本週留意外資現貨與期貨部位、台幣走勢及避險需求；不將前一交易日美股漲幅視為今日台股必然方向。",
+      "sources": [
+        {
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612200070.aspx",
+          "publishedDate": "2026-12-20"
+        },
+        {
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612180138.aspx",
+          "publishedDate": "2026-12-18"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "台股指數比較",
+          "unit": "點",
+          "data": [
+            {
+              "label": "2025年底",
+              "value": 28963
+            },
+            {
+              "label": "2026年高點",
+              "value": 49968
+            },
+            {
+              "label": "12/18收盤",
+              "value": 38437
+            }
+          ],
+          "caption": "高點與收盤不同時點，非連續時間序列。"
+        }
+      ]
+    },
+    {
+      "category": "銀行資安",
+      "title": "法國銀行網路竊案損失估計上修至2.2億歐元，仍非定案",
+      "summary": "Reuters 12月20日報導，巴黎檢方表示Credit Mutuel Arkea網路竊案2.2億歐元損失仍屬初估，銀行先前估計為1億歐元。媒體報導事件涉及資訊服務供應商漏洞，實際損失及責任仍待調查。",
+      "importance": "銀行第三方資訊服務風險可能直接轉化為資金損失，而不只是資料外洩或營運中斷。",
+      "impact": "應檢視第三方權限、付款異常監控、資金追回機制及營運韌性；不將初估金額視為最終損失。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/legal/government/nbull-french-prosecutors-put-credit-mutuel-arkea-cyber-heist-220-million-euros-2026-12-20/",
+          "publishedDate": "2026-12-20"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "損失估計變化",
+          "unit": "億歐元",
+          "data": [
+            {
+              "label": "先前銀行估計",
+              "value": 1
+            },
+            {
+              "label": "最新初估",
+              "value": 2.2
+            }
+          ],
+          "caption": "均為估計，非最終損失。"
+        }
+      ]
+    }
+  ],
+  "marketMonitor": [
+    {
+      "label": "台股",
+      "value": "38437點（12/18收盤，約數）"
+    },
+    {
+      "label": "道瓊",
+      "value": "+1.23%（12/18收盤）"
+    },
+    {
+      "label": "S&P 500",
+      "value": "+1.46%（12/18收盤）"
+    },
+    {
+      "label": "Nasdaq",
+      "value": "+1.92%（12/18收盤）"
+    },
+    {
+      "label": "費半",
+      "value": "+0.14%（12/18收盤）"
+    },
+    {
+      "label": "匯率與公債殖利率",
+      "value": "本次未核實12/18收盤，不列數值"
+    }
+  ],
+  "tmuRadar": [
+    {
+      "label": "美元資金調度",
+      "detail": "優先追蹤法人外幣存款實質變化及年底FX Swap需求。"
+    },
+    {
+      "label": "科技企業融資",
+      "detail": "觀察算力投資付款、再融資期限與利率避險需求。"
+    },
+    {
+      "label": "貿易融資合規",
+      "detail": "追蹤美國立法進度與終端用途審查。"
+    }
+  ],
+  "conclusion": "本週優先觀察美元資金流量、AI融資紀律及出口管制立法進度；避免將名目存款成長或股市反彈直接視為基本面改善。",
+  "verificationNote": "查詢12月18日至20日公開報導；部分資料為單一媒體或轉述，未取得全部官方原始文件。OpenAI貸款條件未獨立證實。行情為12月18日收盤而非即時行情。",
+  "marketVisuals": [
+    {
+      "type": "bars",
+      "title": "12/18美股收盤漲幅",
+      "unit": "%",
+      "data": [
+        {
+          "label": "道瓊",
+          "value": 1.23
+        },
+        {
+          "label": "標普500",
+          "value": 1.46
+        },
+        {
+          "label": "Nasdaq",
+          "value": 1.92
+        },
+        {
+          "label": "費半",
+          "value": 0.14
+        }
+      ],
+      "caption": "中央社12/20報導，最近交易日收盤。"
+    }
+  ]
+}
