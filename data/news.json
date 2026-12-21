@@ -1,88 +1,88 @@
 {
-  "as_of": "2026-12-19T01:32:30.183480+00:00",
-  "source": "Bing News RSS + Google News RSS",
+  "as_of": "2026-12-21T04:30:50.190883+00:00",
+  "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
   "items": [
     {
-      "title": "2027年十大潛在市場驚奇！油價恐崩至50美元、白銀暴漲、日債稱霸全球",
-      "summary": "2027年十大潛在市場驚奇！油價恐崩至50美元、白銀暴漲、日債稱霸全球 鉅亨網",
+      "title": "高盛示警美股年末反彈恐是假突破！「4大利多」1月消退、Fed升息壓力升高",
+      "summary": "高盛示警美股年末反彈恐是假突破！「4大利多」1月消退、Fed升息壓力升高 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE52SHBFdEhWVE9CTW53NHcwM01uZi00ekRlZTFyZFlfWndnbjVDYS1QRmRkejZWRk9BalQ4bS1ZLXBnLUhkVlJYVk9xaEhUSWs?oc=5",
-      "published": "Wed, 16 Dec 2026 22:05:17 GMT",
-      "topic": "能源",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xcXJVUU5jWDRQU2xERjdHM0FyN3cybGstd251cDNmbnY5WmQwN1Y2c3FlMXpkS2ZxZVVhT2t2X2hHT2FnQk9EZmN0Y3VCYk0?oc=5",
+      "published": "Sun, 20 Dec 2026 22:09:19 GMT",
+      "topic": "Fed / 利率",
       "rank": 1,
-      "importance_score": 73,
+      "importance_score": 85,
       "related_assets": [
-        "WTI / Brent",
-        "Inflation",
+        "UST",
+        "USD",
         "Equity"
       ],
-      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
+      "why_selected": "高市場影響主題、高品質財經來源、時效性高"
     },
     {
-      "title": "2027年市場大驚奇預測：油價摔至50美元 日債表現冠全球",
-      "summary": "2027年市場大驚奇預測：油價摔至50美元 日債表現冠全球 經濟日報",
-      "source": "經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Ia2ZkYnBQTE1oT3YybzZ3NFdqVUpVaGxOVDFRM1NKRFdEMGN1YmlEV0pvTXJzSlE1ZTJGa05NekRmTjBTT2piNEhfa1lxM0hKekJ4R3puckZMd9IBX0FVX3lxTE5oY1dYWmpoWXRBUlVwc0s3NTFGSU1TTkJHZ183SjFXMXNBa3RLb3BFOTVfVjBVdXhTWjJST001Rlowc245QmVzclNyRFNMUkI4RnVGdWJFclJIcUM2MVZZ?oc=5",
-      "published": "Wed, 16 Dec 2026 12:43:50 GMT",
-      "topic": "能源",
+      "title": "〈貴金屬盤後〉美元和美債殖利率打壓 金價周線再度收黑",
+      "summary": "〈貴金屬盤後〉美元和美債殖利率打壓 金價周線再度收黑 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5KeFpyZHFiYzVMOWZJSi1raFhkbjVjYVN2X0Z2dnJEMXJrSElMWHBMc0VCY25EY01lTUFodm4zVGo1dXpnQXBVRWYxR2kzeWs?oc=5",
+      "published": "Fri, 18 Dec 2026 22:39:22 GMT",
+      "topic": "Fed / 利率",
       "rank": 2,
-      "importance_score": 70,
+      "importance_score": 81,
       "related_assets": [
-        "WTI / Brent",
-        "Inflation",
+        "UST",
+        "USD",
         "Equity"
       ],
-      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
+      "why_selected": "高市場影響主題、高品質財經來源、時效性高"
     },
     {
-      "title": "道瓊、那指今年漲幅全吐光！台股大漲27.3% 居19項指數之首",
-      "summary": "道瓊、那指今年漲幅全吐光！台股大漲27.3% 居19項指數之首 鉅亨網",
+      "title": "AI泡沫正在「漏氣」而非破裂？「華爾街最準分析師」：2027標普500或上看9000點",
+      "summary": "AI泡沫正在「漏氣」而非破裂？「華爾街最準分析師」：2027標普500或上看9000點 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HQ3FrNUZhMnhudVhDenFjTV94REYzMHJfQmtZOHM2Q3BLd1lsODdnQkJRcFdral9ia1RacjdTa3Q0dGpfc0hGazA1T2JtMzg?oc=5",
-      "published": "Wed, 16 Dec 2026 12:58:57 GMT",
-      "topic": "台灣",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8zNVpMdVJsVEZIUFRkQmJPbTZidHlYaTJIeUF6Z1ZrT3pSNk5mTHN2ZW05aWFyM01hUEFJSE83ajNhd0FraGxUaWJCVjBUNDg?oc=5",
+      "published": "Sat, 19 Dec 2026 23:01:35 GMT",
+      "topic": "AI / 半導體",
       "rank": 3,
-      "importance_score": 66,
+      "importance_score": 71,
       "related_assets": [
-        "TAIEX",
-        "TWD",
-        "TSM"
+        "SOX",
+        "Nasdaq",
+        "TSM / NVDA"
       ],
       "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
     {
-      "title": "迎戰 2027 投資新局 掌握全球投資脈動 英倫聯手鉅亨網舉辦前瞻講座圓滿落幕",
-      "summary": "迎戰 2027 投資新局 掌握全球投資脈動 英倫聯手鉅亨網舉辦前瞻講座圓滿落幕 鉅亨網",
+      "title": "〈美股早盤〉美光財測降溫AI行情 那指開低、周線仍有望收紅",
+      "summary": "〈美股早盤〉美光財測降溫AI行情 那指開低、周線仍有望收紅 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oQlVscG5QVy1zeHRyclI4cmk0SXlwOVRGZUFfYmhpR2xkdHltQVR4eTdOUi16Z1lRNE5HQ2Rhb3Q1ZEFkV0xGc3NQejk1dDg?oc=5",
-      "published": "Fri, 18 Dec 2026 09:54:24 GMT",
-      "topic": "全球市場",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9feFBXek80RnlZSW5jZ084b1FPVzE0a3VtclhUZnl3SnM4Y1d4enVwX3MzMmVUdFFqdWZ0M25vRmZOX1g5NWRBdEhKLVB1c1E?oc=5",
+      "published": "Fri, 18 Dec 2026 14:39:08 GMT",
+      "topic": "AI / 半導體",
       "rank": 4,
-      "importance_score": 55,
+      "importance_score": 69,
+      "related_assets": [
+        "SOX",
+        "Nasdaq",
+        "TSM / NVDA"
+      ],
+      "why_selected": "高品質財經來源、具明確資產關聯"
+    },
+    {
+      "title": "本週操盤筆記：聖誕行情還會來嗎？全球股市12月跌逾2% 美日通膨數據牽動央行決策",
+      "summary": "本週操盤筆記：聖誕行情還會來嗎？全球股市12月跌逾2% 美日通膨數據牽動央行決策 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4wWTlXeHF3M1hXbEx2T3Q0ZlFlWFNSelBacl9DOFRuemwxQTFCa1UwSmVqblo5bm5MZ0p3VWNkYzVUdlJ3a3EyZVJNTUlNSWs?oc=5",
+      "published": "Sun, 20 Dec 2026 13:30:05 GMT",
+      "topic": "全球市場",
+      "rank": 5,
+      "importance_score": 59,
       "related_assets": [
         "Global Equity",
         "USD",
         "UST"
       ],
       "why_selected": "高品質財經來源"
-    },
-    {
-      "title": "央行12月升息有譜？台經院估最多半碼 示警企業籌資壓力",
-      "summary": "將 Yahoo 設為首選來源，在 Google 上查看更多我們的精彩報導 加入首選來源（另開新視窗） 台灣經濟研究院院長張建一。資料照 市場評估美國聯準會（Fed）12月升息機率高達九成，新台幣盤中多 ...",
-      "source": "Bing News",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25dead383b4c24a6f2047638e1e837&url=https%3a%2f%2ftw.news.yahoo.com%2f%25E5%25A4%25AE%25E8%25A1%258C12%25E6%259C%2588%25E5%258D%2587%25E6%2581%25AF%25E6%259C%2589%25E8%25AD%259C-%25E5%258F%25B0%25E7%25B6%2593%25E9%2599%25A2%25E4%25BC%25B0%25E6%259C%2580%25E5%25A4%259A%25E5%258D%258A%25E7%25A2%25BC-%25E7%25A4%25BA%25E8%25AD%25A6%25E4%25BC%2581%25E6%25A5%25AD%25E7%25B1%258C%25E8%25B3%2587%25E5%25A3%2593%25E5%258A%259B-040616060.html&c=6372308853735749607&mkt=en-us",
-      "published": "Tue, 24 Nov 2026 20:06:00 GMT",
-      "topic": "Fed / 利率",
-      "rank": 5,
-      "importance_score": 62,
-      "related_assets": [
-        "UST",
-        "USD",
-        "Equity"
-      ],
-      "why_selected": "高市場影響主題、具明確資產關聯"
     }
   ]
 }
