@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-21T12:16:01.667215+00:00",
+  "as_of": "2026-12-21T16:22:53.476555+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
@@ -37,52 +37,52 @@
       "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
     {
-      "title": "〈美股早盤〉美光財測降溫AI行情 那指開低、周線仍有望收紅",
-      "summary": "〈美股早盤〉美光財測降溫AI行情 那指開低、周線仍有望收紅 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9feFBXek80RnlZSW5jZ084b1FPVzE0a3VtclhUZnl3SnM4Y1d4enVwX3MzMmVUdFFqdWZ0M25vRmZOX1g5NWRBdEhKLVB1c1E?oc=5",
-      "published": "Fri, 18 Dec 2026 14:39:08 GMT",
-      "topic": "AI / 半導體",
-      "rank": 3,
-      "importance_score": 71,
-      "related_assets": [
-        "SOX",
-        "Nasdaq",
-        "TSM / NVDA"
-      ],
-      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
-    },
-    {
-      "title": "2027通膨無處可避！小摩示警：企業漲價＋川普新關稅雙重夾擊 Fed進退兩難",
-      "summary": "2027通膨無處可避！小摩示警：企業漲價＋川普新關稅雙重夾擊 Fed進退兩難 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Wc1VYN3R6c2xLaU9sOWZ0QjVGbDYxaE9QTThQN3V4cmhsWGx5cUJWaHVQOTNTTjVaN2p5YXZUUUR6YWRkSTNjR1pROTRQVkE?oc=5",
-      "published": "Mon, 21 Dec 2026 06:20:54 GMT",
-      "topic": "Fed / 利率",
-      "rank": 4,
-      "importance_score": 67,
-      "related_assets": [
-        "UST",
-        "USD",
-        "Equity"
-      ],
-      "why_selected": "高品質財經來源、具明確資產關聯"
-    },
-    {
       "title": "高盛估明年底油價跌至70多美元 上半年仍有三大上漲風險",
       "summary": "高盛估明年底油價跌至70多美元 上半年仍有三大上漲風險 鉅亨網",
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xUVpwUkFzNFhoVTNCV05ISDE5Y3F0WjBFODNSRXRHZXlnU3RyY2Q4V2dpM2oteEJSMTlBMlJrTHlJTVBZeEZsazN2Uy1zYVE?oc=5",
       "published": "Mon, 21 Dec 2026 05:20:03 GMT",
       "topic": "能源",
-      "rank": 5,
-      "importance_score": 65,
+      "rank": 3,
+      "importance_score": 69,
       "related_assets": [
         "WTI / Brent",
         "Inflation",
         "Equity"
       ],
-      "why_selected": "高品質財經來源、具明確資產關聯"
+      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
+    },
+    {
+      "title": "本週操盤筆記：聖誕行情還會來嗎？全球股市12月跌逾2% 美日通膨數據牽動央行決策",
+      "summary": "本週操盤筆記：聖誕行情還會來嗎？全球股市12月跌逾2% 美日通膨數據牽動央行決策 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4wWTlXeHF3M1hXbEx2T3Q0ZlFlWFNSelBacl9DOFRuemwxQTFCa1UwSmVqblo5bm5MZ0p3VWNkYzVUdlJ3a3EyZVJNTUlNSWs?oc=5",
+      "published": "Sun, 20 Dec 2026 13:30:05 GMT",
+      "topic": "全球市場",
+      "rank": 4,
+      "importance_score": 61,
+      "related_assets": [
+        "Global Equity",
+        "USD",
+        "UST"
+      ],
+      "why_selected": "高品質財經來源"
+    },
+    {
+      "title": "美股收盤 期權到期放大反彈，納指漲近2%；Anthropic勁升近13%市值首破2兆；網安股再度活躍，CrowdStrike漲近6%，PANW漲近5%破新高；原油三連漲 - 鉅亨號",
+      "summary": "美股收盤 期權到期放大反彈，納指漲近2%；Anthropic勁升近13%市值首破2兆；網安股再度活躍，CrowdStrike漲近6%，PANW漲近5%破新高；原油三連漲 鉅亨號",
+      "source": "鉅亨號",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5pOC10cy1LcElUUXFLRV9yNjJ4QlVndl9WZTlrbW5JV1BpSlNiSmhKYmIzQnBYanVZOFJGWDEyN0ZxeUxtSDFlaA?oc=5",
+      "published": "Sat, 19 Dec 2026 04:01:40 GMT",
+      "topic": "能源",
+      "rank": 5,
+      "importance_score": 45,
+      "related_assets": [
+        "WTI / Brent",
+        "Inflation",
+        "Equity"
+      ],
+      "why_selected": "具明確資產關聯"
     }
   ]
 }
