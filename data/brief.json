@@ -2,28 +2,29 @@
   "mode": "rules",
   "headline": "市場風險情緒：偏空",
   "bullets": [
-    "主要美股指數平均變動 -1.78%。",
+    "主要美股指數平均變動 -1.69%。",
     "美債10年殖利率 5.020%，日變動 +4.0 bps。",
-    "自選股強勢 META +0.48%；較弱 COHR -11.91%。",
+    "自選股強勢 META +1.22%；較弱 COHR -13.18%。",
     "2Y10Y 利差 +16.0 bps。"
   ],
-  "risk_score": 29,
+  "risk_score": 30,
   "risk_label": "偏空",
   "yesterday_top": [
-    "美股主要指數平均 -1.78%，風險情緒偏空。",
+    "美股主要指數平均 -1.69%，風險情緒偏空。",
     "10Y 美債殖利率 5.020%。",
-    "DXY 日變動 -0.07%。"
+    "DXY 日變動 -0.04%。"
   ],
   "today_top": [
-    "新聞｜〈貴金屬盤後〉美債殖利率突破5% 金價觸近三周低點"
+    "🇺🇸 21:30 United States｜GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+    "🇺🇸 21:30 United States｜Personal Income and Outlays, November 2026"
   ],
   "todays_watch": [
     "利率：10Y 日變動 +4.0 bps。",
-    "美元：DXY 日變動 -0.07%。",
-    "波動率：VIX 17.54。",
+    "美元：DXY 日變動 -0.04%。",
+    "波動率：VIX 17.59。",
     "曲線：2Y10Y +16.0 bps。"
   ],
-  "today_date_taipei": "2026-12-22",
+  "today_date_taipei": "2026-12-23",
   "today_filter": "calendar date == Taipei today; news published date == Taipei today; future events forbidden",
-  "as_of": "2026-12-22T14:43:49.531262+00:00"
+  "as_of": "2026-12-22T20:39:40.141907+00:00"
 }

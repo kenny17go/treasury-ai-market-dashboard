@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-22T14:41:42.941698+00:00",
+  "as_of": "2026-12-22T20:36:40.231052+00:00",
   "source": "U.S. Treasury / ECB",
   "rates": [
     {
@@ -71,10 +71,10 @@
     {
       "series": "ECBDFR",
       "name": "ECB Deposit Rate",
-      "value": 2.5,
+      "value": 2.75,
       "unit": "%",
       "change_bps": null,
-      "date": "2026-09-16",
+      "date": "2026-12-23",
       "source": "ECB"
     }
   ]
