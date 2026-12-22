@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-22",
+  "status": "complete",
+  "headline": "台股強彈、美元回落，通膨與能源風險仍值得關注",
+  "articles": [
+    {
+      "category": "台灣金融市場",
+      "title": "台股大漲逾千點，外資回流帶動股匯雙漲",
+      "summary": "12月21日台股收39,520.69點，上漲1,083.31點（2.82%），連續第四個交易日收紅。外資及陸資買超472.15億元，投信買超32.91億元，自營商買超97.82億元，合計602.88億元。新台幣兌美元收33.032元，升值7.3分，兩外匯市場成交25.37億美元。",
+      "importance": "外資回流有助改善風險偏好，但單日買超不足以確認中長期趨勢反轉。",
+      "impact": "持續觀察外資買超延續性及年底出口商結匯對台幣的影響。",
+      "sources": [
+        {
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612210227.aspx",
+          "publishedDate": "2026-12-21"
+        },
+        {
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612210152.aspx",
+          "publishedDate": "2026-12-21"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "三大法人買超",
+          "unit": "新台幣億元",
+          "data": [
+            {
+              "label": "外資及陸資",
+              "value": 472.15
+            },
+            {
+              "label": "自營商",
+              "value": 97.82
+            },
+            {
+              "label": "投信",
+              "value": 32.91
+            }
+          ],
+          "caption": "12月21日收盤"
+        }
+      ]
+    },
+    {
+      "category": "國際金融",
+      "title": "美元回落，核心PCE成為Fed政策觀察重點",
+      "summary": "Reuters報導，12月21日美元指數下跌0.24%至106.18，歐元升0.31%至1.0698美元。市場關注週三核心PCE，利率期貨反映明年可能升息兩碼，並有第三碼的可能。",
+      "importance": "風險偏好回升不代表貨幣政策轉向寬鬆。",
+      "impact": "若核心PCE高於預期，美元及短端利率可能走強；反之可能緩解緊縮疑慮。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/africa/dollar-off-highs-supported-traders-prepare-stand-down-holidays-2026-12-21/",
+          "publishedDate": "2026-12-21"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "美元指數",
+          "value": "106.18",
+          "change": "-0.24%"
+        }
+      ]
+    },
+    {
+      "category": "國際能源",
+      "title": "國際油價上漲，中東能源供應風險升高",
+      "summary": "Reuters報導，中東攻擊及運輸中斷風險蓋過供應過剩疑慮。布蘭特原油結算價90.61美元，上漲0.66%；到期的1月WTI結算81.94美元，上漲0.85%，較活躍的2月合約收81.64美元。",
+      "importance": "能源價格持續上升可能增加通膨壓力及台灣進口成本。",
+      "impact": "觀察航空、航運、石化及能源進口產業成本，仍須留意實際供應中斷程度。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/",
+          "publishedDate": "2026-12-21"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "原油結算價",
+          "unit": "美元/桶",
+          "data": [
+            {
+              "label": "Brent",
+              "value": 90.61
+            },
+            {
+              "label": "WTI 1月",
+              "value": 81.94
+            },
+            {
+              "label": "WTI 2月",
+              "value": 81.64
+            }
+          ],
+          "caption": "12月21日，不同合約"
+        }
+      ]
+    },
+    {
+      "category": "銀行金融與AI",
+      "title": "AI風險難以量化，全球保險業面臨新挑戰",
+      "summary": "Reuters指出AI自主操作、資安攻擊及雲端供應商集中度增加承保難度。S&P Global Ratings預估全球網路保險保費2027年可能成長最多5%，2028年成長5%至10%。Munich Re預估市場規模由150億美元增至2030年的280億美元。",
+      "importance": "AI可能改變金融業營運風險結構，歷史資料不足以衡量新型態風險。",
+      "impact": "保險公司可能調整承保及定價，銀行應重視AI治理、人工覆核及資訊安全。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/ai-poses-harder-to-predict-risks-insurers-2027-2026-12-21/",
+          "publishedDate": "2026-12-21"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "網路保險市場規模",
+          "unit": "億美元",
+          "data": [
+            {
+              "label": "報導基準",
+              "value": 150
+            },
+            {
+              "label": "2030預估",
+              "value": 280
+            }
+          ],
+          "caption": "Munich Re預估，非實際成果"
+        }
+      ]
+    },
+    {
+      "category": "台灣科技",
+      "title": "台灣AI產業由硬體延伸至企業運算服務",
+      "summary": "緯創旗下緯謙科技推出WiMaaS主權AI運算平台，服務政府及高度監管產業。Taiwan News報導，公司規劃向約800家企業提供運算及技術支援，並引述公司主管表示金融語言模型已獲20家大型銀行採用。800家是規劃目標，非已完成客戶數。",
+      "importance": "企業AI競爭延伸至資料治理、運算服務及產業應用。",
+      "impact": "觀察本土AI服務商在金融及政府產業的實際導入成果，以及出口管制對算力取得的影響。",
+      "sources": [
+        {
+          "publisher": "Taiwan News",
+          "url": "https://www.taiwannews.com.tw/news/6491331",
+          "publishedDate": "2026-12-21"
+        },
+        {
+          "publisher": "中央社 Focus Taiwan",
+          "url": "https://focustaiwan.tw/business/202612210015",
+          "publishedDate": "2026-12-21"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "企業支援規劃目標",
+          "value": "約800家"
+        }
+      ]
+    }
+  ],
+  "marketMonitor": [
+    {
+      "label": "台股｜12/21收盤",
+      "value": "39,520.69（+2.82%）"
+    },
+    {
+      "label": "USD/TWD｜12/21收盤",
+      "value": "33.032（台幣升值7.3分）"
+    },
+    {
+      "label": "美元指數｜12/21報導時點",
+      "value": "106.18（-0.24%）"
+    },
+    {
+      "label": "Brent｜12/21結算",
+      "value": "90.61美元（+0.66%）"
+    },
+    {
+      "label": "WTI 1月｜12/21結算",
+      "value": "81.94美元（+0.85%）"
+    }
+  ],
+  "tmuRadar": [
+    {
+      "label": "外匯避險",
+      "detail": "追蹤出口商結匯及進口商美元付款需求。"
+    },
+    {
+      "label": "利率避險",
+      "detail": "觀察核心PCE及美元浮動利率負債。"
+    },
+    {
+      "label": "年底資金調度",
+      "detail": "追蹤FX Swap及外幣流動性；本次未核實Swap Point。"
+    }
+  ],
+  "conclusion": "台灣股匯市場信心回升，但美國通膨、能源價格及年底資金流動性仍值得追蹤。",
+  "verificationNote": "12月22日補查12月21日報導。以重新核實的數據為準，修正早報原油報導時點與結算價差異；未重新核實的美股、黃金、殖利率數字不列。預測與實際分開，未取得全部官方原始資料。",
+  "marketVisuals": [
+    {
+      "type": "bars",
+      "title": "市場漲跌幅",
+      "unit": "%",
+      "data": [
+        {
+          "label": "台股",
+          "value": 2.82
+        },
+        {
+          "label": "美元指數",
+          "value": -0.24
+        },
+        {
+          "label": "Brent",
+          "value": 0.66
+        },
+        {
+          "label": "WTI 1月",
+          "value": 0.85
+        }
+      ],
+      "caption": "12月21日，各市場時點不同"
+    }
+  ]
+}
