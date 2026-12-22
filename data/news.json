@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-21T23:09:01.925470+00:00",
-  "source": "Google News RSS",
+  "as_of": "2026-12-22T03:59:53.799600+00:00",
+  "source": "Bing News RSS + Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
   "items": [
@@ -8,11 +8,27 @@
       "title": "〈貴金屬盤後〉美債殖利率突破5% 金價觸近三周低點",
       "summary": "〈貴金屬盤後〉美債殖利率突破5% 金價觸近三周低點 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4wanRGYnJiX0duUWttdmp3eXFtdlB1cjNYSjNkaU5sQWViak9aM1phQVYwOWlfdnNjWmFWMFk3djkwelZGVnpMdE5HVzZUTnM?oc=5",
-      "published": "Mon, 21 Dec 2026 22:20:24 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY3k0S0JQaTVWNktheWc1cFhUSGN1S2NPMUVOWkhsTnMyM0FEbkhvWk5EYlQxOGxobDNqTU9IUnU2VTdGYklzVUUtTDlEY0pIR1U5WTZrNVM1UmFERWNpTVZVMVJaWm1FYUJURUNmZWZSemw0N0Z0MmpJci16RjZMV0tyM2dqVzJpUjB2OHRtRGxHOURiT0t4Q3dWNG9jenhhR0E?oc=5",
+      "published": "Mon, 21 Dec 2026 22:22:24 GMT",
       "topic": "Fed / 利率",
       "rank": 1,
       "importance_score": 87,
+      "related_assets": [
+        "UST",
+        "USD",
+        "Equity"
+      ],
+      "why_selected": "高市場影響主題、高品質財經來源、時效性高"
+    },
+    {
+      "title": "高盛示警美股年末反彈恐是假突破！「4大利多」1月消退、Fed升息壓力升高",
+      "summary": "高盛示警美股年末反彈恐是假突破！「4大利多」1月消退、Fed升息壓力升高 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xcXJVUU5jWDRQU2xERjdHM0FyN3cybGstd251cDNmbnY5WmQwN1Y2c3FlMXpkS2ZxZVVhT2t2X2hHT2FnQk9EZmN0Y3VCYk0?oc=5",
+      "published": "Sun, 20 Dec 2026 22:09:19 GMT",
+      "topic": "Fed / 利率",
+      "rank": 2,
+      "importance_score": 83,
       "related_assets": [
         "UST",
         "USD",
@@ -27,28 +43,12 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8zNVpMdVJsVEZIUFRkQmJPbTZidHlYaTJIeUF6Z1ZrT3pSNk5mTHN2ZW05aWFyM01hUEFJSE83ajNhd0FraGxUaWJCVjBUNDg?oc=5",
       "published": "Sat, 19 Dec 2026 23:01:35 GMT",
       "topic": "AI / 半導體",
-      "rank": 2,
-      "importance_score": 73,
+      "rank": 3,
+      "importance_score": 71,
       "related_assets": [
         "SOX",
         "Nasdaq",
         "TSM / NVDA"
-      ],
-      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
-    },
-    {
-      "title": "2027通膨無處可避！小摩示警：企業漲價＋川普新關稅雙重夾擊 Fed進退兩難",
-      "summary": "2027通膨無處可避！小摩示警：企業漲價＋川普新關稅雙重夾擊 Fed進退兩難 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Wc1VYN3R6c2xLaU9sOWZ0QjVGbDYxaE9QTThQN3V4cmhsWGx5cUJWaHVQOTNTTjVaN2p5YXZUUUR6YWRkSTNjR1pROTRQVkE?oc=5",
-      "published": "Mon, 21 Dec 2026 06:20:54 GMT",
-      "topic": "Fed / 利率",
-      "rank": 3,
-      "importance_score": 69,
-      "related_assets": [
-        "UST",
-        "USD",
-        "Equity"
       ],
       "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
@@ -67,6 +67,22 @@
         "Equity"
       ],
       "why_selected": "高品質財經來源、具明確資產關聯"
+    },
+    {
+      "title": "📊 2026-12-22 台股盤前早報｜理柴知道:法說最速報! - 方格子 - vocus.cc",
+      "summary": "📊 2026-12-22 台股盤前早報｜理柴知道:法說最速報! - 方格子 vocus.cc",
+      "source": "vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56VnB6THhSQWdUcHhWYjFqY2pyN2pCNTFSd2hEbVRsTWxLd2lPLVE3amhCanJ2Qnh5U3NKRTVGajYydm9yaGl2MTJ3cS0tMVR1QmU5RG1oRUdhOTk0d0HSAWNBVV95cUxQb1MxODM0c29saVJHdFlMaWNSV0QzRVpoSGZheThxSWFCRlhPdkU1TWFTZDF5M3NCXy1VWUQ4V0I5M3BaN1owR2RteU9FT1d6NGxSZlc3UTN6Y2J3Mi03c1NWOWM?oc=5",
+      "published": "Tue, 22 Dec 2026 00:31:50 GMT",
+      "topic": "台灣",
+      "rank": 5,
+      "importance_score": 37,
+      "related_assets": [
+        "TAIEX",
+        "TWD",
+        "TSM"
+      ],
+      "why_selected": "具明確資產關聯"
     }
   ]
 }

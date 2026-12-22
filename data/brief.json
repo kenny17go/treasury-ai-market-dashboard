@@ -12,18 +12,19 @@
   "yesterday_top": [
     "美股主要指數平均 +0.24%，風險情緒中性。",
     "10Y 美債殖利率 5.020%。",
-    "DXY 日變動 -0.12%。"
+    "DXY 日變動 -0.01%。"
   ],
   "today_top": [
-    "新聞｜〈貴金屬盤後〉美債殖利率突破5% 金價觸近三周低點"
+    "新聞｜〈貴金屬盤後〉美債殖利率突破5% 金價觸近三周低點",
+    "新聞｜📊 2026-12-22 台股盤前早報｜理柴知道:法說最速報! - 方格子 - vocus.cc"
   ],
   "todays_watch": [
     "利率：10Y 日變動 +4.0 bps。",
-    "美元：DXY 日變動 -0.12%。",
+    "美元：DXY 日變動 -0.01%。",
     "波動率：VIX 17.00。",
     "曲線：2Y10Y +16.0 bps。"
   ],
   "today_date_taipei": "2026-12-22",
   "today_filter": "calendar date == Taipei today; news published date == Taipei today; future events forbidden",
-  "as_of": "2026-12-21T23:12:04.960130+00:00"
+  "as_of": "2026-12-22T04:02:28.947283+00:00"
 }
