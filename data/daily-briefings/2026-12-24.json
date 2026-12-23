@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-24",
+  "status": "complete",
+  "headline": "美國核心通膨仍高，科技供應鏈風險升溫，油價回落",
+  "articles": [
+    {
+      "category": "國際金融",
+      "title": "美國核心PCE年增3.4%，升息壓力未解除",
+      "summary": "美國11月整體PCE月增0.1%、年增3.8%，核心PCE月增0.2%、年增3.4%。汽油價格下跌7.9%抑制整體通膨，但服務價格仍有壓力。Reuters報導市場定價反映1月升息一碼機率約85%。",
+      "importance": "整體通膨放緩不代表核心通膨已回到政策目標，美元融資成本仍須審慎評估。",
+      "impact": "若服務通膨持續偏高，短端美元利率可能維持高檔；升息機率並非政策決議。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/",
+          "publishedDate": "2026-12-23"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "11月PCE年增率",
+          "unit": "%",
+          "data": [
+            {
+              "label": "整體",
+              "value": 3.8
+            },
+            {
+              "label": "核心",
+              "value": 3.4
+            }
+          ],
+          "caption": "實際公布數據"
+        }
+      ]
+    },
+    {
+      "category": "國際貿易與科技",
+      "title": "中國傳研議擴大稀土出口限制",
+      "summary": "Reuters引述知情人士指出，中國正評估因應美國AI晶片管制法案的反制方案，包括擴大稀土出口限制，甚至可能涉及含中國稀土的外國半導體設備。相關措施尚未確認正式實施。",
+      "importance": "科技競爭可能從晶片延伸至關鍵原料及設備供應鏈。",
+      "impact": "台灣半導體及設備業應追蹤原料取得、交貨條件與出口合規風險。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
+          "publishedDate": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "category": "台灣金融市場",
+      "title": "台股再跌約3.3%，12月累計跌幅逾9%",
+      "summary": "Reuters於12月23日亞洲市場報導指出，台灣股市下跌約3.3%，12月累計跌幅逾9%，市場持續消化AI晶片出口管制及科技股信用風險。此為媒體報導時點，未取得證交所正式收盤點位。",
+      "importance": "科技股集中度使台灣市場對政策及估值變動較為敏感。",
+      "impact": "追蹤外資現貨與期貨部位、台幣及年底流動性，不將單日跌幅直接外推。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-23/",
+          "publishedDate": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "category": "能源市場",
+      "title": "美國暫無立即對伊朗動武計畫，油價回落逾3%",
+      "summary": "Reuters報導，美國總統表示暫無立即對伊朗採取軍事行動的計畫，原油供應風險溢價回落。Brent結算90.65美元、跌3.46%；WTI結算81.29美元、跌3.62%。美國原油庫存增加82.8萬桶至4.233億桶。",
+      "importance": "油價對地緣政治消息高度敏感，單日回落不代表供應風險消失。",
+      "impact": "能源進口商可檢視分批避險安排，並追蹤航運及實際供應狀況。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/business/energy/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-2026-12-23/",
+          "publishedDate": "2026-12-23"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "原油結算價",
+          "unit": "美元/桶",
+          "data": [
+            {
+              "label": "Brent",
+              "value": 90.65
+            },
+            {
+              "label": "WTI",
+              "value": 81.29
+            }
+          ],
+          "caption": "12月23日結算"
+        }
+      ]
+    },
+    {
+      "category": "科技與信用市場",
+      "title": "Nvidia遭降評至AA-後反彈4.4%，美股收高",
+      "summary": "Reuters報導，Nvidia在S&P Global Ratings將其長期發行人信用評等下調一級至AA-後，23日股價反彈4.4%，Broadcom上漲2.8%，費半上漲1.7%。道瓊、標普500及Nasdaq分別收漲0.65%、0.82%及1.14%。",
+      "importance": "股票價格反彈與信用評等下調可以同時發生，股權與債權風險不可混為一談。",
+      "impact": "金融機構宜分別追蹤科技企業信用利差、交易對手限額及股價波動；降評不等於違約。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/",
+          "publishedDate": "2026-12-23"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "美股主要指數漲幅",
+          "unit": "%",
+          "data": [
+            {
+              "label": "道瓊",
+              "value": 0.65
+            },
+            {
+              "label": "S&P 500",
+              "value": 0.82
+            },
+            {
+              "label": "Nasdaq",
+              "value": 1.14
+            },
+            {
+              "label": "費半",
+              "value": 1.7
+            }
+          ],
+          "caption": "12月23日收盤"
+        }
+      ]
+    }
+  ],
+  "marketMonitor": [
+    {
+      "label": "台股｜12/23 Reuters報導時點",
+      "value": "約-3.3%，正式收盤未核實"
+    },
+    {
+      "label": "道瓊｜12/23收盤",
+      "value": "+0.65%"
+    },
+    {
+      "label": "S&P 500｜12/23收盤",
+      "value": "+0.82%"
+    },
+    {
+      "label": "Nasdaq｜12/23收盤",
+      "value": "+1.14%"
+    },
+    {
+      "label": "費半｜12/23收盤",
+      "value": "+1.70%"
+    },
+    {
+      "label": "Brent｜12/23結算",
+      "value": "90.65美元（-3.46%）"
+    },
+    {
+      "label": "WTI｜12/23結算",
+      "value": "81.29美元（-3.62%）"
+    },
+    {
+      "label": "USD/TWD、美元指數、美債10年期｜12/23",
+      "value": "未核實"
+    }
+  ],
+  "tmuRadar": [
+    {
+      "label": "美元利率避險",
+      "detail": "追蹤浮動利率美元負債及IRS需求。"
+    },
+    {
+      "label": "科技供應鏈",
+      "detail": "關注跨境收付款、貿易融資及出口合規。"
+    },
+    {
+      "label": "年底流動性",
+      "detail": "追蹤跨年度FX Swap及美元資金需求，未核實實際Swap Point。"
+    }
+  ],
+  "conclusion": "美股反彈不代表信用及政策風險消退；優先追蹤核心通膨、科技供應鏈及年底流動性。",
+  "verificationNote": "本次實際搜尋12月23日Reuters報導及中央社資料；未取得全部官方原始資料，台股正式收盤及匯率、殖利率未核實。稀土限制屬媒體引述消息，非正式政策。",
+  "marketVisuals": [
+    {
+      "type": "bars",
+      "title": "主要資產漲跌幅",
+      "unit": "%",
+      "data": [
+        {
+          "label": "道瓊",
+          "value": 0.65
+        },
+        {
+          "label": "S&P 500",
+          "value": 0.82
+        },
+        {
+          "label": "Nasdaq",
+          "value": 1.14
+        },
+        {
+          "label": "Brent",
+          "value": -3.46
+        },
+        {
+          "label": "WTI",
+          "value": -3.62
+        }
+      ],
+      "caption": "12月23日收盤或結算，非即時行情"
+    }
+  ]
+}
