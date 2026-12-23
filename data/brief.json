@@ -12,20 +12,18 @@
   "yesterday_top": [
     "美股主要指數平均 -1.30%，風險情緒偏空。",
     "10Y 美債殖利率 5.020%。",
-    "DXY 日變動 +0.13%。"
+    "DXY 日變動 +0.25%。"
   ],
   "today_top": [
-    "🇺🇸 21:30 United States｜GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
-    "🇺🇸 21:30 United States｜Personal Income and Outlays, November 2026",
-    "新聞｜〈貴金屬盤後〉油價飆逾3%推升Fed升息預期 金價連三跌創逾三周新低"
+    "今日暫無已確認的高重要性事件；不以未來日期事件補位。"
   ],
   "todays_watch": [
     "利率：10Y 日變動 +0.0 bps。",
-    "美元：DXY 日變動 +0.13%。",
-    "波動率：VIX 17.25。",
+    "美元：DXY 日變動 +0.25%。",
+    "波動率：VIX 17.23。",
     "曲線：2Y10Y +17.0 bps。"
   ],
   "today_date_taipei": "2026-12-23",
   "today_filter": "calendar date == Taipei today; news published date == Taipei today; future events forbidden",
-  "as_of": "2026-12-23T12:20:57.515787+00:00"
+  "as_of": "2026-12-23T14:30:52.184440+00:00"
 }

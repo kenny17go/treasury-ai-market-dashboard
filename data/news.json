@@ -1,25 +1,9 @@
 {
-  "as_of": "2026-12-23T12:18:01.750143+00:00",
+  "as_of": "2026-12-23T14:28:23.851966+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
   "items": [
-    {
-      "title": "〈貴金屬盤後〉油價飆逾3%推升Fed升息預期 金價連三跌創逾三周新低",
-      "summary": "〈貴金屬盤後〉油價飆逾3%推升Fed升息預期 金價連三跌創逾三周新低 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XeEc0N0RDUDhHdVNGQVcxRmVlTmE3enB4QVQtOHZaWXBQN0l0OHJKTExaeHBrakFuSWE5VlhibERqLW93SVVPUjlMRmlqMVU?oc=5",
-      "published": "Tue, 22 Dec 2026 22:56:47 GMT",
-      "topic": "Fed / 利率",
-      "rank": 1,
-      "importance_score": 88,
-      "related_assets": [
-        "UST",
-        "USD",
-        "Equity"
-      ],
-      "why_selected": "高市場影響主題、高品質財經來源、時效性高"
-    },
     {
       "title": "〈貴金屬盤後〉美債殖利率突破5% 金價觸近三周低點",
       "summary": "〈貴金屬盤後〉美債殖利率突破5% 金價觸近三周低點 鉅亨網",
@@ -27,8 +11,8 @@
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY3k0S0JQaTVWNktheWc1cFhUSGN1S2NPMUVOWkhsTnMyM0FEbkhvWk5EYlQxOGxobDNqTU9IUnU2VTdGYklzVUUtTDlEY0pIR1U5WTZrNVM1UmFERWNpTVZVMVJaWm1FYUJURUNmZWZSemw0N0Z0MmpJci16RjZMV0tyM2dqVzJpUjB2OHRtRGxHOURiT0t4Q3dWNG9jenhhR0E?oc=5",
       "published": "Mon, 21 Dec 2026 22:22:24 GMT",
       "topic": "Fed / 利率",
-      "rank": 2,
-      "importance_score": 85,
+      "rank": 1,
+      "importance_score": 87,
       "related_assets": [
         "UST",
         "USD",
@@ -43,8 +27,8 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10Mmlvd2taUkg1WnI2djludzZycGNmREQxN05tbFkxaUlZTi1Ka1FHMzgyVWo2NUNtVlpxZlppRUN6X0pPdTd4MGVZVlduU00?oc=5",
       "published": "Tue, 22 Dec 2026 14:39:49 GMT",
       "topic": "AI / 半導體",
-      "rank": 3,
-      "importance_score": 67,
+      "rank": 2,
+      "importance_score": 69,
       "related_assets": [
         "SOX",
         "Nasdaq",
@@ -59,30 +43,46 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xUVpwUkFzNFhoVTNCV05ISDE5Y3F0WjBFODNSRXRHZXlnU3RyY2Q4V2dpM2oteEJSMTlBMlJrTHlJTVBZeEZsazN2Uy1zYVE?oc=5",
       "published": "Mon, 21 Dec 2026 05:20:03 GMT",
       "topic": "能源",
-      "rank": 4,
-      "importance_score": 67,
+      "rank": 3,
+      "importance_score": 69,
       "related_assets": [
         "WTI / Brent",
         "Inflation",
         "Equity"
       ],
-      "why_selected": "高品質財經來源、具明確資產關聯"
+      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
     {
-      "title": "黃金自高點暴跌3成！華爾街看好明年重返5000美元",
-      "summary": "黃金自高點暴跌3成！華爾街看好明年重返5000美元 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE93ZWlxcnZtX0FzT3FISWFISUFJdURLbUtIMmFMSy1YbXlLOC1OMlI0aVR5aS1uMUs1UGx2MC1FSElsLVdSR3A1RjhyOTdmNFU?oc=5",
-      "published": "Wed, 23 Dec 2026 03:10:05 GMT",
-      "topic": "黃金",
-      "rank": 5,
-      "importance_score": 63,
+      "title": "美債殖利率衝破5%壓抑聖誕週行情 聯準會升息預期重擊市場 - LIFE 生活網",
+      "summary": "美債殖利率衝破5%壓抑聖誕週行情 聯準會升息預期重擊市場 LIFE 生活網",
+      "source": "LIFE 生活網",
+      "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQUjFsdzRENDhYLVlsNWpVYVpic1QxNi1keXNHdnF3SzZBR0lfNzIwWDdnQmY0RGFNU3pzYjRVRVg5a19TU2ZsSW5QdGJJUlVWdzhBdmFQRG8yT2xtVHRSZ1plcUxjNXdLY3B5ZW5KZjNleXVHTk90eUh5ZEMzV0NzLWpoX2ZTNlE2XzYzQ3p6QVozWUctVFNlQ3Y3c3RsVjFnOWpQT293eGJXQjkySEFiVHdHNGJOcU1kbVd5RVViV0IwaUJ4dTgwY2pvR2dQdGFVU0NIejRiN1ZQcHlHdzRiVExibUVieU9lOFRHNm03RHV3eF8wSi14RHV1dlE2YmMxN0JZeWh1THhVMEtIbm9YZnlCSDl5Tl8wakxEZ3N1b1VrVGhhREdZUXliTDNZS2JFcFY2Y0RWYnpwRzVtYTlheXV1VE10U1A3QUdLMGVhbGVkc2lVU0FxNEk5aVhlNG1mdUZDSXVnbndvZmF0Y3RlTHZXYXVCUQ?oc=5",
+      "published": "Mon, 21 Dec 2026 23:55:51 GMT",
+      "topic": "Fed / 利率",
+      "rank": 4,
+      "importance_score": 69,
       "related_assets": [
-        "Gold",
+        "UST",
+        "USD",
+        "Equity"
+      ],
+      "why_selected": "高市場影響主題、具明確資產關聯"
+    },
+    {
+      "title": "短期回檔正是布局良機！EverBank總裁：2027年下半年預計重返每盎司5000美元",
+      "summary": "短期回檔正是布局良機！EverBank總裁：2027年下半年預計重返每盎司5000美元 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BX1dZNHo1SHZoMmxuekUtel9uV3VGZEVzbjBsYnlTekpzYVp6a3MxR1ZWOVc4bmpleE95R21kT3Y2YW1hLUZUTnJOZmtucWM?oc=5",
+      "published": "Mon, 21 Dec 2026 02:50:03 GMT",
+      "topic": "全球市場",
+      "rank": 5,
+      "importance_score": 53,
+      "related_assets": [
+        "Global Equity",
         "USD",
         "UST"
       ],
-      "why_selected": "高品質財經來源、具明確資產關聯"
+      "why_selected": "高品質財經來源"
     }
   ]
 }
