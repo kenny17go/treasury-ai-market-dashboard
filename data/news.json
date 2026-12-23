@@ -1,18 +1,18 @@
 {
-  "as_of": "2026-12-22T20:36:42.134874+00:00",
+  "as_of": "2026-12-23T00:50:49.881716+00:00",
   "source": "Bing News RSS + Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
   "items": [
     {
-      "title": "〈貴金屬盤後〉美債殖利率突破5% 金價觸近三周低點",
-      "summary": "〈貴金屬盤後〉美債殖利率突破5% 金價觸近三周低點 鉅亨網",
+      "title": "〈貴金屬盤後〉油價飆逾3%推升Fed升息預期 金價連三跌創逾三周新低",
+      "summary": "〈貴金屬盤後〉油價飆逾3%推升Fed升息預期 金價連三跌創逾三周新低 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY3k0S0JQaTVWNktheWc1cFhUSGN1S2NPMUVOWkhsTnMyM0FEbkhvWk5EYlQxOGxobDNqTU9IUnU2VTdGYklzVUUtTDlEY0pIR1U5WTZrNVM1UmFERWNpTVZVMVJaWm1FYUJURUNmZWZSemw0N0Z0MmpJci16RjZMV0tyM2dqVzJpUjB2OHRtRGxHOURiT0t4Q3dWNG9jenhhR0E?oc=5",
-      "published": "Mon, 21 Dec 2026 22:22:24 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XeEc0N0RDUDhHdVNGQVcxRmVlTmE3enB4QVQtOHZaWXBQN0l0OHJKTExaeHBrakFuSWE5VlhibERqLW93SVVPUjlMRmlqMVU?oc=5",
+      "published": "Tue, 22 Dec 2026 22:56:47 GMT",
       "topic": "Fed / 利率",
       "rank": 1,
-      "importance_score": 87,
+      "importance_score": 88,
       "related_assets": [
         "UST",
         "USD",
@@ -21,14 +21,14 @@
       "why_selected": "高市場影響主題、高品質財經來源、時效性高"
     },
     {
-      "title": "高盛示警美股年末反彈恐是假突破！「4大利多」1月消退、Fed升息壓力升高",
-      "summary": "高盛示警美股年末反彈恐是假突破！「4大利多」1月消退、Fed升息壓力升高 鉅亨網",
+      "title": "〈貴金屬盤後〉美債殖利率突破5% 金價觸近三周低點",
+      "summary": "〈貴金屬盤後〉美債殖利率突破5% 金價觸近三周低點 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xcXJVUU5jWDRQU2xERjdHM0FyN3cybGstd251cDNmbnY5WmQwN1Y2c3FlMXpkS2ZxZVVhT2t2X2hHT2FnQk9EZmN0Y3VCYk0?oc=5",
-      "published": "Sun, 20 Dec 2026 22:09:19 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY3k0S0JQaTVWNktheWc1cFhUSGN1S2NPMUVOWkhsTnMyM0FEbkhvWk5EYlQxOGxobDNqTU9IUnU2VTdGYklzVUUtTDlEY0pIR1U5WTZrNVM1UmFERWNpTVZVMVJaWm1FYUJURUNmZWZSemw0N0Z0MmpJci16RjZMV0tyM2dqVzJpUjB2OHRtRGxHOURiT0t4Q3dWNG9jenhhR0E?oc=5",
+      "published": "Mon, 21 Dec 2026 22:22:24 GMT",
       "topic": "Fed / 利率",
       "rank": 2,
-      "importance_score": 83,
+      "importance_score": 85,
       "related_assets": [
         "UST",
         "USD",
@@ -53,36 +53,36 @@
       "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
     {
-      "title": "AI泡沫正在「漏氣」而非破裂？「華爾街最準分析師」：2027標普500或上看9000點",
-      "summary": "AI泡沫正在「漏氣」而非破裂？「華爾街最準分析師」：2027標普500或上看9000點 鉅亨網",
+      "title": "本週操盤筆記：聖誕行情還會來嗎？全球股市12月跌逾2% 美日通膨數據牽動央行決策",
+      "summary": "本週操盤筆記：聖誕行情還會來嗎？全球股市12月跌逾2% 美日通膨數據牽動央行決策 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8zNVpMdVJsVEZIUFRkQmJPbTZidHlYaTJIeUF6Z1ZrT3pSNk5mTHN2ZW05aWFyM01hUEFJSE83ajNhd0FraGxUaWJCVjBUNDg?oc=5",
-      "published": "Sat, 19 Dec 2026 23:01:35 GMT",
-      "topic": "AI / 半導體",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4wWTlXeHF3M1hXbEx2T3Q0ZlFlWFNSelBacl9DOFRuemwxQTFCa1UwSmVqblo5bm5MZ0p3VWNkYzVUdlJ3a3EyZVJNTUlNSWs?oc=5",
+      "published": "Sun, 20 Dec 2026 13:30:05 GMT",
+      "topic": "全球市場",
       "rank": 4,
-      "importance_score": 69,
+      "importance_score": 61,
       "related_assets": [
-        "SOX",
-        "Nasdaq",
-        "TSM / NVDA"
+        "Global Equity",
+        "USD",
+        "UST"
       ],
-      "why_selected": "高品質財經來源、具明確資產關聯"
+      "why_selected": "高品質財經來源"
     },
     {
-      "title": "高盛估明年底油價跌至70多美元 上半年仍有三大上漲風險",
-      "summary": "高盛估明年底油價跌至70多美元 上半年仍有三大上漲風險 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xUVpwUkFzNFhoVTNCV05ISDE5Y3F0WjBFODNSRXRHZXlnU3RyY2Q4V2dpM2oteEJSMTlBMlJrTHlJTVBZeEZsazN2Uy1zYVE?oc=5",
-      "published": "Mon, 21 Dec 2026 05:20:03 GMT",
-      "topic": "能源",
+      "title": "📊 2026-12-22 台股盤前早報｜理柴知道:法說最速報! - 方格子 - vocus.cc",
+      "summary": "📊 2026-12-22 台股盤前早報｜理柴知道:法說最速報! - 方格子 vocus.cc",
+      "source": "vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56VnB6THhSQWdUcHhWYjFqY2pyN2pCNTFSd2hEbVRsTWxLd2lPLVE3amhCanJ2Qnh5U3NKRTVGajYydm9yaGl2MTJ3cS0tMVR1QmU5RG1oRUdhOTk0d0HSAWNBVV95cUxQb1MxODM0c29saVJHdFlMaWNSV0QzRVpoSGZheThxSWFCRlhPdkU1TWFTZDF5M3NCXy1VWUQ4V0I5M3BaN1owR2RteU9FT1d6NGxSZlc3UTN6Y2J3Mi03c1NWOWM?oc=5",
+      "published": "Tue, 22 Dec 2026 00:31:50 GMT",
+      "topic": "台灣",
       "rank": 5,
-      "importance_score": 65,
+      "importance_score": 37,
       "related_assets": [
-        "WTI / Brent",
-        "Inflation",
-        "Equity"
+        "TAIEX",
+        "TWD",
+        "TSM"
       ],
-      "why_selected": "高品質財經來源、具明確資產關聯"
+      "why_selected": "具明確資產關聯"
     }
   ]
 }
