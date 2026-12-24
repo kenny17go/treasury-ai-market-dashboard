@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-25",
+  "status": "complete",
+  "headline": "美中關稅休兵延長，台美股市反彈，但科技管制與台海風險仍在。",
+  "articles": [
+    {
+      "category": "國際貿易與科技",
+      "title": "美中延長貿易休兵半年，但AI晶片管制仍將收緊",
+      "summary": "美中同意將貿易休兵延長至2027年7月10日，維持關稅限制安排。然而，美國總統川普12月24日表示將簽署加強先進AI晶片出口管制的法案。中國警告可能反制；稀土限制仍屬研議消息，尚非正式措施。",
+      "importance": "關稅休兵與科技管制是兩條不同的政策路線，不能將貿易緩和等同科技摩擦解除。",
+      "impact": "台灣半導體及設備業仍須追蹤出口許可、客戶需求與關鍵原料供應。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/",
+          "publishedDate": "2026-12-23"
+        },
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+          "publishedDate": "2026-12-24"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "貿易休兵延長",
+          "value": "6個月"
+        }
+      ]
+    },
+    {
+      "category": "台灣金融市場",
+      "title": "台股反彈769點，新台幣連兩日升值",
+      "summary": "12月24日加權指數收38,040.02點，上漲768.89點，依前日收盤計算漲幅約2.06%。新台幣收33.043元，升值5.3分；台北及元太外匯市場總成交19.37億美元。中央社報導出口商拋匯及午後外資匯入支撐匯價。",
+      "importance": "股匯同步反彈顯示風險偏好改善，但假期前量能及政策不確定性仍須留意。",
+      "impact": "觀察外資資金流向與出口商年底結匯是否延續，不宜將單日反彈視為趨勢反轉。",
+      "sources": [
+        {
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612240292.aspx",
+          "publishedDate": "2026-12-24"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "range",
+          "title": "USD/TWD 12月24日盤中區間",
+          "low": 33.043,
+          "high": 33.135,
+          "close": 33.043,
+          "caption": "美元兌台幣報價；收盤為台幣當日最強價。"
+        }
+      ]
+    },
+    {
+      "category": "台海與國際安全",
+      "title": "中國在台灣東部海域展開海事執法及救援演練",
+      "summary": "Reuters引述中國官媒12月24日報導，中國交通運輸部於23日在台灣東部海域展開第二次專項執法及救援演練。中方將行動與日本及菲律賓宣布啟動相關海域邊界談判連結；這是中方說法，尚未取得各方完整官方回應。",
+      "importance": "台灣東部海域涉及區域航運與海洋管轄權議題，相關行動值得持續追蹤。",
+      "impact": "觀察是否出現實際航運限制、保險費率變動或外交交涉；目前不能認定商船運輸已受阻。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/china/china-launches-maritime-enforcement-east-taiwan-2026-12-24/",
+          "publishedDate": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "category": "全球金融市場",
+      "title": "美股聖誕夜收高，美元回落但全年仍強",
+      "summary": "12月24日美股縮短交易時段，道瓊上漲0.86%、標普500上漲0.71%、Nasdaq上漲0.63%。Reuters全球市場報導時點美元指數106.07，下跌0.26%，全年迄今漲逾8%；美國10年期公債殖利率5.03%。",
+      "importance": "股票反彈與高殖利率並存，顯示貿易樂觀情緒尚未消除融資成本壓力。",
+      "impact": "假期後應觀察成交量、美元利率及科技企業資本支出，避免過度解讀低量行情。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/",
+          "publishedDate": "2026-12-24"
+        },
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/",
+          "publishedDate": "2026-12-24"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "美股主要指數漲幅",
+          "unit": "%",
+          "data": [
+            {
+              "label": "道瓊",
+              "value": 0.86
+            },
+            {
+              "label": "S&P 500",
+              "value": 0.71
+            },
+            {
+              "label": "Nasdaq",
+              "value": 0.63
+            }
+          ],
+          "caption": "12月24日縮短交易時段收盤。"
+        }
+      ]
+    },
+    {
+      "category": "銀行與金融科技",
+      "title": "美國16州檢察長反對金融科技公司Dave取得全國性銀行執照",
+      "summary": "Reuters報導，16州檢察長要求聯邦監管機關駁回金融科技公司Dave的全國性銀行執照申請，理由是擔心其可能藉此規避州級放款法規。監管機關尚未確認最終決定。",
+      "importance": "金融科技業取得銀行執照涉及聯邦與州監管權限、消費者保護及競爭公平性。",
+      "impact": "觀察執照審查結果及對其他金融科技業者的影響，不能將反對意見視為正式駁回。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/legal/transactional/us-state-attorneys-general-urge-regulators-reject-daves-bank-charter-bid-2026-12-24/",
+          "publishedDate": "2026-12-24"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "提出反對的州檢察長",
+          "value": "16州"
+        }
+      ]
+    }
+  ],
+  "marketMonitor": [
+    {
+      "label": "台股｜12/24收盤",
+      "value": "38,040.02（+2.06%）"
+    },
+    {
+      "label": "USD/TWD｜12/24收盤",
+      "value": "33.043（台幣升5.3分）"
+    },
+    {
+      "label": "道瓊｜12/24收盤",
+      "value": "+0.86%"
+    },
+    {
+      "label": "S&P 500｜12/24收盤",
+      "value": "+0.71%"
+    },
+    {
+      "label": "Nasdaq｜12/24收盤",
+      "value": "+0.63%"
+    },
+    {
+      "label": "美元指數｜12/24 Reuters報導時點",
+      "value": "106.07（-0.26%）"
+    },
+    {
+      "label": "美國10年期公債｜12/24 Reuters報導時點",
+      "value": "5.03%"
+    },
+    {
+      "label": "Brent｜12/24 Reuters報導時點",
+      "value": "90.59美元/桶"
+    },
+    {
+      "label": "WTI｜12/24 Reuters報導時點",
+      "value": "80.63美元/桶"
+    }
+  ],
+  "tmuRadar": [
+    {
+      "label": "外匯避險",
+      "detail": "追蹤出口商年底結匯與進口商美元付款需求。"
+    },
+    {
+      "label": "美元利率",
+      "detail": "觀察浮動利率美元負債及IRS需求。"
+    },
+    {
+      "label": "跨年度資金",
+      "detail": "留意假期流動性及FX Swap報價，實際Swap Point未核實。"
+    }
+  ],
+  "conclusion": "關稅休兵有助短線風險偏好，但科技出口限制、台海情勢與高美元利率仍是重要風險。",
+  "verificationNote": "本次查詢Reuters及中央社12月23至24日報導，未取得全部官方原始文件。台美股市與台幣為12月24日收盤，其餘市場報價為Reuters報導時點，非即時行情。台股漲幅由點數計算。",
+  "marketVisuals": [
+    {
+      "type": "bars",
+      "title": "台美股市漲幅",
+      "unit": "%",
+      "data": [
+        {
+          "label": "台股",
+          "value": 2.06
+        },
+        {
+          "label": "道瓊",
+          "value": 0.86
+        },
+        {
+          "label": "S&P 500",
+          "value": 0.71
+        },
+        {
+          "label": "Nasdaq",
+          "value": 0.63
+        }
+      ],
+      "caption": "12月24日各市場收盤，交易時段不同。"
+    }
+  ]
+}
