@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-24T00:32:21.467430+00:00",
-  "source": "Bing News RSS + Google News RSS",
+  "as_of": "2026-12-24T05:15:28.608833+00:00",
+  "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
   "items": [
@@ -53,34 +53,34 @@
       "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
     {
-      "title": "黃金自高點暴跌3成！華爾街看好明年重返5000美元",
-      "summary": "黃金自高點暴跌3成！華爾街看好明年重返5000美元 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE93ZWlxcnZtX0FzT3FISWFISUFJdURLbUtIMmFMSy1YbXlLOC1OMlI0aVR5aS1uMUs1UGx2MC1FSElsLVdSR3A1RjhyOTdmNFU?oc=5",
-      "published": "Wed, 23 Dec 2026 03:10:05 GMT",
-      "topic": "黃金",
-      "rank": 4,
-      "importance_score": 65,
-      "related_assets": [
-        "Gold",
-        "USD",
-        "UST"
-      ],
-      "why_selected": "高品質財經來源、具明確資產關聯"
-    },
-    {
       "title": "高盛估明年底油價跌至70多美元 上半年仍有三大上漲風險",
       "summary": "高盛估明年底油價跌至70多美元 上半年仍有三大上漲風險 鉅亨網",
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xUVpwUkFzNFhoVTNCV05ISDE5Y3F0WjBFODNSRXRHZXlnU3RyY2Q4V2dpM2oteEJSMTlBMlJrTHlJTVBZeEZsazN2Uy1zYVE?oc=5",
       "published": "Mon, 21 Dec 2026 05:20:03 GMT",
       "topic": "能源",
-      "rank": 5,
-      "importance_score": 65,
+      "rank": 4,
+      "importance_score": 67,
       "related_assets": [
         "WTI / Brent",
         "Inflation",
         "Equity"
+      ],
+      "why_selected": "高品質財經來源、具明確資產關聯"
+    },
+    {
+      "title": "黃金自高點暴跌3成！華爾街看好明年重返5000美元",
+      "summary": "黃金自高點暴跌3成！華爾街看好明年重返5000美元 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE93ZWlxcnZtX0FzT3FISWFISUFJdURLbUtIMmFMSy1YbXlLOC1OMlI0aVR5aS1uMUs1UGx2MC1FSElsLVdSR3A1RjhyOTdmNFU?oc=5",
+      "published": "Wed, 23 Dec 2026 03:10:05 GMT",
+      "topic": "黃金",
+      "rank": 5,
+      "importance_score": 63,
+      "related_assets": [
+        "Gold",
+        "USD",
+        "UST"
       ],
       "why_selected": "高品質財經來源、具明確資產關聯"
     }
