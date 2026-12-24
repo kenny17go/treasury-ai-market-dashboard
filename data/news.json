@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-24T14:29:45.599287+00:00",
-  "source": "Bing News RSS + Google News RSS",
+  "as_of": "2026-12-24T20:08:15.300565+00:00",
+  "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
   "items": [
@@ -24,8 +24,8 @@
       "title": "〈貴金屬盤後〉美債殖利率突破5% 金價觸近三周低點",
       "summary": "〈貴金屬盤後〉美債殖利率突破5% 金價觸近三周低點 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY3k0S0JQaTVWNktheWc1cFhUSGN1S2NPMUVOWkhsTnMyM0FEbkhvWk5EYlQxOGxobDNqTU9IUnU2VTdGYklzVUUtTDlEY0pIR1U5WTZrNVM1UmFERWNpTVZVMVJaWm1FYUJURUNmZWZSemw0N0Z0MmpJci16RjZMV0tyM2dqVzJpUjB2OHRtRGxHOURiT0t4Q3dWNG9jenhhR0E?oc=5",
-      "published": "Mon, 21 Dec 2026 22:22:24 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4wanRGYnJiX0duUWttdmp3eXFtdlB1cjNYSjNkaU5sQWViak9aM1phQVYwOWlfdnNjWmFWMFk3djkwelZGVnpMdE5HVzZUTnM?oc=5",
+      "published": "Mon, 21 Dec 2026 22:20:24 GMT",
       "topic": "Fed / 利率",
       "rank": 2,
       "importance_score": 85,
