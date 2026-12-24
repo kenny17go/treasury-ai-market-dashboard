@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-23T20:03:36.453585+00:00",
+  "as_of": "2026-12-24T00:32:21.467430+00:00",
   "source": "Bing News RSS + Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
