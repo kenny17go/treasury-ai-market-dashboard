@@ -1,25 +1,9 @@
 {
-  "as_of": "2026-12-25T19:58:16.315738+00:00",
-  "source": "Bing News RSS + Google News RSS",
+  "as_of": "2026-12-25T23:39:48.755970+00:00",
+  "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
   "items": [
-    {
-      "title": "〈貴金屬盤後〉油價飆逾3%推升Fed升息預期 金價連三跌創逾三周新低",
-      "summary": "〈貴金屬盤後〉油價飆逾3%推升Fed升息預期 金價連三跌創逾三周新低 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XeEc0N0RDUDhHdVNGQVcxRmVlTmE3enB4QVQtOHZaWXBQN0l0OHJKTExaeHBrakFuSWE5VlhibERqLW93SVVPUjlMRmlqMVU?oc=5",
-      "published": "Tue, 22 Dec 2026 22:56:47 GMT",
-      "topic": "Fed / 利率",
-      "rank": 1,
-      "importance_score": 88,
-      "related_assets": [
-        "UST",
-        "USD",
-        "Equity"
-      ],
-      "why_selected": "高市場影響主題、高品質財經來源、時效性高"
-    },
     {
       "title": "黃金自高點暴跌3成！華爾街看好明年重返5000美元",
       "summary": "黃金自高點暴跌3成！華爾街看好明年重返5000美元 鉅亨網",
@@ -27,8 +11,8 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE93ZWlxcnZtX0FzT3FISWFISUFJdURLbUtIMmFMSy1YbXlLOC1OMlI0aVR5aS1uMUs1UGx2MC1FSElsLVdSR3A1RjhyOTdmNFU?oc=5",
       "published": "Wed, 23 Dec 2026 03:10:05 GMT",
       "topic": "黃金",
-      "rank": 2,
-      "importance_score": 69,
+      "rank": 1,
+      "importance_score": 71,
       "related_assets": [
         "Gold",
         "USD",
@@ -43,8 +27,8 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UWVFEMU1JUmhTTnhjMkJ6VVIxMnllbGRkMGR3TXI4NmtEQlM4YW56d3FGSTl2T2JWc2VTY05kWFlvc1dFeC1MTDNOUm5fVHM?oc=5",
       "published": "Wed, 23 Dec 2026 10:03:59 GMT",
       "topic": "AI / 半導體",
-      "rank": 3,
-      "importance_score": 66,
+      "rank": 2,
+      "importance_score": 68,
       "related_assets": [
         "SOX",
         "Nasdaq",
@@ -53,36 +37,52 @@
       "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
     {
-      "title": "半導體榮景副作用！南韓升息1碼 基準利率調高至3.25% 壓制通膨氣焰",
-      "summary": "半導體產業空前榮景帶動經濟成長超乎預期，也讓通膨居高不下，使央行決定升息。 南韓央行在今年最後一次利率決策會議上，將七天期附買回利率調高0.25個百分點（1碼）至3.25%，是2024年11月以來最高，符合彭博調查23名經濟學家中21人的預期。",
-      "source": "Bing News",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ecad7802d4a90adf9a3a18a14fc41&url=https%3a%2f%2fmoney.udn.com%2fmoney%2fstory%2f5599%2f9904613&c=12960273119217006136&mkt=en-us",
-      "published": "Thu, 26 Nov 2026 19:06:00 GMT",
-      "topic": "Fed / 利率",
-      "rank": 4,
-      "importance_score": 59,
-      "related_assets": [
-        "UST",
-        "USD",
-        "Equity"
-      ],
-      "why_selected": "高市場影響主題、具明確資產關聯"
-    },
-    {
       "title": "美債破5%、核心PCE創3年高，美股聖誕夜為何照漲？ - vocus.cc",
       "summary": "美債破5%、核心PCE創3年高，美股聖誕夜為何照漲？ vocus.cc",
       "source": "vocus.cc",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZNjAyMWxPVVBfN2lrMldQNllub21Ob0hzYlZYX0FDUVJCZHRndXdPSjZJNk9wcXBObUR6UDZMQ3o1SWlvVzNFMF9GM1ZVMDI3b19rTDlYQmNZMzVGMHfSAWNBVV95cUxQR090QXUtUE9iOE5OZ2JuZEhiLWY0dXh3OEY0TlZTQzVjNWpXVGpGRGU1RU1UWnIyWmh2WS1NQlNMX3NWNWtqRWNNa0RqRDVjNnFqbkdqVWp6cndMUF9uTmM1NFk?oc=5",
       "published": "Fri, 25 Dec 2026 01:02:31 GMT",
       "topic": "美債",
-      "rank": 5,
-      "importance_score": 54,
+      "rank": 3,
+      "importance_score": 58,
       "related_assets": [
         "UST",
         "USD",
         "Equity"
       ],
-      "why_selected": "高市場影響主題、具明確資產關聯"
+      "why_selected": "高市場影響主題、時效性高、具明確資產關聯"
+    },
+    {
+      "title": "美股喵日報｜2026.12.23｜查理愛吃糖 - 方格子 - vocus.cc",
+      "summary": "美股喵日報｜2026.12.23｜查理愛吃糖 - 方格子 vocus.cc",
+      "source": "vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1YkJLV25GcTVXSlM5UnZueHhuQzQ5TGF6UmhfYXgyUDVLUjdwS1NLWEF6VXNGdVpQVkExbjI2MWdEMmtkY19Nazk4eWZPYXdnT0h6aUg5OHAzbHpkQ0HSAWNBVV95cUxNNXpDVllNU2VNLWpULW1TZVNzRkFuemRZWkU5QWhETWZHcl9Qd1p2dFU4SkItT0MtS3NzLXhpOXFjVndEbW0tOEU2MFduSVA3QzFpaUNLSG9PLW5aTlZkYzA3TGM?oc=5",
+      "published": "Wed, 23 Dec 2026 02:12:37 GMT",
+      "topic": "美股",
+      "rank": 4,
+      "importance_score": 39,
+      "related_assets": [
+        "S&P 500",
+        "Nasdaq",
+        "UST"
+      ],
+      "why_selected": "具明確資產關聯"
+    },
+    {
+      "title": "市場三兩事 – 前方戰爭迷霧，單兵該如何處置？ - vocus.cc",
+      "summary": "市場三兩事 – 前方戰爭迷霧，單兵該如何處置？ vocus.cc",
+      "source": "vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoNlpGcVUyUW1rLWg1QVpoMGR2bGVrTVhuUVJqOFpVcFF0bS1Cem9XNjFuMWdQb0o2ZDAwTkF6eHlaSmNOTEo4aFZISUtPMjQyVXhKci1FdnNxdHZtbUHSAWNBVV95cUxNU2JVTXR3QzlnME5UWkRCYVVzMGpBU2pKYUIyU0plYmxQdFhsam5Ea0hYeVVBTWhOaEFnb05KWXpBY2kzMEI0R2FlcW5yUVBhMEI2bEotSmVuTWE4TlZVZ1dTZUU?oc=5",
+      "published": "Fri, 25 Dec 2026 09:21:37 GMT",
+      "topic": "全球市場",
+      "rank": 5,
+      "importance_score": 28,
+      "related_assets": [
+        "Global Equity",
+        "USD",
+        "UST"
+      ],
+      "why_selected": "依來源品質、時效與市場關聯排序"
     }
   ]
 }
