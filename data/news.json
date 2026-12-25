@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-25T14:22:35.565473+00:00",
-  "source": "Google News RSS",
+  "as_of": "2026-12-25T19:58:16.315738+00:00",
+  "source": "Bing News RSS + Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
   "items": [
@@ -21,30 +21,14 @@
       "why_selected": "高市場影響主題、高品質財經來源、時效性高"
     },
     {
-      "title": "〈美股早盤〉美對中晶片管制再升級！那指、標普雙雙開低 年底行情遇亂流",
-      "summary": "〈美股早盤〉美對中晶片管制再升級！那指、標普雙雙開低 年底行情遇亂流 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10Mmlvd2taUkg1WnI2djludzZycGNmREQxN05tbFkxaUlZTi1Ka1FHMzgyVWo2NUNtVlpxZlppRUN6X0pPdTd4MGVZVlduU00?oc=5",
-      "published": "Tue, 22 Dec 2026 14:39:49 GMT",
-      "topic": "AI / 半導體",
-      "rank": 2,
-      "importance_score": 69,
-      "related_assets": [
-        "SOX",
-        "Nasdaq",
-        "TSM / NVDA"
-      ],
-      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
-    },
-    {
       "title": "黃金自高點暴跌3成！華爾街看好明年重返5000美元",
       "summary": "黃金自高點暴跌3成！華爾街看好明年重返5000美元 鉅亨網",
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE93ZWlxcnZtX0FzT3FISWFISUFJdURLbUtIMmFMSy1YbXlLOC1OMlI0aVR5aS1uMUs1UGx2MC1FSElsLVdSR3A1RjhyOTdmNFU?oc=5",
       "published": "Wed, 23 Dec 2026 03:10:05 GMT",
       "topic": "黃金",
-      "rank": 3,
-      "importance_score": 67,
+      "rank": 2,
+      "importance_score": 69,
       "related_assets": [
         "Gold",
         "USD",
@@ -59,14 +43,30 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UWVFEMU1JUmhTTnhjMkJ6VVIxMnllbGRkMGR3TXI4NmtEQlM4YW56d3FGSTl2T2JWc2VTY05kWFlvc1dFeC1MTDNOUm5fVHM?oc=5",
       "published": "Wed, 23 Dec 2026 10:03:59 GMT",
       "topic": "AI / 半導體",
-      "rank": 4,
-      "importance_score": 64,
+      "rank": 3,
+      "importance_score": 66,
       "related_assets": [
         "SOX",
         "Nasdaq",
         "TSM / NVDA"
       ],
-      "why_selected": "高品質財經來源、具明確資產關聯"
+      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
+    },
+    {
+      "title": "半導體榮景副作用！南韓升息1碼 基準利率調高至3.25% 壓制通膨氣焰",
+      "summary": "半導體產業空前榮景帶動經濟成長超乎預期，也讓通膨居高不下，使央行決定升息。 南韓央行在今年最後一次利率決策會議上，將七天期附買回利率調高0.25個百分點（1碼）至3.25%，是2024年11月以來最高，符合彭博調查23名經濟學家中21人的預期。",
+      "source": "Bing News",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ecad7802d4a90adf9a3a18a14fc41&url=https%3a%2f%2fmoney.udn.com%2fmoney%2fstory%2f5599%2f9904613&c=12960273119217006136&mkt=en-us",
+      "published": "Thu, 26 Nov 2026 19:06:00 GMT",
+      "topic": "Fed / 利率",
+      "rank": 4,
+      "importance_score": 59,
+      "related_assets": [
+        "UST",
+        "USD",
+        "Equity"
+      ],
+      "why_selected": "高市場影響主題、具明確資產關聯"
     },
     {
       "title": "美債破5%、核心PCE創3年高，美股聖誕夜為何照漲？ - vocus.cc",

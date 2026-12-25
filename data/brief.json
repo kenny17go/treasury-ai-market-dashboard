@@ -15,7 +15,7 @@
     "DXY 日變動 -0.29%。"
   ],
   "today_top": [
-    "新聞｜美債破5%、核心PCE創3年高，美股聖誕夜為何照漲？ - vocus.cc"
+    "今日暫無已確認的高重要性事件；不以未來日期事件補位。"
   ],
   "todays_watch": [
     "利率：10Y 日變動 +1.0 bps。",
@@ -23,7 +23,7 @@
     "波動率：VIX 14.82。",
     "曲線：2Y10Y +19.0 bps。"
   ],
-  "today_date_taipei": "2026-12-25",
+  "today_date_taipei": "2026-12-26",
   "today_filter": "calendar date == Taipei today; news published date == Taipei today; future events forbidden",
-  "as_of": "2026-12-25T14:24:35.610899+00:00"
+  "as_of": "2026-12-25T20:00:15.241369+00:00"
 }
