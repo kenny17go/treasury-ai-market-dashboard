@@ -1,9 +1,25 @@
 {
-  "as_of": "2026-12-25T00:25:22.005638+00:00",
+  "as_of": "2026-12-25T12:03:18.989120+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
   "items": [
+    {
+      "title": "〈貴金屬盤後〉油價飆逾3%推升Fed升息預期 金價連三跌創逾三周新低",
+      "summary": "〈貴金屬盤後〉油價飆逾3%推升Fed升息預期 金價連三跌創逾三周新低 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XeEc0N0RDUDhHdVNGQVcxRmVlTmE3enB4QVQtOHZaWXBQN0l0OHJKTExaeHBrakFuSWE5VlhibERqLW93SVVPUjlMRmlqMVU?oc=5",
+      "published": "Tue, 22 Dec 2026 22:56:47 GMT",
+      "topic": "Fed / 利率",
+      "rank": 1,
+      "importance_score": 88,
+      "related_assets": [
+        "UST",
+        "USD",
+        "Equity"
+      ],
+      "why_selected": "高市場影響主題、高品質財經來源、時效性高"
+    },
     {
       "title": "〈美股早盤〉美對中晶片管制再升級！那指、標普雙雙開低 年底行情遇亂流",
       "summary": "〈美股早盤〉美對中晶片管制再升級！那指、標普雙雙開低 年底行情遇亂流 鉅亨網",
@@ -11,8 +27,8 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10Mmlvd2taUkg1WnI2djludzZycGNmREQxN05tbFkxaUlZTi1Ka1FHMzgyVWo2NUNtVlpxZlppRUN6X0pPdTd4MGVZVlduU00?oc=5",
       "published": "Tue, 22 Dec 2026 14:39:49 GMT",
       "topic": "AI / 半導體",
-      "rank": 1,
-      "importance_score": 71,
+      "rank": 2,
+      "importance_score": 69,
       "related_assets": [
         "SOX",
         "Nasdaq",
@@ -27,8 +43,8 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE93ZWlxcnZtX0FzT3FISWFISUFJdURLbUtIMmFMSy1YbXlLOC1OMlI0aVR5aS1uMUs1UGx2MC1FSElsLVdSR3A1RjhyOTdmNFU?oc=5",
       "published": "Wed, 23 Dec 2026 03:10:05 GMT",
       "topic": "黃金",
-      "rank": 2,
-      "importance_score": 69,
+      "rank": 3,
+      "importance_score": 67,
       "related_assets": [
         "Gold",
         "USD",
@@ -43,30 +59,30 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UWVFEMU1JUmhTTnhjMkJ6VVIxMnllbGRkMGR3TXI4NmtEQlM4YW56d3FGSTl2T2JWc2VTY05kWFlvc1dFeC1MTDNOUm5fVHM?oc=5",
       "published": "Wed, 23 Dec 2026 10:03:59 GMT",
       "topic": "AI / 半導體",
-      "rank": 3,
-      "importance_score": 66,
+      "rank": 4,
+      "importance_score": 64,
       "related_assets": [
         "SOX",
         "Nasdaq",
         "TSM / NVDA"
       ],
-      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
+      "why_selected": "高品質財經來源、具明確資產關聯"
     },
     {
-      "title": "📊 2026-12-22 台股盤前早報｜理柴知道:法說最速報! - 方格子 - vocus.cc",
-      "summary": "📊 2026-12-22 台股盤前早報｜理柴知道:法說最速報! - 方格子 vocus.cc",
+      "title": "美債破5%、核心PCE創3年高，美股聖誕夜為何照漲？ - vocus.cc",
+      "summary": "美債破5%、核心PCE創3年高，美股聖誕夜為何照漲？ vocus.cc",
       "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56VnB6THhSQWdUcHhWYjFqY2pyN2pCNTFSd2hEbVRsTWxLd2lPLVE3amhCanJ2Qnh5U3NKRTVGajYydm9yaGl2MTJ3cS0tMVR1QmU5RG1oRUdhOTk0d0HSAWNBVV95cUxQb1MxODM0c29saVJHdFlMaWNSV0QzRVpoSGZheThxSWFCRlhPdkU1TWFTZDF5M3NCXy1VWUQ4V0I5M3BaN1owR2RteU9FT1d6NGxSZlc3UTN6Y2J3Mi03c1NWOWM?oc=5",
-      "published": "Tue, 22 Dec 2026 00:31:50 GMT",
-      "topic": "台灣",
-      "rank": 4,
-      "importance_score": 39,
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZNjAyMWxPVVBfN2lrMldQNllub21Ob0hzYlZYX0FDUVJCZHRndXdPSjZJNk9wcXBObUR6UDZMQ3o1SWlvVzNFMF9GM1ZVMDI3b19rTDlYQmNZMzVGMHfSAWNBVV95cUxQR090QXUtUE9iOE5OZ2JuZEhiLWY0dXh3OEY0TlZTQzVjNWpXVGpGRGU1RU1UWnIyWmh2WS1NQlNMX3NWNWtqRWNNa0RqRDVjNnFqbkdqVWp6cndMUF9uTmM1NFk?oc=5",
+      "published": "Fri, 25 Dec 2026 01:02:31 GMT",
+      "topic": "美債",
+      "rank": 5,
+      "importance_score": 54,
       "related_assets": [
-        "TAIEX",
-        "TWD",
-        "TSM"
+        "UST",
+        "USD",
+        "Equity"
       ],
-      "why_selected": "具明確資產關聯"
+      "why_selected": "高市場影響主題、具明確資產關聯"
     }
   ]
 }
