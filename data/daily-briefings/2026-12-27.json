@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-27",
+  "status": "complete",
+  "headline": "停火結束與中東安全風險升高，關注年底能源及資金波動",
+  "articles": [
+    {
+      "category": "國際政治／能源",
+      "title": "俄烏聖誕停火結束，基輔再遭攻擊",
+      "summary": "Reuters 報導，俄烏聖誕停火結束後，基輔再遭俄方攻擊，顯示短期停火尚未形成持久和平安排。",
+      "importance": "歐洲能源供應及地緣政治風險溢酬仍可能受到戰事影響。",
+      "impact": "若衝突升級，天然氣、黃金及歐元可能出現波動；實際方向仍取決於供應及市場定價。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire-2026-12-25/",
+          "publishedDate": "2026-12-26"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "flow",
+          "title": "後續觀察路徑",
+          "steps": [
+            "停火結束",
+            "地緣政治不確定性升高",
+            "能源及避險資產可能重新定價"
+          ],
+          "caption": "條件式情境分析，非已確認結果。"
+        }
+      ]
+    },
+    {
+      "category": "國際政治／能源",
+      "title": "美古緊張升高，古巴燃料供應承壓",
+      "summary": "Reuters 12月26日報導，美國軍艦出現在古巴附近海域；美古關係緊張，美方限制燃料供應使古巴經濟及觀光承壓。軍艦任務未獲官方確認。",
+      "importance": "加勒比海地區的政治風險可能影響航運、保險及區域能源供應。",
+      "impact": "若限制措施擴大，跨境支付及航運合規成本可能增加；目前不能認定軍事行動即將發生。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26/",
+          "publishedDate": "2026-12-26"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "flow",
+          "title": "後續觀察路徑",
+          "steps": [
+            "燃料供應受限",
+            "區域營運成本可能上升",
+            "航運及支付合規風險值得追蹤"
+          ],
+          "caption": "條件式情境分析，非已確認結果。"
+        }
+      ]
+    },
+    {
+      "category": "國際政治／金融",
+      "title": "伊拉克提高全國安全警戒",
+      "summary": "Reuters 12月26日報導，伊拉克在親伊朗武裝團體發出威脅後，提高全國安全部隊警戒程度。",
+      "importance": "伊拉克是重要產油國，區域安全情勢與原油供應風險有關。",
+      "impact": "若安全事件影響實際產油或出口，油價風險溢酬可能上升；目前未核實供應中斷。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-move-away-2026-12-26/",
+          "publishedDate": "2026-12-26"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "flow",
+          "title": "後續觀察路徑",
+          "steps": [
+            "安全警戒提高",
+            "觀察原油出口是否受影響",
+            "若供應受阻，油價可能重新定價"
+          ],
+          "caption": "條件式情境分析，非已確認結果。"
+        }
+      ]
+    },
+    {
+      "category": "科技／資安",
+      "title": "加拿大 Rogers 通報客戶資料資安事件",
+      "summary": "Reuters 12月26日報導，加拿大電信商 Rogers 表示部分網路及電視客戶資料可能遭第三方存取，涉及姓名、聯絡方式及帳戶號碼等。",
+      "importance": "即使不是銀行系統直接遭入侵，外部服務商的客戶資料外洩仍可能增加金融詐騙及身分冒用風險。",
+      "impact": "金融機構宜關注異常身分驗證、社交工程及第三方風險；尚未核實受影響人數。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.streetinsider.com/Reuters/Morning%2BBid-",
+          "publishedDate": "2026-12-26"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "flow",
+          "title": "後續觀察路徑",
+          "steps": [
+            "外部服務商資料外洩",
+            "身分冒用風險可能提高",
+            "金融機構強化異常監控"
+          ],
+          "caption": "條件式情境分析，非已確認結果。"
+        }
+      ]
+    },
+    {
+      "category": "台灣／科技產業",
+      "title": "台灣推動無人機非紅供應鏈",
+      "summary": "中央社12月26日報導，首屆總統盃無人機競賽落幕，總統府秘書長潘孟安表示將深化非紅供應鏈及民主夥伴合作，推動台灣成為無人機民主供應鏈亞太中心。",
+      "importance": "無人機涉及電子零組件、通訊、資安及精密製造，供應鏈重組可能帶來產業投資需求。",
+      "impact": "後續觀察實際採購、出口訂單及資本支出；政策方向不等於已取得訂單。",
+      "sources": [
+        {
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612260147.aspx",
+          "publishedDate": "2026-12-26"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "flow",
+          "title": "後續觀察路徑",
+          "steps": [
+            "供應鏈政策方向",
+            "觀察採購及出口訂單",
+            "若投資落地，可能衍生融資及避險需求"
+          ],
+          "caption": "條件式情境分析，非已確認結果。"
+        }
+      ]
+    }
+  ],
+  "marketMonitor": [
+    {
+      "label": "台美股市",
+      "value": "12/27週日休市；最近交易日12/24"
+    },
+    {
+      "label": "道瓊",
+      "value": "50,539.15（+0.86%，12/24收盤）"
+    },
+    {
+      "label": "S&P 500",
+      "value": "7,430.92（+0.71%，12/24收盤）"
+    },
+    {
+      "label": "Nasdaq",
+      "value": "25,187.15（+0.63%，12/24收盤）"
+    },
+    {
+      "label": "其他股匯債商品",
+      "value": "最新數值未核實"
+    }
+  ],
+  "marketVisuals": [
+    {
+      "type": "bars",
+      "title": "美股12/24收盤漲幅",
+      "unit": "%",
+      "data": [
+        {
+          "label": "道瓊",
+          "value": 0.86
+        },
+        {
+          "label": "S&P 500",
+          "value": 0.71
+        },
+        {
+          "label": "Nasdaq",
+          "value": 0.63
+        }
+      ],
+      "caption": "Reuters 12/24正式收盤，非即時行情：https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/"
+    }
+  ],
+  "tmuRadar": [
+    {
+      "label": "FX Swap",
+      "detail": "觀察跨年度美元資金成本及流動性。"
+    },
+    {
+      "label": "FX Forward",
+      "detail": "觀察能源進口商及科技出口商外幣收付款避險需求。"
+    }
+  ],
+  "conclusion": "下週優先追蹤能源供應、跨年美元資金成本及科技供應鏈投資；週末事件不等於已出現市場價格反應。",
+  "verificationNote": "本次查詢12/26 Reuters及中央社報導與轉載索引，部分尚未取得官方原文交叉核對。美股採12/24 Reuters收盤報導，其他行情不填入未核實數字。"
+}
