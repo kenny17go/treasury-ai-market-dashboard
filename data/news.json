@@ -1,69 +1,69 @@
 {
-  "as_of": "2026-12-25T23:39:48.755970+00:00",
+  "as_of": "2026-12-28T05:12:03.082978+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
   "items": [
     {
-      "title": "黃金自高點暴跌3成！華爾街看好明年重返5000美元",
-      "summary": "黃金自高點暴跌3成！華爾街看好明年重返5000美元 鉅亨網",
+      "title": "美銀預測2027美股、美元、黃金和原油：標普500恐先跌後漲、10年期美債殖利率上看5.6%",
+      "summary": "美銀預測2027美股、美元、黃金和原油：標普500恐先跌後漲、10年期美債殖利率上看5.6% 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE93ZWlxcnZtX0FzT3FISWFISUFJdURLbUtIMmFMSy1YbXlLOC1OMlI0aVR5aS1uMUs1UGx2MC1FSElsLVdSR3A1RjhyOTdmNFU?oc=5",
-      "published": "Wed, 23 Dec 2026 03:10:05 GMT",
-      "topic": "黃金",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmeG9wdVlxZDlkSFRXeUpvUDNrSGZMNFFxTFhBMzRxTUd1TFJhN2FIZ29xazlMeDQzVXhXOWc4bHZKRGRiWVcxaW53ZC1oVk0?oc=5",
+      "published": "Sat, 26 Dec 2026 09:10:07 GMT",
+      "topic": "Fed / 利率",
       "rank": 1,
-      "importance_score": 71,
-      "related_assets": [
-        "Gold",
-        "USD",
-        "UST"
-      ],
-      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
-    },
-    {
-      "title": "鉅亨買基金揭2027年股債布局新策略 AI仍是主旋律、選對市場更關鍵！",
-      "summary": "鉅亨買基金揭2027年股債布局新策略 AI仍是主旋律、選對市場更關鍵！ 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UWVFEMU1JUmhTTnhjMkJ6VVIxMnllbGRkMGR3TXI4NmtEQlM4YW56d3FGSTl2T2JWc2VTY05kWFlvc1dFeC1MTDNOUm5fVHM?oc=5",
-      "published": "Wed, 23 Dec 2026 10:03:59 GMT",
-      "topic": "AI / 半導體",
-      "rank": 2,
-      "importance_score": 68,
-      "related_assets": [
-        "SOX",
-        "Nasdaq",
-        "TSM / NVDA"
-      ],
-      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
-    },
-    {
-      "title": "美債破5%、核心PCE創3年高，美股聖誕夜為何照漲？ - vocus.cc",
-      "summary": "美債破5%、核心PCE創3年高，美股聖誕夜為何照漲？ vocus.cc",
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZNjAyMWxPVVBfN2lrMldQNllub21Ob0hzYlZYX0FDUVJCZHRndXdPSjZJNk9wcXBObUR6UDZMQ3o1SWlvVzNFMF9GM1ZVMDI3b19rTDlYQmNZMzVGMHfSAWNBVV95cUxQR090QXUtUE9iOE5OZ2JuZEhiLWY0dXh3OEY0TlZTQzVjNWpXVGpGRGU1RU1UWnIyWmh2WS1NQlNMX3NWNWtqRWNNa0RqRDVjNnFqbkdqVWp6cndMUF9uTmM1NFk?oc=5",
-      "published": "Fri, 25 Dec 2026 01:02:31 GMT",
-      "topic": "美債",
-      "rank": 3,
-      "importance_score": 58,
+      "importance_score": 100,
       "related_assets": [
         "UST",
         "USD",
         "Equity"
       ],
-      "why_selected": "高市場影響主題、時效性高、具明確資產關聯"
+      "why_selected": "高市場影響主題、高品質財經來源、時效性高"
     },
     {
-      "title": "美股喵日報｜2026.12.23｜查理愛吃糖 - 方格子 - vocus.cc",
-      "summary": "美股喵日報｜2026.12.23｜查理愛吃糖 - 方格子 vocus.cc",
+      "title": "美債破5%、VIX跌近15%！ORCL債市逼近垃圾債？｜《籌碼週誌》Issue #2 免費試讀 - vocus.cc",
+      "summary": "美債破5%、VIX跌近15%！ORCL債市逼近垃圾債？｜《籌碼週誌》Issue #2 免費試讀 vocus.cc",
       "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1YkJLV25GcTVXSlM5UnZueHhuQzQ5TGF6UmhfYXgyUDVLUjdwS1NLWEF6VXNGdVpQVkExbjI2MWdEMmtkY19Nazk4eWZPYXdnT0h6aUg5OHAzbHpkQ0HSAWNBVV95cUxNNXpDVllNU2VNLWpULW1TZVNzRkFuemRZWkU5QWhETWZHcl9Qd1p2dFU4SkItT0MtS3NzLXhpOXFjVndEbW0tOEU2MFduSVA3QzFpaUNLSG9PLW5aTlZkYzA3TGM?oc=5",
-      "published": "Wed, 23 Dec 2026 02:12:37 GMT",
-      "topic": "美股",
-      "rank": 4,
-      "importance_score": 39,
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BbWVFWFR5VkJWLWZkalhSNWszMm1DNG9wckZiamtPTGp2RTRnU0EwZ0x2alNpMFMxbHZhTDdvb2pzbXlpOTQ2dWtrZlRaeWZaeUduRlh3SDc2WDkwNFHSAWNBVV95cUxPVUt5M1dVaXlBZjZqSTNPMTFLQUF3ZFB4dHpoY3lQTUxLdkU4bFllS0FPdGJJa3Q3WkgwRzI3UlU1aWJyTFBvWmp0dHdTUFpFSTJlaEE0eHhOUUh4STdLODJwcDA?oc=5",
+      "published": "Sat, 26 Dec 2026 01:53:55 GMT",
+      "topic": "美債",
+      "rank": 2,
+      "importance_score": 46,
       "related_assets": [
-        "S&P 500",
+        "UST",
+        "USD",
+        "Equity"
+      ],
+      "why_selected": "時效性高、具明確資產關聯"
+    },
+    {
+      "title": "晶片禁令重擊科技股 美股卻逆勢走揚原因「大公開」！ - 民視財經網",
+      "summary": "晶片禁令重擊科技股 美股卻逆勢走揚原因「大公開」！ 民視財經網",
+      "source": "民視財經網",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Zc0VXNFlrNzF1ZEVUU0loaV9LeE5yQk1Nc08zdy1na1diaUw2Yml3ZWFTcFBncDQzOU5tQkd2M21jQzFhS3VndzFaMm9BUTUzd254WUNNZXZva21lTlFMdU5ncy1NQQ?oc=5",
+      "published": "Sat, 26 Dec 2026 03:29:55 GMT",
+      "topic": "AI / 半導體",
+      "rank": 3,
+      "importance_score": 37,
+      "related_assets": [
+        "SOX",
         "Nasdaq",
+        "TSM / NVDA"
+      ],
+      "why_selected": "時效性高、具明確資產關聯"
+    },
+    {
+      "title": "股災經濟衰退！ 貴金屬反跌真相曝 - 鏡週刊Mirror Media",
+      "summary": "股災經濟衰退！ 貴金屬反跌真相曝 鏡週刊Mirror Media",
+      "source": "鏡週刊Mirror Media",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81bExQdVo4eVRtR3RWQThXZ3YxQ3NLR0RHd1JjSHJabmhBY1YwcC1tV0RTTGR3Q2JjSmMyNVJydnRVNEFST3pTWXFtWDg0cmVVRzIzd2FPSV9zMVRn?oc=5",
+      "published": "Sat, 26 Dec 2026 04:05:00 GMT",
+      "topic": "黃金",
+      "rank": 4,
+      "importance_score": 34,
+      "related_assets": [
+        "Gold",
+        "USD",
         "UST"
       ],
       "why_selected": "具明確資產關聯"
