@@ -7,23 +7,23 @@
     "自選股強勢 DELL +2.27%；較弱 MRVL -2.30%。",
     "2Y10Y 利差 +19.0 bps。"
   ],
-  "risk_score": 59,
+  "risk_score": 54,
   "risk_label": "中性",
   "yesterday_top": [
     "美股主要指數平均 +0.34%，風險情緒中性。",
     "10Y 美債殖利率 5.040%。",
-    "DXY 日變動 +0.21%。"
+    "DXY 日變動 +0.29%。"
   ],
   "today_top": [
     "今日暫無已確認的高重要性事件；不以未來日期事件補位。"
   ],
   "todays_watch": [
     "利率：10Y 日變動 +1.0 bps。",
-    "美元：DXY 日變動 +0.21%。",
-    "波動率：VIX 14.82。",
+    "美元：DXY 日變動 +0.29%。",
+    "波動率：VIX 16.93。",
     "曲線：2Y10Y +19.0 bps。"
   ],
   "today_date_taipei": "2026-12-28",
   "today_filter": "calendar date == Taipei today; news published date == Taipei today; future events forbidden",
-  "as_of": "2026-12-28T05:14:56.666581+00:00"
+  "as_of": "2026-12-28T14:25:51.484380+00:00"
 }

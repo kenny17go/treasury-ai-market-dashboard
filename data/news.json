@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-28T05:12:03.082978+00:00",
+  "as_of": "2026-12-28T14:23:36.797492+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
@@ -21,14 +21,30 @@
       "why_selected": "高市場影響主題、高品質財經來源、時效性高"
     },
     {
+      "title": "黃金挫35%創13年最慘！瑞銀曝「AI失靈」劇本：有望破5500 - TVBS新聞",
+      "summary": "黃金挫35%創13年最慘！瑞銀曝「AI失靈」劇本：有望破5500 TVBS新聞",
+      "source": "TVBS新聞",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8wUXdkTnlqN2M3LUF1ektCTnhnTWxhOTRSR3pfaFJIMExaQXVLLXRmeG9QMzMwa2JaVXRBZEI1TzY1OGdjU1RyYU9xaExGb0k?oc=5",
+      "published": "Sat, 26 Dec 2026 03:23:00 GMT",
+      "topic": "黃金",
+      "rank": 2,
+      "importance_score": 50,
+      "related_assets": [
+        "Gold",
+        "USD",
+        "UST"
+      ],
+      "why_selected": "時效性高、具明確資產關聯"
+    },
+    {
       "title": "美債破5%、VIX跌近15%！ORCL債市逼近垃圾債？｜《籌碼週誌》Issue #2 免費試讀 - vocus.cc",
       "summary": "美債破5%、VIX跌近15%！ORCL債市逼近垃圾債？｜《籌碼週誌》Issue #2 免費試讀 vocus.cc",
       "source": "vocus.cc",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BbWVFWFR5VkJWLWZkalhSNWszMm1DNG9wckZiamtPTGp2RTRnU0EwZ0x2alNpMFMxbHZhTDdvb2pzbXlpOTQ2dWtrZlRaeWZaeUduRlh3SDc2WDkwNFHSAWNBVV95cUxPVUt5M1dVaXlBZjZqSTNPMTFLQUF3ZFB4dHpoY3lQTUxLdkU4bFllS0FPdGJJa3Q3WkgwRzI3UlU1aWJyTFBvWmp0dHdTUFpFSTJlaEE0eHhOUUh4STdLODJwcDA?oc=5",
       "published": "Sat, 26 Dec 2026 01:53:55 GMT",
       "topic": "美債",
-      "rank": 2,
-      "importance_score": 46,
+      "rank": 3,
+      "importance_score": 44,
       "related_assets": [
         "UST",
         "USD",
@@ -43,14 +59,14 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Zc0VXNFlrNzF1ZEVUU0loaV9LeE5yQk1Nc08zdy1na1diaUw2Yml3ZWFTcFBncDQzOU5tQkd2M21jQzFhS3VndzFaMm9BUTUzd254WUNNZXZva21lTlFMdU5ncy1NQQ?oc=5",
       "published": "Sat, 26 Dec 2026 03:29:55 GMT",
       "topic": "AI / 半導體",
-      "rank": 3,
-      "importance_score": 37,
+      "rank": 4,
+      "importance_score": 35,
       "related_assets": [
         "SOX",
         "Nasdaq",
         "TSM / NVDA"
       ],
-      "why_selected": "時效性高、具明確資產關聯"
+      "why_selected": "具明確資產關聯"
     },
     {
       "title": "股災經濟衰退！ 貴金屬反跌真相曝 - 鏡週刊Mirror Media",
@@ -59,30 +75,14 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81bExQdVo4eVRtR3RWQThXZ3YxQ3NLR0RHd1JjSHJabmhBY1YwcC1tV0RTTGR3Q2JjSmMyNVJydnRVNEFST3pTWXFtWDg0cmVVRzIzd2FPSV9zMVRn?oc=5",
       "published": "Sat, 26 Dec 2026 04:05:00 GMT",
       "topic": "黃金",
-      "rank": 4,
-      "importance_score": 34,
+      "rank": 5,
+      "importance_score": 32,
       "related_assets": [
         "Gold",
         "USD",
         "UST"
       ],
       "why_selected": "具明確資產關聯"
-    },
-    {
-      "title": "市場三兩事 – 前方戰爭迷霧，單兵該如何處置？ - vocus.cc",
-      "summary": "市場三兩事 – 前方戰爭迷霧，單兵該如何處置？ vocus.cc",
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoNlpGcVUyUW1rLWg1QVpoMGR2bGVrTVhuUVJqOFpVcFF0bS1Cem9XNjFuMWdQb0o2ZDAwTkF6eHlaSmNOTEo4aFZISUtPMjQyVXhKci1FdnNxdHZtbUHSAWNBVV95cUxNU2JVTXR3QzlnME5UWkRCYVVzMGpBU2pKYUIyU0plYmxQdFhsam5Ea0hYeVVBTWhOaEFnb05KWXpBY2kzMEI0R2FlcW5yUVBhMEI2bEotSmVuTWE4TlZVZ1dTZUU?oc=5",
-      "published": "Fri, 25 Dec 2026 09:21:37 GMT",
-      "topic": "全球市場",
-      "rank": 5,
-      "importance_score": 28,
-      "related_assets": [
-        "Global Equity",
-        "USD",
-        "UST"
-      ],
-      "why_selected": "依來源品質、時效與市場關聯排序"
     }
   ]
 }
