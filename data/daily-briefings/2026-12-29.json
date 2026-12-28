@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-29",
+  "status": "complete",
+  "headline": "台美政策措辭與地緣風險升高，美元走強、美股收低",
+  "articles": [
+    {
+      "category": "台灣／國際政治",
+      "title": "川普涉台措辭引發外交部反駁",
+      "summary": "Reuters 12月28日報導，川普在討論AI晶片出口限制的社群貼文中使用將台灣與中國並列為同一政治實體的措辭。台灣外交部重申兩岸互不隸屬，北京則重申其一中立場。美國既有一中政策並不等同承認北京對台灣的主權主張。",
+      "importance": "涉及台美關係及半導體供應鏈政策風險，須區分個人發言與正式政策。",
+      "impact": "觀察美方正式澄清、台灣外交回應及外資風險評估；不能據此認定美國政策已改變。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/china/trump-calls-taiwan-part-china-social-media-post-2026-12-28/",
+          "publishedDate": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "category": "國際政治",
+      "title": "美國對古巴發動軍事打擊，國際反應升高",
+      "summary": "Reuters 12月28日報導，美國對古巴發動軍事打擊，古巴譴責其違反國際法，多國表達反對或疑慮。美方提出安全理由，相關主張仍須獨立核實。",
+      "importance": "新增地緣政治不確定性，但古巴是石油淨進口國，不能直接推論全球供油中斷。",
+      "impact": "觀察外交反應、制裁及航運保險成本，若衝突擴大才可能形成更廣泛市場影響。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/",
+          "publishedDate": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "category": "金融市場",
+      "title": "美股三大指數收低，科技股承壓",
+      "summary": "12月28日美股收盤，道瓊50,481.92點（-0.11%）、標普500為7,418.97點（-0.16%）、Nasdaq為25,090.63點（-0.38%）。地緣政治與晶片出口限制影響風險偏好，假期交投偏淡。",
+      "importance": "科技股相對疲弱，但單日表現不足以確認長期風格輪動。",
+      "impact": "觀察台股電子權值股、外資流向及年底流動性；不預設今日台股漲跌。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/",
+          "publishedDate": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "category": "外匯",
+      "title": "美元走強，日圓觸及五個月低位",
+      "summary": "Reuters 12月28日報導，美元受避險需求及聯準會進一步緊縮預期支持，美元兌日圓盤中觸及162.89，為7月下旬以來日圓最弱水準。該數字為盤中報價而非收盤。",
+      "importance": "日圓弱勢提高市場對日本官方干預的警覺，年底流動性可能放大波動。",
+      "impact": "觀察日本財務省訊號、美元利率及日圓波動；162.89並非官方干預門檻。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/euro-set-worst-year-since-2015-yen-intervention-watch-2026-12-28/",
+          "publishedDate": "2026-12-28"
+        },
+        {
+          "publisher": "Reuters／Euronext",
+          "url": "https://live.euronext.com/en/financial-news/stocks-falter-chip-worries-yen-hits-five-month-low",
+          "publishedDate": "2026-12-28"
+        },
+        {
+          "publisher": "Reuters／LSE",
+          "url": "https://www.lse.co.uk/news/global-markets-stocks-falter-on-chip-worries-us-attack-on-cuba-lifts-dollar-7opzuw5xojlrk5r.html",
+          "publishedDate": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "category": "銀行／AI",
+      "title": "中國銀行傳擬提高2027年資安預算",
+      "summary": "Reuters 12月28日引述消息人士報導，中國銀行業因AI輔助攻擊風險，擬增加2027年資安支出。相關預算尚非各銀行正式公告。",
+      "importance": "AI風險治理涉及支付、客戶資料、加密機制與第三方供應商。",
+      "impact": "可能帶動安全軟硬體更新與營運韌性投資；實際預算及採購仍待確認。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/chinese-banks-raise-cybersecurity-spending-2027-ai-hacking-fears-mount-sources-2026-12-28/",
+          "publishedDate": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "category": "能源",
+      "title": "油價回落，地緣政治未推升收盤價格",
+      "summary": "Reuters 12月28日報導，布蘭特期貨結算90.15美元（-0.7%），WTI報79.89美元（-1.3%）。市場同時評估美伊外交可能性及中東能源風險。",
+      "importance": "油價反應顯示供應基本面與外交預期仍重要，不能將所有地緣事件等同供應衝擊。",
+      "impact": "觀察荷莫茲海峽供應及談判進展，能源進口企業成本仍有不確定性。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/",
+          "publishedDate": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "category": "金融合規",
+      "title": "古巴事件前預測市場交易引發疑慮",
+      "summary": "Reuters 12月28日引述BETINT報告，61個新帳戶合計押注約1.7萬美元，估計可取得約14.3萬美元。Polymarket表示遵守法律。相關交易是否涉及內線資訊尚未證實。",
+      "importance": "事件涉及預測市場的資訊不對稱、交易監控及監管邊界。",
+      "impact": "觀察監管調查及平台異常交易管理，不能僅憑交易時點認定違法。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/legal/government/polymarket-bets-preceded-cuba-strikes-report-says-2026-12-28/",
+          "publishedDate": "2026-12-28"
+        }
+      ]
+    }
+  ],
+  "marketMonitor": [
+    {
+      "label": "行情時點",
+      "value": "12/28美股收盤；日圓為12/28盤中；非12/29即時行情"
+    },
+    {
+      "label": "道瓊",
+      "value": "50,481.92 (-0.11%)"
+    },
+    {
+      "label": "S&P 500",
+      "value": "7,418.97 (-0.16%)"
+    },
+    {
+      "label": "Nasdaq",
+      "value": "25,090.63 (-0.38%)"
+    },
+    {
+      "label": "USD/JPY",
+      "value": "盤中162.89"
+    },
+    {
+      "label": "布蘭特",
+      "value": "90.15美元 (-0.7%)"
+    },
+    {
+      "label": "WTI",
+      "value": "79.89美元 (-1.3%)"
+    },
+    {
+      "label": "USD/TWD",
+      "value": "12/28中央社相關新聞索引顯示收33.031；未獨立核對官方行情"
+    }
+  ],
+  "tmuRadar": [
+    {
+      "label": "外幣資金調度",
+      "detail": "比較跨年與非跨年FX Swap天期的資金成本，實際報價尚未核實。"
+    },
+    {
+      "label": "外匯風險管理",
+      "detail": "觀察日圓波動及企業美元收付款曝險，不將盤中價位視為干預門檻。"
+    },
+    {
+      "label": "金融資安",
+      "detail": "關注AI供應商治理、支付安全及營運韌性。"
+    }
+  ],
+  "conclusion": "優先追蹤台美正式政策訊號、日圓干預風險、跨年美元資金成本及科技供應鏈。",
+  "verificationNote": "新聞以12/28 Reuters報導為主，未全面取得官方文件交叉核對；部分消息人士報導尚未正式確認。台股及利率收盤未核實。",
+  "marketVisuals": [
+    {
+      "type": "bars",
+      "title": "12/28美股收盤漲跌幅",
+      "unit": "%",
+      "data": [
+        {
+          "label": "道瓊",
+          "value": -0.11
+        },
+        {
+          "label": "S&P 500",
+          "value": -0.16
+        },
+        {
+          "label": "Nasdaq",
+          "value": -0.38
+        }
+      ],
+      "caption": "Reuters，12/28正式收盤"
+    }
+  ]
+}
