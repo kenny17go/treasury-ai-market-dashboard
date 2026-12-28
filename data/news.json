@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-28T14:23:36.797492+00:00",
+  "as_of": "2026-12-28T17:20:16.958528+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
@@ -21,68 +21,68 @@
       "why_selected": "高市場影響主題、高品質財經來源、時效性高"
     },
     {
-      "title": "黃金挫35%創13年最慘！瑞銀曝「AI失靈」劇本：有望破5500 - TVBS新聞",
-      "summary": "黃金挫35%創13年最慘！瑞銀曝「AI失靈」劇本：有望破5500 TVBS新聞",
-      "source": "TVBS新聞",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8wUXdkTnlqN2M3LUF1ektCTnhnTWxhOTRSR3pfaFJIMExaQXVLLXRmeG9QMzMwa2JaVXRBZEI1TzY1OGdjU1RyYU9xaExGb0k?oc=5",
-      "published": "Sat, 26 Dec 2026 03:23:00 GMT",
-      "topic": "黃金",
+      "title": "美軍打擊古巴 原油期貨暴漲後漲勢縮減 專家指中東局勢仍為關鍵",
+      "summary": "美軍打擊古巴 原油期貨暴漲後漲勢縮減 專家指中東局勢仍為關鍵 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QZ1lqTHd4ZllpS29KaGhyMzc1Zm5LM0JHdmNQMU1VWVJkdkIxT0d0VElDU1I0UEhTYkZsWUVscHpVc09HUERLMTc2cmI4UVk?oc=5",
+      "published": "Mon, 28 Dec 2026 10:50:04 GMT",
+      "topic": "能源",
       "rank": 2,
-      "importance_score": 50,
+      "importance_score": 67,
       "related_assets": [
-        "Gold",
-        "USD",
-        "UST"
-      ],
-      "why_selected": "時效性高、具明確資產關聯"
-    },
-    {
-      "title": "美債破5%、VIX跌近15%！ORCL債市逼近垃圾債？｜《籌碼週誌》Issue #2 免費試讀 - vocus.cc",
-      "summary": "美債破5%、VIX跌近15%！ORCL債市逼近垃圾債？｜《籌碼週誌》Issue #2 免費試讀 vocus.cc",
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BbWVFWFR5VkJWLWZkalhSNWszMm1DNG9wckZiamtPTGp2RTRnU0EwZ0x2alNpMFMxbHZhTDdvb2pzbXlpOTQ2dWtrZlRaeWZaeUduRlh3SDc2WDkwNFHSAWNBVV95cUxPVUt5M1dVaXlBZjZqSTNPMTFLQUF3ZFB4dHpoY3lQTUxLdkU4bFllS0FPdGJJa3Q3WkgwRzI3UlU1aWJyTFBvWmp0dHdTUFpFSTJlaEE0eHhOUUh4STdLODJwcDA?oc=5",
-      "published": "Sat, 26 Dec 2026 01:53:55 GMT",
-      "topic": "美債",
-      "rank": 3,
-      "importance_score": 44,
-      "related_assets": [
-        "UST",
-        "USD",
+        "WTI / Brent",
+        "Inflation",
         "Equity"
       ],
-      "why_selected": "時效性高、具明確資產關聯"
+      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
     {
-      "title": "晶片禁令重擊科技股 美股卻逆勢走揚原因「大公開」！ - 民視財經網",
-      "summary": "晶片禁令重擊科技股 美股卻逆勢走揚原因「大公開」！ 民視財經網",
-      "source": "民視財經網",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Zc0VXNFlrNzF1ZEVUU0loaV9LeE5yQk1Nc08zdy1na1diaUw2Yml3ZWFTcFBncDQzOU5tQkd2M21jQzFhS3VndzFaMm9BUTUzd254WUNNZXZva21lTlFMdU5ncy1NQQ?oc=5",
-      "published": "Sat, 26 Dec 2026 03:29:55 GMT",
+      "title": "〈美股早盤〉川普空襲古巴、晶片管制雙重夾擊！主要指數開低 稀土股逆勢飆漲",
+      "summary": "〈美股早盤〉川普空襲古巴、晶片管制雙重夾擊！主要指數開低 稀土股逆勢飆漲 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40THpHY2pkeUFXR1RZU0pFWkxUWWJLZkJyeFVBVUdQWVhwZW41R0U3OUN1a0NCZXVBck93Tl9sQzBhOVdBM0dQOEdnaFIxX1k?oc=5",
+      "published": "Mon, 28 Dec 2026 14:40:47 GMT",
       "topic": "AI / 半導體",
-      "rank": 4,
-      "importance_score": 35,
+      "rank": 3,
+      "importance_score": 62,
       "related_assets": [
         "SOX",
         "Nasdaq",
         "TSM / NVDA"
       ],
-      "why_selected": "具明確資產關聯"
+      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
     {
-      "title": "股災經濟衰退！ 貴金屬反跌真相曝 - 鏡週刊Mirror Media",
-      "summary": "股災經濟衰退！ 貴金屬反跌真相曝 鏡週刊Mirror Media",
-      "source": "鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81bExQdVo4eVRtR3RWQThXZ3YxQ3NLR0RHd1JjSHJabmhBY1YwcC1tV0RTTGR3Q2JjSmMyNVJydnRVNEFST3pTWXFtWDg0cmVVRzIzd2FPSV9zMVRn?oc=5",
-      "published": "Sat, 26 Dec 2026 04:05:00 GMT",
-      "topic": "黃金",
-      "rank": 5,
-      "importance_score": 32,
+      "title": "日元貶至5個月新低 日銀警告匯率走弱推升通膨風險",
+      "summary": "日元貶至5個月新低 日銀警告匯率走弱推升通膨風險 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE04ZG40NE4wSVBzbGdoSXdNZURZc0Vqd25IVjFCMVRIZWRpMTFZU216dEVUNktRMWRab3dTeVVKaXEzNzMtdEcweFdwT2JTQ1k?oc=5",
+      "published": "Mon, 28 Dec 2026 06:40:03 GMT",
+      "topic": "日本",
+      "rank": 4,
+      "importance_score": 65,
       "related_assets": [
-        "Gold",
+        "JPY",
+        "Nikkei",
+        "UST"
+      ],
+      "why_selected": "高品質財經來源、具明確資產關聯"
+    },
+    {
+      "title": "【街口投信】原物料市場週報",
+      "summary": "【街口投信】原物料市場週報 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBOcHFTbUFYRjFfaUlYVVhJYWVEOXotY0hJZ215azlyVVg0RU5RNnJSMmpGNmRXOGN3RGtQN041UElyZTBNVVdxc1BQZWFBVWs?oc=5",
+      "published": "Mon, 28 Dec 2026 08:00:16 GMT",
+      "topic": "全球市場",
+      "rank": 5,
+      "importance_score": 49,
+      "related_assets": [
+        "Global Equity",
         "USD",
         "UST"
       ],
-      "why_selected": "具明確資產關聯"
+      "why_selected": "高品質財經來源"
     }
   ]
 }
