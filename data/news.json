@@ -1,40 +1,24 @@
 {
-  "as_of": "2026-12-29T06:18:20.612084+00:00",
+  "as_of": "2026-12-29T15:15:11.418075+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
   "items": [
     {
-      "title": "美銀預測2027美股、美元、黃金和原油：標普500恐先跌後漲、10年期美債殖利率上看5.6%",
-      "summary": "美銀預測2027美股、美元、黃金和原油：標普500恐先跌後漲、10年期美債殖利率上看5.6% 鉅亨網",
+      "title": "多重尾部風險遭嚴重低估！瑞士Syz銀行列2027年十大意外情景 AI攻擊央行支付系統居首",
+      "summary": "多重尾部風險遭嚴重低估！瑞士Syz銀行列2027年十大意外情景 AI攻擊央行支付系統居首 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmeG9wdVlxZDlkSFRXeUpvUDNrSGZMNFFxTFhBMzRxTUd1TFJhN2FIZ29xazlMeDQzVXhXOWc4bHZKRGRiWVcxaW53ZC1oVk0?oc=5",
-      "published": "Sat, 26 Dec 2026 09:10:07 GMT",
-      "topic": "Fed / 利率",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlUGdWcUVTaTFma0dzVGltSVlFdGVrb01iVXNHZmp0cXdScHE5Nk1mQUFOeFlDWDU1TmlPWWZPTW5PUy1pWHFkcHhOblM3X1E?oc=5",
+      "published": "Mon, 28 Dec 2026 07:20:03 GMT",
+      "topic": "AI / 半導體",
       "rank": 1,
-      "importance_score": 100,
+      "importance_score": 76,
       "related_assets": [
-        "UST",
-        "USD",
-        "Equity"
+        "SOX",
+        "Nasdaq",
+        "TSM / NVDA"
       ],
-      "why_selected": "高市場影響主題、高品質財經來源、時效性高"
-    },
-    {
-      "title": "910萬賭11.6億！神秘資金押注十年期美債殖利率跌破4% 尾部風險對沖還是豪賭？",
-      "summary": "910萬賭11.6億！神秘資金押注十年期美債殖利率跌破4% 尾部風險對沖還是豪賭？ 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBNakZTSHVxS2xmbGt3eVR4QTNFMzhOU1IzMVVERWZ3ODhkX3BuQlBHRl9UUXNZcC1iWkhXbWFaX0lvZjI1VTRvaGVKeVgwbmM?oc=5",
-      "published": "Mon, 28 Dec 2026 03:10:03 GMT",
-      "topic": "Fed / 利率",
-      "rank": 2,
-      "importance_score": 85,
-      "related_assets": [
-        "UST",
-        "USD",
-        "Equity"
-      ],
-      "why_selected": "高市場影響主題、高品質財經來源、時效性高"
+      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
     {
       "title": "川普稱伊朗已進入「最後階段」德黑蘭質疑美國談判誠意 油價回升",
@@ -43,11 +27,27 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBHTTlCN3RWdVhXWFhaR0Uwd0JxUlIzSE96QVNIZElvUUsyUWpzZThCeTd5N2lIRWtZNldTTmtXckdjcFFOdlUxM1BVc2VRVnc?oc=5",
       "published": "Tue, 29 Dec 2026 05:50:08 GMT",
       "topic": "能源",
-      "rank": 3,
-      "importance_score": 65,
+      "rank": 2,
+      "importance_score": 67,
       "related_assets": [
         "WTI / Brent",
         "Inflation",
+        "Equity"
+      ],
+      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
+    },
+    {
+      "title": "〈貴金屬盤後〉金價因美元走強下挫1.4% 市場靜待Fed會議紀錄",
+      "summary": "〈貴金屬盤後〉金價因美元走強下挫1.4% 市場靜待Fed會議紀錄 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvTEhXQW1aaGtPR2MwNE45MTdvVmV1QVVKVF9lNHViMURQZ3E3VmJWY1lVOWJZWWdYUVRNaDFNUDJISWpvb0kxb1VXOFVKZVE?oc=5",
+      "published": "Mon, 28 Dec 2026 22:55:35 GMT",
+      "topic": "Fed / 利率",
+      "rank": 3,
+      "importance_score": 69,
+      "related_assets": [
+        "UST",
+        "USD",
         "Equity"
       ],
       "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
