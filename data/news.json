@@ -1,18 +1,50 @@
 {
-  "as_of": "2026-12-29T15:30:01.062083+00:00",
+  "as_of": "2026-12-29T21:54:02.712271+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
   "items": [
     {
-      "title": "多重尾部風險遭嚴重低估！瑞士Syz銀行列2027年十大意外情景 AI攻擊央行支付系統居首",
-      "summary": "多重尾部風險遭嚴重低估！瑞士Syz銀行列2027年十大意外情景 AI攻擊央行支付系統居首 鉅亨網",
+      "title": "〈美股早盤〉聖誕行情再遇逆風！美債殖利率攀升、晶片戰陰影籠罩 主要指數開低",
+      "summary": "〈美股早盤〉聖誕行情再遇逆風！美債殖利率攀升、晶片戰陰影籠罩 主要指數開低 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlUGdWcUVTaTFma0dzVGltSVlFdGVrb01iVXNHZmp0cXdScHE5Nk1mQUFOeFlDWDU1TmlPWWZPTW5PUy1pWHFkcHhOblM3X1E?oc=5",
-      "published": "Mon, 28 Dec 2026 07:20:03 GMT",
-      "topic": "AI / 半導體",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE92VHZUNFAteDVBVHdSTXBGT2gxc1dURTVvQ3NlYW5lNmNzSTY3cHkxU2xvN3MzVzBUY2pmZnU5bFNLV29GQ0RDOHE3dkl0NWs?oc=5",
+      "published": "Tue, 29 Dec 2026 14:37:38 GMT",
+      "topic": "Fed / 利率",
       "rank": 1,
-      "importance_score": 76,
+      "importance_score": 88,
+      "related_assets": [
+        "UST",
+        "USD",
+        "Equity"
+      ],
+      "why_selected": "高市場影響主題、高品質財經來源、時效性高"
+    },
+    {
+      "title": "億萬富豪2027年布局曝光！擁抱AI但不全押 搶進黃金、避開這類高風險資產",
+      "summary": "億萬富豪2027年布局曝光！擁抱AI但不全押 搶進黃金、避開這類高風險資產 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HVkM2WlQzUjM5YlNyQ2ZxLWQ3RlZYZWE1V0F5LVZKQ09pc05XWmpJa29vQkVYZTFibHdJRUlDYXBCTGZvOFhxVVUzMUNaaVE?oc=5",
+      "published": "Tue, 29 Dec 2026 13:10:03 GMT",
+      "topic": "黃金",
+      "rank": 2,
+      "importance_score": 75,
+      "related_assets": [
+        "Gold",
+        "USD",
+        "UST"
+      ],
+      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
+    },
+    {
+      "title": "高盛示警2027美股至少一次顯著回檔！四大利多轉弱、AI投資恐成雙面刃",
+      "summary": "高盛示警2027美股至少一次顯著回檔！四大利多轉弱、AI投資恐成雙面刃 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlUE5YeEd2UjdyZzFFS3FEcVRrbzdOS0xlWU5UaEk4TTBtUDRVMlpMcDV1REVRSW5NYUFyY1Q5aFlOWC1samYxOXV1eWVTOFk?oc=5",
+      "published": "Tue, 29 Dec 2026 14:10:02 GMT",
+      "topic": "AI / 半導體",
+      "rank": 3,
+      "importance_score": 71,
       "related_assets": [
         "SOX",
         "Nasdaq",
@@ -21,46 +53,14 @@
       "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
     {
-      "title": "川普稱伊朗已進入「最後階段」德黑蘭質疑美國談判誠意 油價回升",
-      "summary": "川普稱伊朗已進入「最後階段」德黑蘭質疑美國談判誠意 油價回升 鉅亨網",
+      "title": "AI熱潮料助推南韓半導體榮景至2027年 但也引來過度依賴單一產業疑慮",
+      "summary": "AI熱潮料助推南韓半導體榮景至2027年 但也引來過度依賴單一產業疑慮 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBHTTlCN3RWdVhXWFhaR0Uwd0JxUlIzSE96QVNIZElvUUsyUWpzZThCeTd5N2lIRWtZNldTTmtXckdjcFFOdlUxM1BVc2VRVnc?oc=5",
-      "published": "Tue, 29 Dec 2026 05:50:08 GMT",
-      "topic": "能源",
-      "rank": 2,
-      "importance_score": 67,
-      "related_assets": [
-        "WTI / Brent",
-        "Inflation",
-        "Equity"
-      ],
-      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
-    },
-    {
-      "title": "美軍打擊古巴 原油期貨暴漲後漲勢縮減 專家指中東局勢仍為關鍵",
-      "summary": "美軍打擊古巴 原油期貨暴漲後漲勢縮減 專家指中東局勢仍為關鍵 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QZ1lqTHd4ZllpS29KaGhyMzc1Zm5LM0JHdmNQMU1VWVJkdkIxT0d0VElDU1I0UEhTYkZsWUVscHpVc09HUERLMTc2cmI4UVk?oc=5",
-      "published": "Mon, 28 Dec 2026 10:50:04 GMT",
-      "topic": "能源",
-      "rank": 3,
-      "importance_score": 65,
-      "related_assets": [
-        "WTI / Brent",
-        "Inflation",
-        "Equity"
-      ],
-      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
-    },
-    {
-      "title": "〈美股早盤〉川普空襲古巴、晶片管制雙重夾擊！主要指數開低 稀土股逆勢飆漲",
-      "summary": "〈美股早盤〉川普空襲古巴、晶片管制雙重夾擊！主要指數開低 稀土股逆勢飆漲 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40THpHY2pkeUFXR1RZU0pFWkxUWWJLZkJyeFVBVUdQWVhwZW41R0U3OUN1a0NCZXVBck93Tl9sQzBhOVdBM0dQOEdnaFIxX1k?oc=5",
-      "published": "Mon, 28 Dec 2026 14:40:47 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53RkJuRnk4ZHpiM0hhTHR5bHFmQ29DOXdZdzZkX1paNkdhY1lEMzNxWEpfMVAydjZGZG1IUlBxVnhUMm1USE92bzhoWHJ0SWs?oc=5",
+      "published": "Tue, 29 Dec 2026 07:40:02 GMT",
       "topic": "AI / 半導體",
       "rank": 4,
-      "importance_score": 60,
+      "importance_score": 70,
       "related_assets": [
         "SOX",
         "Nasdaq",
@@ -69,20 +69,20 @@
       "why_selected": "高品質財經來源、具明確資產關聯"
     },
     {
-      "title": "今年逆勢看對市場的8位華爾街專家 2027年又看到了什麼？",
-      "summary": "今年逆勢看對市場的8位華爾街專家 2027年又看到了什麼？ 鉅亨網",
+      "title": "通膨與升息警訊交織 民生「可負擔性」恐成川普2027年執政致命弱點",
+      "summary": "通膨與升息警訊交織 民生「可負擔性」恐成川普2027年執政致命弱點 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MNDdhQnNUR2lGT0lra0NYVEl0LTUtQzR0UWdjcUE0RGhBTXRzWm1xeElTM1ZBY0FTajMwUmQ3dVAxVllrSlNMaVdHMmh5eUE?oc=5",
-      "published": "Mon, 28 Dec 2026 19:15:33 GMT",
-      "topic": "全球市場",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE80ZU5pTWh4MWlvODNNS1k0RU43QWFpRE9lWS1sd0dRXzlJb3ZQMjJiSVlvZnBzMHA5NXdNQlYtd0Z6V09EUVhEU1I4aUFXSkE?oc=5",
+      "published": "Tue, 29 Dec 2026 09:10:06 GMT",
+      "topic": "Fed / 利率",
       "rank": 5,
-      "importance_score": 53,
+      "importance_score": 64,
       "related_assets": [
-        "Global Equity",
+        "UST",
         "USD",
-        "UST"
+        "Equity"
       ],
-      "why_selected": "高品質財經來源"
+      "why_selected": "高品質財經來源、具明確資產關聯"
     }
   ]
 }
