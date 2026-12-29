@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-28T17:20:16.958528+00:00",
+  "as_of": "2026-12-29T06:18:20.612084+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
@@ -21,14 +21,30 @@
       "why_selected": "高市場影響主題、高品質財經來源、時效性高"
     },
     {
-      "title": "美軍打擊古巴 原油期貨暴漲後漲勢縮減 專家指中東局勢仍為關鍵",
-      "summary": "美軍打擊古巴 原油期貨暴漲後漲勢縮減 專家指中東局勢仍為關鍵 鉅亨網",
+      "title": "910萬賭11.6億！神秘資金押注十年期美債殖利率跌破4% 尾部風險對沖還是豪賭？",
+      "summary": "910萬賭11.6億！神秘資金押注十年期美債殖利率跌破4% 尾部風險對沖還是豪賭？ 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QZ1lqTHd4ZllpS29KaGhyMzc1Zm5LM0JHdmNQMU1VWVJkdkIxT0d0VElDU1I0UEhTYkZsWUVscHpVc09HUERLMTc2cmI4UVk?oc=5",
-      "published": "Mon, 28 Dec 2026 10:50:04 GMT",
-      "topic": "能源",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBNakZTSHVxS2xmbGt3eVR4QTNFMzhOU1IzMVVERWZ3ODhkX3BuQlBHRl9UUXNZcC1iWkhXbWFaX0lvZjI1VTRvaGVKeVgwbmM?oc=5",
+      "published": "Mon, 28 Dec 2026 03:10:03 GMT",
+      "topic": "Fed / 利率",
       "rank": 2,
-      "importance_score": 67,
+      "importance_score": 85,
+      "related_assets": [
+        "UST",
+        "USD",
+        "Equity"
+      ],
+      "why_selected": "高市場影響主題、高品質財經來源、時效性高"
+    },
+    {
+      "title": "川普稱伊朗已進入「最後階段」德黑蘭質疑美國談判誠意 油價回升",
+      "summary": "川普稱伊朗已進入「最後階段」德黑蘭質疑美國談判誠意 油價回升 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBHTTlCN3RWdVhXWFhaR0Uwd0JxUlIzSE96QVNIZElvUUsyUWpzZThCeTd5N2lIRWtZNldTTmtXckdjcFFOdlUxM1BVc2VRVnc?oc=5",
+      "published": "Tue, 29 Dec 2026 05:50:08 GMT",
+      "topic": "能源",
+      "rank": 3,
+      "importance_score": 65,
       "related_assets": [
         "WTI / Brent",
         "Inflation",
@@ -37,52 +53,36 @@
       "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
     {
+      "title": "美軍打擊古巴 原油期貨暴漲後漲勢縮減 專家指中東局勢仍為關鍵",
+      "summary": "美軍打擊古巴 原油期貨暴漲後漲勢縮減 專家指中東局勢仍為關鍵 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QZ1lqTHd4ZllpS29KaGhyMzc1Zm5LM0JHdmNQMU1VWVJkdkIxT0d0VElDU1I0UEhTYkZsWUVscHpVc09HUERLMTc2cmI4UVk?oc=5",
+      "published": "Mon, 28 Dec 2026 10:50:04 GMT",
+      "topic": "能源",
+      "rank": 4,
+      "importance_score": 63,
+      "related_assets": [
+        "WTI / Brent",
+        "Inflation",
+        "Equity"
+      ],
+      "why_selected": "高品質財經來源、具明確資產關聯"
+    },
+    {
       "title": "〈美股早盤〉川普空襲古巴、晶片管制雙重夾擊！主要指數開低 稀土股逆勢飆漲",
       "summary": "〈美股早盤〉川普空襲古巴、晶片管制雙重夾擊！主要指數開低 稀土股逆勢飆漲 鉅亨網",
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40THpHY2pkeUFXR1RZU0pFWkxUWWJLZkJyeFVBVUdQWVhwZW41R0U3OUN1a0NCZXVBck93Tl9sQzBhOVdBM0dQOEdnaFIxX1k?oc=5",
       "published": "Mon, 28 Dec 2026 14:40:47 GMT",
       "topic": "AI / 半導體",
-      "rank": 3,
-      "importance_score": 62,
+      "rank": 5,
+      "importance_score": 58,
       "related_assets": [
         "SOX",
         "Nasdaq",
         "TSM / NVDA"
       ],
-      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
-    },
-    {
-      "title": "日元貶至5個月新低 日銀警告匯率走弱推升通膨風險",
-      "summary": "日元貶至5個月新低 日銀警告匯率走弱推升通膨風險 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE04ZG40NE4wSVBzbGdoSXdNZURZc0Vqd25IVjFCMVRIZWRpMTFZU216dEVUNktRMWRab3dTeVVKaXEzNzMtdEcweFdwT2JTQ1k?oc=5",
-      "published": "Mon, 28 Dec 2026 06:40:03 GMT",
-      "topic": "日本",
-      "rank": 4,
-      "importance_score": 65,
-      "related_assets": [
-        "JPY",
-        "Nikkei",
-        "UST"
-      ],
       "why_selected": "高品質財經來源、具明確資產關聯"
-    },
-    {
-      "title": "【街口投信】原物料市場週報",
-      "summary": "【街口投信】原物料市場週報 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBOcHFTbUFYRjFfaUlYVVhJYWVEOXotY0hJZ215azlyVVg0RU5RNnJSMmpGNmRXOGN3RGtQN041UElyZTBNVVdxc1BQZWFBVWs?oc=5",
-      "published": "Mon, 28 Dec 2026 08:00:16 GMT",
-      "topic": "全球市場",
-      "rank": 5,
-      "importance_score": 49,
-      "related_assets": [
-        "Global Equity",
-        "USD",
-        "UST"
-      ],
-      "why_selected": "高品質財經來源"
     }
   ]
 }
