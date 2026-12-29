@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29T15:15:11.418075+00:00",
+  "as_of": "2026-12-29T15:30:01.062083+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
@@ -37,36 +37,20 @@
       "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
     {
-      "title": "〈貴金屬盤後〉金價因美元走強下挫1.4% 市場靜待Fed會議紀錄",
-      "summary": "〈貴金屬盤後〉金價因美元走強下挫1.4% 市場靜待Fed會議紀錄 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvTEhXQW1aaGtPR2MwNE45MTdvVmV1QVVKVF9lNHViMURQZ3E3VmJWY1lVOWJZWWdYUVRNaDFNUDJISWpvb0kxb1VXOFVKZVE?oc=5",
-      "published": "Mon, 28 Dec 2026 22:55:35 GMT",
-      "topic": "Fed / 利率",
-      "rank": 3,
-      "importance_score": 69,
-      "related_assets": [
-        "UST",
-        "USD",
-        "Equity"
-      ],
-      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
-    },
-    {
       "title": "美軍打擊古巴 原油期貨暴漲後漲勢縮減 專家指中東局勢仍為關鍵",
       "summary": "美軍打擊古巴 原油期貨暴漲後漲勢縮減 專家指中東局勢仍為關鍵 鉅亨網",
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QZ1lqTHd4ZllpS29KaGhyMzc1Zm5LM0JHdmNQMU1VWVJkdkIxT0d0VElDU1I0UEhTYkZsWUVscHpVc09HUERLMTc2cmI4UVk?oc=5",
       "published": "Mon, 28 Dec 2026 10:50:04 GMT",
       "topic": "能源",
-      "rank": 4,
-      "importance_score": 63,
+      "rank": 3,
+      "importance_score": 65,
       "related_assets": [
         "WTI / Brent",
         "Inflation",
         "Equity"
       ],
-      "why_selected": "高品質財經來源、具明確資產關聯"
+      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
     {
       "title": "〈美股早盤〉川普空襲古巴、晶片管制雙重夾擊！主要指數開低 稀土股逆勢飆漲",
@@ -75,14 +59,30 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40THpHY2pkeUFXR1RZU0pFWkxUWWJLZkJyeFVBVUdQWVhwZW41R0U3OUN1a0NCZXVBck93Tl9sQzBhOVdBM0dQOEdnaFIxX1k?oc=5",
       "published": "Mon, 28 Dec 2026 14:40:47 GMT",
       "topic": "AI / 半導體",
-      "rank": 5,
-      "importance_score": 58,
+      "rank": 4,
+      "importance_score": 60,
       "related_assets": [
         "SOX",
         "Nasdaq",
         "TSM / NVDA"
       ],
       "why_selected": "高品質財經來源、具明確資產關聯"
+    },
+    {
+      "title": "今年逆勢看對市場的8位華爾街專家 2027年又看到了什麼？",
+      "summary": "今年逆勢看對市場的8位華爾街專家 2027年又看到了什麼？ 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MNDdhQnNUR2lGT0lra0NYVEl0LTUtQzR0UWdjcUE0RGhBTXRzWm1xeElTM1ZBY0FTajMwUmQ3dVAxVllrSlNMaVdHMmh5eUE?oc=5",
+      "published": "Mon, 28 Dec 2026 19:15:33 GMT",
+      "topic": "全球市場",
+      "rank": 5,
+      "importance_score": 53,
+      "related_assets": [
+        "Global Equity",
+        "USD",
+        "UST"
+      ],
+      "why_selected": "高品質財經來源"
     }
   ]
 }
