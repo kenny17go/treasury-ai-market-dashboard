@@ -12,18 +12,18 @@
   "yesterday_top": [
     "美股主要指數平均 -0.73%，風險情緒中性。",
     "10Y 美債殖利率 5.070%。",
-    "DXY 日變動 -0.04%。"
+    "DXY 日變動 +0.11%。"
   ],
   "today_top": [
-    "新聞｜〈美股盤後〉AI資安風暴延燒！標普驚現死亡交叉 費半挫近2% 美光摔逾4%"
+    "新聞｜標普500出現逾一年首見死亡交叉！美債殖利率衝破5.1%、AI股遭拋售"
   ],
   "todays_watch": [
     "利率：10Y 日變動 +3.0 bps。",
-    "美元：DXY 日變動 -0.04%。",
+    "美元：DXY 日變動 +0.11%。",
     "波動率：VIX 15.55。",
     "曲線：2Y10Y +22.0 bps。"
   ],
   "today_date_taipei": "2026-12-30",
   "today_filter": "calendar date == Taipei today; news published date == Taipei today; future events forbidden",
-  "as_of": "2026-12-30T05:27:07.993409+00:00"
+  "as_of": "2026-12-30T13:04:57.235577+00:00"
 }

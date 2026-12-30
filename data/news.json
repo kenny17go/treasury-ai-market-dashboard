@@ -1,18 +1,18 @@
 {
-  "as_of": "2026-12-30T05:24:42.331335+00:00",
+  "as_of": "2026-12-30T13:01:52.312432+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
   "items": [
     {
-      "title": "〈美股早盤〉聖誕行情再遇逆風！美債殖利率攀升、晶片戰陰影籠罩 主要指數開低",
-      "summary": "〈美股早盤〉聖誕行情再遇逆風！美債殖利率攀升、晶片戰陰影籠罩 主要指數開低 鉅亨網",
+      "title": "標普500出現逾一年首見死亡交叉！美債殖利率衝破5.1%、AI股遭拋售",
+      "summary": "標普500出現逾一年首見死亡交叉！美債殖利率衝破5.1%、AI股遭拋售 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE92VHZUNFAteDVBVHdSTXBGT2gxc1dURTVvQ3NlYW5lNmNzSTY3cHkxU2xvN3MzVzBUY2pmZnU5bFNLV29GQ0RDOHE3dkl0NWs?oc=5",
-      "published": "Tue, 29 Dec 2026 14:37:38 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5KUUY5T09rcWZwWHdleTFybDI5MjZ1Qkp5T3VJRE5hOFptZkhHbGNlVXRFT3ktSEVCWGx5bEdHR0syd1Utdlo4dlNiNDlRbUk?oc=5",
+      "published": "Wed, 30 Dec 2026 07:40:04 GMT",
       "topic": "Fed / 利率",
       "rank": 1,
-      "importance_score": 88,
+      "importance_score": 97,
       "related_assets": [
         "UST",
         "USD",
@@ -21,20 +21,20 @@
       "why_selected": "高市場影響主題、高品質財經來源、時效性高"
     },
     {
-      "title": "〈美股盤後〉AI資安風暴延燒！標普驚現死亡交叉 費半挫近2% 美光摔逾4%",
-      "summary": "〈美股盤後〉AI資安風暴延燒！標普驚現死亡交叉 費半挫近2% 美光摔逾4% 鉅亨網",
+      "title": "〈美股早盤〉聖誕行情再遇逆風！美債殖利率攀升、晶片戰陰影籠罩 主要指數開低",
+      "summary": "〈美股早盤〉聖誕行情再遇逆風！美債殖利率攀升、晶片戰陰影籠罩 主要指數開低 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9uMXRLV3NDMUxOZUMtb1AyWUhfdGYxck1kREIxTTN0VUxuQWJ6VE1tbHlWTjVJeDB2cnV1MWZFMFVrVnNKLVJmVmZkVQ?oc=5",
-      "published": "Tue, 29 Dec 2026 21:59:55 GMT",
-      "topic": "AI / 半導體",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE92VHZUNFAteDVBVHdSTXBGT2gxc1dURTVvQ3NlYW5lNmNzSTY3cHkxU2xvN3MzVzBUY2pmZnU5bFNLV29GQ0RDOHE3dkl0NWs?oc=5",
+      "published": "Tue, 29 Dec 2026 14:37:38 GMT",
+      "topic": "Fed / 利率",
       "rank": 2,
-      "importance_score": 78,
+      "importance_score": 86,
       "related_assets": [
-        "SOX",
-        "Nasdaq",
-        "TSM / NVDA"
+        "UST",
+        "USD",
+        "Equity"
       ],
-      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
+      "why_selected": "高市場影響主題、高品質財經來源、時效性高"
     },
     {
       "title": "高盛示警2027美股至少一次顯著回檔！四大利多轉弱、AI投資恐成雙面刃",
@@ -53,27 +53,27 @@
       "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
     {
-      "title": "〈貴金屬盤後〉金價因美元走強下挫1.4% 市場靜待Fed會議紀錄",
-      "summary": "〈貴金屬盤後〉金價因美元走強下挫1.4% 市場靜待Fed會議紀錄 鉅亨網",
+      "title": "多重尾部風險遭嚴重低估！瑞士Syz銀行列2027年十大意外情景 AI攻擊央行支付系統居首",
+      "summary": "多重尾部風險遭嚴重低估！瑞士Syz銀行列2027年十大意外情景 AI攻擊央行支付系統居首 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvTEhXQW1aaGtPR2MwNE45MTdvVmV1QVVKVF9lNHViMURQZ3E3VmJWY1lVOWJZWWdYUVRNaDFNUDJISWpvb0kxb1VXOFVKZVE?oc=5",
-      "published": "Mon, 28 Dec 2026 22:55:35 GMT",
-      "topic": "Fed / 利率",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlUGdWcUVTaTFma0dzVGltSVlFdGVrb01iVXNHZmp0cXdScHE5Nk1mQUFOeFlDWDU1TmlPWWZPTW5PUy1pWHFkcHhOblM3X1E?oc=5",
+      "published": "Mon, 28 Dec 2026 07:20:03 GMT",
+      "topic": "AI / 半導體",
       "rank": 4,
-      "importance_score": 67,
+      "importance_score": 70,
       "related_assets": [
-        "UST",
-        "USD",
-        "Equity"
+        "SOX",
+        "Nasdaq",
+        "TSM / NVDA"
       ],
       "why_selected": "高品質財經來源、具明確資產關聯"
     },
     {
-      "title": "川普稱伊朗已進入「最後階段」德黑蘭質疑美國談判誠意 油價回升",
-      "summary": "川普稱伊朗已進入「最後階段」德黑蘭質疑美國談判誠意 油價回升 鉅亨網",
+      "title": "華爾街一面倒看空油價！能源專家示警：小心引爆軋空行情",
+      "summary": "華爾街一面倒看空油價！能源專家示警：小心引爆軋空行情 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBHTTlCN3RWdVhXWFhaR0Uwd0JxUlIzSE96QVNIZElvUUsyUWpzZThCeTd5N2lIRWtZNldTTmtXckdjcFFOdlUxM1BVc2VRVnc?oc=5",
-      "published": "Tue, 29 Dec 2026 05:50:08 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE45SVBzVDFGU0pXQzRSdzV3bDdhcjRKMDJVQ0V1ZlZybjVnbmVFZFVEYlM2QlZ2ZXZRLWxFdWxaSlJEQllLR2p0Z0JtaHUwZWc?oc=5",
+      "published": "Tue, 29 Dec 2026 15:30:08 GMT",
       "topic": "能源",
       "rank": 5,
       "importance_score": 61,
