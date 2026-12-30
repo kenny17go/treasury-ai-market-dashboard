@@ -1,18 +1,18 @@
 {
-  "as_of": "2026-12-30T02:18:51.304413+00:00",
+  "as_of": "2026-12-30T05:24:42.331335+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
   "items": [
     {
-      "title": "10年期美債殖利率升破5.06% 公債標售需求偏弱 市場靜待Fed會議紀錄",
-      "summary": "10年期美債殖利率升破5.06% 公債標售需求偏弱 市場靜待Fed會議紀錄 鉅亨網",
+      "title": "〈美股早盤〉聖誕行情再遇逆風！美債殖利率攀升、晶片戰陰影籠罩 主要指數開低",
+      "summary": "〈美股早盤〉聖誕行情再遇逆風！美債殖利率攀升、晶片戰陰影籠罩 主要指數開低 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxNTZHclRqejFpRDFSX0NPTnJ5Qk1weHA3NERqSnJmbDFndS15eGw3eGRRdnU0Mk9QZFJDSGtqU1FJOWxBV015TklrSllCOXc?oc=5",
-      "published": "Wed, 30 Dec 2026 00:05:38 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE92VHZUNFAteDVBVHdSTXBGT2gxc1dURTVvQ3NlYW5lNmNzSTY3cHkxU2xvN3MzVzBUY2pmZnU5bFNLV29GQ0RDOHE3dkl0NWs?oc=5",
+      "published": "Tue, 29 Dec 2026 14:37:38 GMT",
       "topic": "Fed / 利率",
       "rank": 1,
-      "importance_score": 95,
+      "importance_score": 88,
       "related_assets": [
         "UST",
         "USD",
@@ -21,20 +21,20 @@
       "why_selected": "高市場影響主題、高品質財經來源、時效性高"
     },
     {
-      "title": "〈美股早盤〉聖誕行情再遇逆風！美債殖利率攀升、晶片戰陰影籠罩 主要指數開低",
-      "summary": "〈美股早盤〉聖誕行情再遇逆風！美債殖利率攀升、晶片戰陰影籠罩 主要指數開低 鉅亨網",
+      "title": "〈美股盤後〉AI資安風暴延燒！標普驚現死亡交叉 費半挫近2% 美光摔逾4%",
+      "summary": "〈美股盤後〉AI資安風暴延燒！標普驚現死亡交叉 費半挫近2% 美光摔逾4% 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE92VHZUNFAteDVBVHdSTXBGT2gxc1dURTVvQ3NlYW5lNmNzSTY3cHkxU2xvN3MzVzBUY2pmZnU5bFNLV29GQ0RDOHE3dkl0NWs?oc=5",
-      "published": "Tue, 29 Dec 2026 14:37:38 GMT",
-      "topic": "Fed / 利率",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9uMXRLV3NDMUxOZUMtb1AyWUhfdGYxck1kREIxTTN0VUxuQWJ6VE1tbHlWTjVJeDB2cnV1MWZFMFVrVnNKLVJmVmZkVQ?oc=5",
+      "published": "Tue, 29 Dec 2026 21:59:55 GMT",
+      "topic": "AI / 半導體",
       "rank": 2,
-      "importance_score": 86,
+      "importance_score": 78,
       "related_assets": [
-        "UST",
-        "USD",
-        "Equity"
+        "SOX",
+        "Nasdaq",
+        "TSM / NVDA"
       ],
-      "why_selected": "高市場影響主題、高品質財經來源、時效性高"
+      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
     {
       "title": "高盛示警2027美股至少一次顯著回檔！四大利多轉弱、AI投資恐成雙面刃",
@@ -53,18 +53,18 @@
       "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
     {
-      "title": "AI熱潮料助推南韓半導體榮景至2027年 但也引來過度依賴單一產業疑慮",
-      "summary": "AI熱潮料助推南韓半導體榮景至2027年 但也引來過度依賴單一產業疑慮 鉅亨網",
+      "title": "〈貴金屬盤後〉金價因美元走強下挫1.4% 市場靜待Fed會議紀錄",
+      "summary": "〈貴金屬盤後〉金價因美元走強下挫1.4% 市場靜待Fed會議紀錄 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53RkJuRnk4ZHpiM0hhTHR5bHFmQ29DOXdZdzZkX1paNkdhY1lEMzNxWEpfMVAydjZGZG1IUlBxVnhUMm1USE92bzhoWHJ0SWs?oc=5",
-      "published": "Tue, 29 Dec 2026 07:40:02 GMT",
-      "topic": "AI / 半導體",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvTEhXQW1aaGtPR2MwNE45MTdvVmV1QVVKVF9lNHViMURQZ3E3VmJWY1lVOWJZWWdYUVRNaDFNUDJISWpvb0kxb1VXOFVKZVE?oc=5",
+      "published": "Mon, 28 Dec 2026 22:55:35 GMT",
+      "topic": "Fed / 利率",
       "rank": 4,
-      "importance_score": 70,
+      "importance_score": 67,
       "related_assets": [
-        "SOX",
-        "Nasdaq",
-        "TSM / NVDA"
+        "UST",
+        "USD",
+        "Equity"
       ],
       "why_selected": "高品質財經來源、具明確資產關聯"
     },
