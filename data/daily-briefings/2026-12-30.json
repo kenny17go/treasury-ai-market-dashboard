@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-30",
+  "status": "partial",
+  "headline": "美股科技股承壓，AI資安、亞洲出口與中國內需政策受關注",
+  "articles": [
+    {
+      "category": "金融市場",
+      "title": "美股收低，AI疑慮與美債殖利率上升",
+      "summary": "12月29日道瓊跌0.05%、標普500跌0.34%、Nasdaq跌0.61%。十年期美債殖利率觸及12月4日以來高點。",
+      "importance": "科技股對利率與AI投資預期敏感。",
+      "impact": "觀察台股電子股與外資流向，不預設漲跌。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
+          "publishedDate": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "category": "AI／資安",
+      "title": "Google Gemini模型程式碼遭竊",
+      "summary": "Reuters報導Google表示Gemini模型程式碼遭竊，Alphabet股價收低。",
+      "importance": "模型智慧財產及供應鏈安全值得關注。",
+      "impact": "金融機構應檢視第三方AI服務權限與事件通報機制；實際影響仍待確認。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
+          "publishedDate": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "category": "亞洲經濟",
+      "title": "南韓12月出口估年增87.9%",
+      "summary": "Reuters調查預估12月出口年增87.9%，低於11月實際100.3%，記憶體與AI需求仍為主要支撐。正式數據預定1月1日公布。",
+      "importance": "南韓出口是亞洲科技景氣的重要觀察指標。",
+      "impact": "留意記憶體景氣、台灣供應鏈及高基期風險；預估不是實際值。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/south-korea-december-exports-seen-rising-879-chip-boom-endures-2026-12-29/",
+          "publishedDate": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "category": "中國經濟",
+      "title": "中國延長貸款貼息政策至2027年底",
+      "summary": "中國延長四項貸款利息補貼方案，涵蓋消費、小型企業及設備更新等需求。",
+      "importance": "政策旨在支持內需與投資，實際成效仍取決於借款需求。",
+      "impact": "觀察信用擴張、企業投資與人民幣走勢。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/china-extends-loan-interest-subsidy-plans-through-2027-boost-demand-investment-2026-12-29/",
+          "publishedDate": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "category": "國際政治",
+      "title": "古巴事件與晶片出口限制持續影響風險偏好",
+      "summary": "Reuters報導美國對古巴軍事行動引發國際反應，市場同時評估美國對中國AI晶片出口限制。",
+      "importance": "地緣政治與科技貿易政策可能共同影響資產風險溢酬。",
+      "impact": "觀察外交回應、正式出口管制及供應鏈調整，不將情境視為既成事實。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/",
+          "publishedDate": "2026-12-28"
+        }
+      ]
+    }
+  ],
+  "marketMonitor": [
+    {
+      "label": "行情時點",
+      "value": "12/29美股收盤；非即時行情"
+    },
+    {
+      "label": "道瓊",
+      "value": "-0.05%"
+    },
+    {
+      "label": "S&P 500",
+      "value": "-0.34%"
+    },
+    {
+      "label": "Nasdaq",
+      "value": "-0.61%"
+    },
+    {
+      "label": "美債10年期",
+      "value": "殖利率觸及12/4以來高點"
+    }
+  ],
+  "marketVisuals": [
+    {
+      "type": "bars",
+      "title": "12/29美股收盤漲跌",
+      "unit": "%",
+      "data": [
+        {
+          "label": "道瓊",
+          "value": -0.05
+        },
+        {
+          "label": "S&P 500",
+          "value": -0.34
+        },
+        {
+          "label": "Nasdaq",
+          "value": -0.61
+        }
+      ],
+      "caption": "Reuters 12/29收盤報導"
+    }
+  ],
+  "tmuRadar": [
+    {
+      "label": "外幣資金調度",
+      "detail": "年底留意FX Swap報價及流動性，未核實即時點數。"
+    },
+    {
+      "label": "利率與匯率風險",
+      "detail": "依企業實際曝險觀察FX Forward、IRS及CCS等工具，不構成交易建議。"
+    }
+  ],
+  "conclusion": "關注美債利率、科技股風險偏好及1月1日南韓正式出口數據。",
+  "verificationNote": "12/30重新查證補回版，非原晨報逐字副本。原八則完整來源未能全部取得；僅保留本次查證五項主題，其他行情與新聞未補入，故標記partial。"
+}
