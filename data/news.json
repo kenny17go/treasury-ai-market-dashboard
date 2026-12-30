@@ -1,18 +1,18 @@
 {
-  "as_of": "2026-12-29T21:54:02.712271+00:00",
+  "as_of": "2026-12-30T02:18:51.304413+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
   "items": [
     {
-      "title": "〈美股早盤〉聖誕行情再遇逆風！美債殖利率攀升、晶片戰陰影籠罩 主要指數開低",
-      "summary": "〈美股早盤〉聖誕行情再遇逆風！美債殖利率攀升、晶片戰陰影籠罩 主要指數開低 鉅亨網",
+      "title": "10年期美債殖利率升破5.06% 公債標售需求偏弱 市場靜待Fed會議紀錄",
+      "summary": "10年期美債殖利率升破5.06% 公債標售需求偏弱 市場靜待Fed會議紀錄 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE92VHZUNFAteDVBVHdSTXBGT2gxc1dURTVvQ3NlYW5lNmNzSTY3cHkxU2xvN3MzVzBUY2pmZnU5bFNLV29GQ0RDOHE3dkl0NWs?oc=5",
-      "published": "Tue, 29 Dec 2026 14:37:38 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxNTZHclRqejFpRDFSX0NPTnJ5Qk1weHA3NERqSnJmbDFndS15eGw3eGRRdnU0Mk9QZFJDSGtqU1FJOWxBV015TklrSllCOXc?oc=5",
+      "published": "Wed, 30 Dec 2026 00:05:38 GMT",
       "topic": "Fed / 利率",
       "rank": 1,
-      "importance_score": 88,
+      "importance_score": 95,
       "related_assets": [
         "UST",
         "USD",
@@ -21,20 +21,20 @@
       "why_selected": "高市場影響主題、高品質財經來源、時效性高"
     },
     {
-      "title": "億萬富豪2027年布局曝光！擁抱AI但不全押 搶進黃金、避開這類高風險資產",
-      "summary": "億萬富豪2027年布局曝光！擁抱AI但不全押 搶進黃金、避開這類高風險資產 鉅亨網",
+      "title": "〈美股早盤〉聖誕行情再遇逆風！美債殖利率攀升、晶片戰陰影籠罩 主要指數開低",
+      "summary": "〈美股早盤〉聖誕行情再遇逆風！美債殖利率攀升、晶片戰陰影籠罩 主要指數開低 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HVkM2WlQzUjM5YlNyQ2ZxLWQ3RlZYZWE1V0F5LVZKQ09pc05XWmpJa29vQkVYZTFibHdJRUlDYXBCTGZvOFhxVVUzMUNaaVE?oc=5",
-      "published": "Tue, 29 Dec 2026 13:10:03 GMT",
-      "topic": "黃金",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE92VHZUNFAteDVBVHdSTXBGT2gxc1dURTVvQ3NlYW5lNmNzSTY3cHkxU2xvN3MzVzBUY2pmZnU5bFNLV29GQ0RDOHE3dkl0NWs?oc=5",
+      "published": "Tue, 29 Dec 2026 14:37:38 GMT",
+      "topic": "Fed / 利率",
       "rank": 2,
-      "importance_score": 75,
+      "importance_score": 86,
       "related_assets": [
-        "Gold",
+        "UST",
         "USD",
-        "UST"
+        "Equity"
       ],
-      "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
+      "why_selected": "高市場影響主題、高品質財經來源、時效性高"
     },
     {
       "title": "高盛示警2027美股至少一次顯著回檔！四大利多轉弱、AI投資恐成雙面刃",
@@ -69,17 +69,17 @@
       "why_selected": "高品質財經來源、具明確資產關聯"
     },
     {
-      "title": "通膨與升息警訊交織 民生「可負擔性」恐成川普2027年執政致命弱點",
-      "summary": "通膨與升息警訊交織 民生「可負擔性」恐成川普2027年執政致命弱點 鉅亨網",
+      "title": "川普稱伊朗已進入「最後階段」德黑蘭質疑美國談判誠意 油價回升",
+      "summary": "川普稱伊朗已進入「最後階段」德黑蘭質疑美國談判誠意 油價回升 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE80ZU5pTWh4MWlvODNNS1k0RU43QWFpRE9lWS1sd0dRXzlJb3ZQMjJiSVlvZnBzMHA5NXdNQlYtd0Z6V09EUVhEU1I4aUFXSkE?oc=5",
-      "published": "Tue, 29 Dec 2026 09:10:06 GMT",
-      "topic": "Fed / 利率",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBHTTlCN3RWdVhXWFhaR0Uwd0JxUlIzSE96QVNIZElvUUsyUWpzZThCeTd5N2lIRWtZNldTTmtXckdjcFFOdlUxM1BVc2VRVnc?oc=5",
+      "published": "Tue, 29 Dec 2026 05:50:08 GMT",
+      "topic": "能源",
       "rank": 5,
-      "importance_score": 64,
+      "importance_score": 61,
       "related_assets": [
-        "UST",
-        "USD",
+        "WTI / Brent",
+        "Inflation",
         "Equity"
       ],
       "why_selected": "高品質財經來源、具明確資產關聯"
