@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-31T05:26:39.782843+00:00",
+  "as_of": "2026-12-31T13:24:20.584816+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
@@ -37,11 +37,11 @@
       "why_selected": "高市場影響主題、高品質財經來源、時效性高"
     },
     {
-      "title": "2027年市場會有哪些意外？投顧看好非美股市報酬逾20% AI贏家恐換人",
-      "summary": "2027年市場會有哪些意外？投顧看好非美股市報酬逾20% AI贏家恐換人 鉅亨網",
+      "title": "2026年全球股市震盪收官 AI熱潮面臨資金考驗 台股狂飆逾33%冠全球",
+      "summary": "2026年全球股市震盪收官 AI熱潮面臨資金考驗 台股狂飆逾33%冠全球 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5YeHFlMkQxaDhlbGdhZVVaVUxqRGFhaEJxVXZlQWwtV1B0QVYxMDVZcFRJREtkOXdNLTBhYWt0NmR1VkJRYjZnczlDbllpbEE?oc=5",
-      "published": "Thu, 31 Dec 2026 01:40:13 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBEOE16QkJPc053TDQ4YmkxYXVWaGF0bFBHbGhXcHFINFZzZEQ5czJoc2NKaDg0TzBiQ0lvTlQ5WlgtYzJpQjY2Z0doMEdfMkk?oc=5",
+      "published": "Thu, 31 Dec 2026 07:10:03 GMT",
       "topic": "AI / 半導體",
       "rank": 3,
       "importance_score": 71,
@@ -53,34 +53,34 @@
       "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
     {
-      "title": "高盛示警2027美股至少一次顯著回檔！四大利多轉弱、AI投資恐成雙面刃",
-      "summary": "高盛示警2027美股至少一次顯著回檔！四大利多轉弱、AI投資恐成雙面刃 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlUE5YeEd2UjdyZzFFS3FEcVRrbzdOS0xlWU5UaEk4TTBtUDRVMlpMcDV1REVRSW5NYUFyY1Q5aFlOWC1samYxOXV1eWVTOFk?oc=5",
-      "published": "Tue, 29 Dec 2026 14:10:02 GMT",
-      "topic": "AI / 半導體",
-      "rank": 4,
-      "importance_score": 69,
-      "related_assets": [
-        "SOX",
-        "Nasdaq",
-        "TSM / NVDA"
-      ],
-      "why_selected": "高品質財經來源、具明確資產關聯"
-    },
-    {
       "title": "〈能源盤後〉美國庫存意外大增500萬桶！油價重挫約3% 布油失守88美元",
       "summary": "〈能源盤後〉美國庫存意外大增500萬桶！油價重挫約3% 布油失守88美元 鉅亨網",
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBSbGlUNkk1OXBYdEFyUUNRSFE2NlFmUkpEbU5iUlk4N2k2OTZ1MnN5bEMyemg1bFFxLThxV2NnMUY3eFpDcHg2dDcta1Zsbm8?oc=5",
       "published": "Wed, 30 Dec 2026 21:35:38 GMT",
       "topic": "能源",
-      "rank": 5,
-      "importance_score": 65,
+      "rank": 4,
+      "importance_score": 67,
       "related_assets": [
         "WTI / Brent",
         "Inflation",
         "Equity"
+      ],
+      "why_selected": "高品質財經來源、具明確資產關聯"
+    },
+    {
+      "title": "因擔心美國AI晶片管制引發中國報復 黃豆等農產品價格暴跌",
+      "summary": "因擔心美國AI晶片管制引發中國報復 黃豆等農產品價格暴跌 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xVTVVNnNDd2V2VU5raXNzNTF4UDlRYzdPa3hEVmR2S1FQLVpRMDE1dFIxdHNFaDVHTXBVRndEcjdLZ3dOLU9iM0c5RTRlRWs?oc=5",
+      "published": "Tue, 29 Dec 2026 06:20:03 GMT",
+      "topic": "AI / 半導體",
+      "rank": 5,
+      "importance_score": 67,
+      "related_assets": [
+        "SOX",
+        "Nasdaq",
+        "TSM / NVDA"
       ],
       "why_selected": "高品質財經來源、具明確資產關聯"
     }
