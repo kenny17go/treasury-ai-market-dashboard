@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-30T20:57:36.712572+00:00",
+  "as_of": "2026-12-31T01:27:24.226302+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
@@ -37,20 +37,36 @@
       "why_selected": "高市場影響主題、高品質財經來源、時效性高"
     },
     {
-      "title": "高盛示警2027美股至少一次顯著回檔！四大利多轉弱、AI投資恐成雙面刃",
-      "summary": "高盛示警2027美股至少一次顯著回檔！四大利多轉弱、AI投資恐成雙面刃 鉅亨網",
+      "title": "〈能源盤後〉美國庫存意外大增500萬桶！油價重挫約3% 布油失守88美元",
+      "summary": "〈能源盤後〉美國庫存意外大增500萬桶！油價重挫約3% 布油失守88美元 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlUE5YeEd2UjdyZzFFS3FEcVRrbzdOS0xlWU5UaEk4TTBtUDRVMlpMcDV1REVRSW5NYUFyY1Q5aFlOWC1samYxOXV1eWVTOFk?oc=5",
-      "published": "Tue, 29 Dec 2026 14:10:02 GMT",
-      "topic": "AI / 半導體",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBSbGlUNkk1OXBYdEFyUUNRSFE2NlFmUkpEbU5iUlk4N2k2OTZ1MnN5bEMyemg1bFFxLThxV2NnMUY3eFpDcHg2dDcta1Zsbm8?oc=5",
+      "published": "Wed, 30 Dec 2026 21:35:38 GMT",
+      "topic": "能源",
       "rank": 3,
-      "importance_score": 71,
+      "importance_score": 69,
       "related_assets": [
-        "SOX",
-        "Nasdaq",
-        "TSM / NVDA"
+        "WTI / Brent",
+        "Inflation",
+        "Equity"
       ],
       "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
+    },
+    {
+      "title": "美股期貨齊揚、外資假期結束！台股搶跑法說行情，封關前補漲劇本曝光",
+      "summary": "美股期貨齊揚、外資假期結束！台股搶跑法說行情，封關前補漲劇本曝光 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ONWM4Y09YUUMtQ1NXZjA3UU84Q0lpTjFBYXdYejQyVWtBXzVNcVpsQnVhelBBR3FkSm15dlFlQ2loMTZkXzRVcy16cWdIS0U?oc=5",
+      "published": "Wed, 30 Dec 2026 08:46:11 GMT",
+      "topic": "台灣",
+      "rank": 4,
+      "importance_score": 65,
+      "related_assets": [
+        "TAIEX",
+        "TWD",
+        "TSM"
+      ],
+      "why_selected": "高品質財經來源、具明確資產關聯"
     },
     {
       "title": "多重尾部風險遭嚴重低估！瑞士Syz銀行列2027年十大意外情景 AI攻擊央行支付系統居首",
@@ -59,28 +75,12 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlUGdWcUVTaTFma0dzVGltSVlFdGVrb01iVXNHZmp0cXdScHE5Nk1mQUFOeFlDWDU1TmlPWWZPTW5PUy1pWHFkcHhOblM3X1E?oc=5",
       "published": "Mon, 28 Dec 2026 07:20:03 GMT",
       "topic": "AI / 半導體",
-      "rank": 4,
-      "importance_score": 70,
+      "rank": 5,
+      "importance_score": 68,
       "related_assets": [
         "SOX",
         "Nasdaq",
         "TSM / NVDA"
-      ],
-      "why_selected": "高品質財經來源、具明確資產關聯"
-    },
-    {
-      "title": "華爾街一面倒看空油價！能源專家示警：小心引爆軋空行情",
-      "summary": "華爾街一面倒看空油價！能源專家示警：小心引爆軋空行情 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE45SVBzVDFGU0pXQzRSdzV3bDdhcjRKMDJVQ0V1ZlZybjVnbmVFZFVEYlM2QlZ2ZXZRLWxFdWxaSlJEQllLR2p0Z0JtaHUwZWc?oc=5",
-      "published": "Tue, 29 Dec 2026 15:30:08 GMT",
-      "topic": "能源",
-      "rank": 5,
-      "importance_score": 61,
-      "related_assets": [
-        "WTI / Brent",
-        "Inflation",
-        "Equity"
       ],
       "why_selected": "高品質財經來源、具明確資產關聯"
     }
