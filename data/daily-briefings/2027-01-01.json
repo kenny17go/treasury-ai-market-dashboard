@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-01",
+  "status": "complete",
+  "headline": "新年市場聚焦能源通膨、Fed升息預期及AI投資回報，台股全年漲34.1%",
+  "articles": [
+    {
+      "category": "全球金融／利率",
+      "title": "市場押注Fed上半年升息三次，通膨風險再度升高",
+      "summary": "Reuters於12月31日報導，利率期貨反映交易員預期聯準會可能於1月、3月各升息一碼，6月再升息的可能性也提高。11月核心PCE年增率為3.4%，仍高於2%的政策目標。",
+      "importance": "新年度美元融資與利率避險的假設需要重新檢視。能源價格上漲可能使通膨降溫更困難，但期貨定價不是央行承諾。",
+      "impact": "觀察美國就業、通膨及利率曲線是否支持目前定價，並區分政策利率與長期殖利率的變動。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/business/traders-expect-three-fed-rate-hikes-by-june-inflation-risks-rise-2026-12-31/",
+          "publishedDate": "2026-12-31"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "上半年可能升息幅度",
+          "value": "75 bp（市場預期）"
+        },
+        {
+          "label": "核心PCE年增率",
+          "value": "3.4%"
+        }
+      ]
+    },
+    {
+      "category": "國際／能源",
+      "title": "伊朗局勢再添不確定性，布蘭特原油單日大漲7.1%",
+      "summary": "Reuters報導，美國高層討論伊朗局勢後，12月31日布蘭特期貨上漲7.1%至90.33美元，WTI上漲5.9%至80.87美元。假期交投偏淡可能放大漲勢，尚不能認定新的軍事行動已經發生。",
+      "importance": "能源成本可能透過運輸、生產與通膨預期影響企業現金流及央行政策。",
+      "impact": "追蹤實際供應中斷、航運保險及油價是否持續上漲，避免將單日風險溢酬直接外推至全年。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/",
+          "publishedDate": "2026-12-31"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "原油期貨單日漲幅",
+          "unit": "%",
+          "data": [
+            {
+              "label": "Brent",
+              "value": 7.1
+            },
+            {
+              "label": "WTI",
+              "value": 5.9
+            }
+          ],
+          "caption": "12/31 Reuters報導"
+        }
+      ]
+    },
+    {
+      "category": "台灣／金融市場",
+      "title": "台股全年上漲34.1%，封關收38,835.27點",
+      "summary": "中央社報導，台股12月31日下跌240.64點，成交值約5,356.59億元，全年上漲9,871.67點，創最大年度漲點紀錄。台積電封關收2,150元。",
+      "importance": "指數大幅上漲後，應區分企業獲利成長、估值擴張及權值股集中度的影響。",
+      "impact": "新年度觀察半導體獲利、外資配置及市場廣度，不能將去年漲幅視為今年報酬預測。",
+      "sources": [
+        {
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612310136.aspx",
+          "publishedDate": "2026-12-31"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "全年漲幅",
+          "value": "34.1%"
+        },
+        {
+          "label": "封關指數",
+          "value": "38,835.27"
+        }
+      ]
+    },
+    {
+      "category": "金融市場／AI",
+      "title": "美股封關下跌，AI投資效益與高利率成為新年度考驗",
+      "summary": "美聯社報導，12月31日標普500收7,265.61點、道瓊收49,520.78點、Nasdaq收24,493.17點。全年分別上漲6.1%、3%及5.4%。Reuters指出AI投資疑慮及緊縮政策壓抑風險偏好。",
+      "importance": "AI資本支出不必然轉化為相同幅度的獲利，融資成本及現金流將是評估企業投資回報的重要變數。",
+      "impact": "觀察新年度財報、資本支出與自由現金流，以及科技股對利率變化的敏感度。",
+      "sources": [
+        {
+          "publisher": "AP",
+          "url": "https://apnews.com/article/5100e06c7dfd3bae4fc2b18021c0b273",
+          "publishedDate": "2026-12-31"
+        },
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/",
+          "publishedDate": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "category": "國際貿易／原物料",
+      "title": "美國對精煉銅課徵15%關稅，工業金屬價格急升",
+      "summary": "Reuters於12月31日報導，美國宣布自1月1日起對精煉銅進口課徵15%關稅，消息帶動銅價盤中大幅上漲。不同交易所與交割地點的價格反應可能不同。",
+      "importance": "銅是電網、資料中心及電子製造的重要投入，關稅可能改變區域供需、採購與庫存策略。",
+      "impact": "觀察美國與其他地區銅價價差、實際關稅適用範圍及企業轉嫁成本能力，不將盤中漲幅視為結算價格。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-31/",
+          "publishedDate": "2026-12-31"
+        },
+        {
+          "publisher": "Reuters／MarketScreener",
+          "url": "https://www.marketscreener.com/news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-hurt-ce7959d9da8df726",
+          "publishedDate": "2026-12-31"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "精煉銅進口關稅",
+          "value": "15%"
+        }
+      ]
+    }
+  ],
+  "marketMonitor": [
+    {
+      "label": "行情時點",
+      "value": "2026/12/31最近交易日收盤或期貨報導，非元旦即時行情"
+    },
+    {
+      "label": "台股",
+      "value": "38,835.27（-240.64點）"
+    },
+    {
+      "label": "道瓊",
+      "value": "49,520.78"
+    },
+    {
+      "label": "S&P 500",
+      "value": "7,265.61"
+    },
+    {
+      "label": "Nasdaq",
+      "value": "24,493.17"
+    },
+    {
+      "label": "Brent",
+      "value": "90.33美元（+7.1%）"
+    },
+    {
+      "label": "WTI",
+      "value": "80.87美元（+5.9%）"
+    },
+    {
+      "label": "USD/TWD",
+      "value": "官方收盤尚未核實"
+    }
+  ],
+  "marketVisuals": [
+    {
+      "type": "bars",
+      "title": "2026年主要股指漲幅",
+      "unit": "%",
+      "data": [
+        {
+          "label": "台股",
+          "value": 34.1
+        },
+        {
+          "label": "S&P 500",
+          "value": 6.1
+        },
+        {
+          "label": "Nasdaq",
+          "value": 5.4
+        },
+        {
+          "label": "道瓊",
+          "value": 3
+        }
+      ],
+      "caption": "中央社及AP 12/31報導；本幣價格指數，未計股息及匯率"
+    }
+  ],
+  "tmuRadar": [
+    {
+      "label": "美元利率風險｜IRS、CCS",
+      "detail": "比較升息情境下固定及浮動利率負債成本，並觀察期限溢酬與跨幣別基差。"
+    },
+    {
+      "label": "企業外匯曝險｜FX Forward、FX Option",
+      "detail": "依實際外幣收付款及負債期限評估匯率風險，不預設單一方向。"
+    },
+    {
+      "label": "能源與原物料",
+      "detail": "區分油價風險溢酬與銅關稅造成的區域價差，觀察採購成本及營運資金需求。"
+    }
+  ],
+  "conclusion": "2027年開局應重點觀察能源價格、通膨與利率的交互影響，以及AI投資是否能轉化為現金流。去年股指表現不代表今年趨勢。",
+  "verificationNote": "五則新聞來源日期為2026/12/31；行情採媒體收盤或期貨報導，未逐項核對交易所原始數據。元旦非即時行情；政策預期與情境分析非既定事實。"
+}
