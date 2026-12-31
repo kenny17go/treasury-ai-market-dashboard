@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-31T14:57:56.308626+00:00",
+  "as_of": "2026-12-31T21:09:54.506578+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
@@ -37,8 +37,8 @@
       "why_selected": "高市場影響主題、高品質財經來源、時效性高"
     },
     {
-      "title": "〈美股早盤〉伊朗戰火恐再起！油價、銅價大漲 美股封關日主要指數齊跌",
-      "summary": "〈美股早盤〉伊朗戰火恐再起！油價、銅價大漲 美股封關日主要指數齊跌 鉅亨網",
+      "title": "〈美股早盤〉伊朗戰火恐再起！油價、銅價大漲 美股封關日四大指數齊跌",
+      "summary": "〈美股早盤〉伊朗戰火恐再起！油價、銅價大漲 美股封關日四大指數齊跌 鉅亨網",
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5KT1ozNUI5UEUyLXZDUjRRbjFLUUZzTlBhYUFnd2lZQ2d6bmg3R2dsWEdMXzRCQzg5YnRCNjcwOUIzMHVqeEhBMTliRjhubGM?oc=5",
       "published": "Thu, 31 Dec 2026 14:48:24 GMT",
