@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-02",
+  "status": "complete",
+  "headline": "南韓出口超預期、晶片管制與AI安全監管成為新年焦點。",
+  "articles": [
+    {
+      "category": "亞洲經濟",
+      "title": "南韓12月出口年增103.3%，超越市場預期",
+      "summary": "南韓1月1日公布12月出口年增103.3%，達1,413億美元，連續19個月成長，高於Reuters調查預估87.9%。2026年全年出口年增68.2%。",
+      "importance": "AI基礎建設需求仍強，但出口金額也受到價格及產品組合影響，不能直接等同出貨量。",
+      "impact": "觀察台灣半導體出口、記憶體價格與AI資本支出是否延續。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/",
+          "publishedDate": "2027-01-01"
+        }
+      ],
+      "visuals": [
+        {
+          "type": "bars",
+          "title": "南韓出口年增率",
+          "unit": "%",
+          "data": [
+            {
+              "label": "11月實際",
+              "value": 100.3
+            },
+            {
+              "label": "12月預估",
+              "value": 87.9
+            },
+            {
+              "label": "12月實際",
+              "value": 103.3
+            }
+          ],
+          "caption": "Reuters調查與公布數據"
+        }
+      ]
+    },
+    {
+      "category": "科技貿易",
+      "title": "美國對中晶片出口管制法案接近生效",
+      "summary": "Reuters於1月1日報導，美國國會已通過強化先進晶片及設備出口管制的法案，總統表示不否決。法案涉及晶片追蹤及盟國設備出口限制；正式生效狀態尚未獨立核實。",
+      "importance": "台灣半導體供應鏈可能面臨更高的出口合規成本與客戶審查要求。",
+      "impact": "追蹤正式法條、實施細則及中國反制措施，不預設所有晶片均受限制。",
+      "sources": [
+        {
+          "publisher": "Reuters／Investing.com",
+          "url": "https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685",
+          "publishedDate": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "category": "台灣經濟",
+      "title": "總統新年談話：台灣2026年經濟成長預估13.28%",
+      "summary": "中央社報導，賴清德總統1月1日表示，去年經濟成長率預估13.28%，出口突破9,000億美元，並提出新年度六大施政方向。",
+      "importance": "雙位數成長凸顯出口景氣的重要性，但總體成長與各產業、家庭所得的表現未必一致。",
+      "impact": "觀察正式GDP統計、內需與產業投資分布，勿將預估值視為最終數字。",
+      "sources": [
+        {
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202701010071.aspx",
+          "publishedDate": "2027-01-01"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "2026年GDP成長預估",
+          "value": "13.28%"
+        }
+      ]
+    },
+    {
+      "category": "AI監管",
+      "title": "紐約州AI安全法生效，重大事件須於72小時內通報",
+      "summary": "Reuters於1月1日報導，紐約州要求適用的前沿AI開發商在72小時內通報重大安全事件，並於推出新模型或重大改版時發布透明度報告。",
+      "importance": "AI治理逐漸從自願承諾轉向具體通報及透明度義務，金融機構亦須關注供應商的事件處理能力。",
+      "impact": "觀察適用範圍及執法細則，檢視第三方AI服務合約中的通報與備援安排。",
+      "sources": [
+        {
+          "publisher": "Reuters／StreetInsider",
+          "url": "https://www.streetinsider.com/Reuters/Irans%2Bnavy%2Btells%2Bships%2BStrait%2Bof%2BHormuz%2Bshut%2Bagain%2C%2Btwo%2Bvessels%2Breport%2Bgunfire/x",
+          "publishedDate": "2027-01-01"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "重大事件通報期限",
+          "value": "72小時"
+        }
+      ]
+    },
+    {
+      "category": "國際能源",
+      "title": "英國暫時撤離駐伊朗人員，中東風險持續",
+      "summary": "Reuters於1月1日引述英國外交部旅遊警示更新，英國因安全情勢暫時撤離駐伊朗人員。Bloomberg另報導英國首相召集會議，Reuters未能獨立證實會議消息。",
+      "importance": "能源供應與航運風險仍可能影響通膨及企業成本，但撤離措施不代表新的軍事行動已確定。",
+      "impact": "觀察實際供應中斷、航運保險及下個交易日油價反應。",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/europe/burnham-holds-iran-meeting-uk-government-evacuates-diplomats-bloomberg-news-2027-01-01/",
+          "publishedDate": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "marketMonitor": [
+    {
+      "label": "行情時點",
+      "value": "2027/01/02週六；元旦假期後，最近交易日收盤數字本次未重新核實，不列數值。"
+    }
+  ],
+  "marketVisuals": [],
+  "tmuRadar": [
+    {
+      "label": "外匯及資金調度",
+      "detail": "觀察出口企業外幣收款與跨年後美元資金成本，實際FX Swap報價未核實。"
+    },
+    {
+      "label": "利率及能源",
+      "detail": "能源風險可能影響通膨預期，應分別觀察短端利率與長端殖利率。"
+    },
+    {
+      "label": "AI供應商治理",
+      "detail": "檢視事件通報、服務備援及第三方合約義務。"
+    }
+  ],
+  "conclusion": "新年首個週末，重點是AI需求強度與出口管制、安全監管的交互影響，以及能源供應風險。",
+  "verificationNote": "新聞依1月1日公開媒體報導整理；未逐項核對官方原始文件及最近交易日行情。分析為情境觀察，非交易建議。"
+}
