@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-01T13:59:52.692278+00:00",
+  "as_of": "2027-01-01T15:27:30.617477+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
