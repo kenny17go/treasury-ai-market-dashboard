@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-01T15:27:30.617477+00:00",
+  "as_of": "2027-01-01T21:45:50.053606+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
@@ -21,14 +21,14 @@
       "why_selected": "高市場影響主題、高品質財經來源、時效性高"
     },
     {
-      "title": "美債拉響5%警報！Fed 2027年恐升息3次 經濟學家：遲早會出事",
-      "summary": "美債拉響5%警報！Fed 2027年恐升息3次 經濟學家：遲早會出事 鉅亨網",
+      "title": "10年期美債殖利率升破5.06% 公債標售需求偏弱 市場靜待Fed會議紀錄",
+      "summary": "10年期美債殖利率升破5.06% 公債標售需求偏弱 市場靜待Fed會議紀錄 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBKMWxSRGhGZU9STHdobzVzSlpyUDhvcjJOa1VTWkd3SmROZHNuX2xGV0dmY2pPcWJrVDdBTHpfV3JWTGhuRWJ5QXkzbEdLRHM?oc=5",
-      "published": "Thu, 31 Dec 2026 23:21:37 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxNTZHclRqejFpRDFSX0NPTnJ5Qk1weHA3NERqSnJmbDFndS15eGw3eGRRdnU0Mk9QZFJDSGtqU1FJOWxBV015TklrSllCOXc?oc=5",
+      "published": "Wed, 30 Dec 2026 00:05:38 GMT",
       "topic": "Fed / 利率",
       "rank": 2,
-      "importance_score": 86,
+      "importance_score": 93,
       "related_assets": [
         "UST",
         "USD",
@@ -69,18 +69,18 @@
       "why_selected": "高品質財經來源、具明確資產關聯"
     },
     {
-      "title": "〈美股盤後〉三大指數連四黑封關！標普寫85年罕見紀錄 美光慘吞九連跌",
-      "summary": "〈美股盤後〉三大指數連四黑封關！標普寫85年罕見紀錄 美光慘吞九連跌 鉅亨網",
+      "title": "2026年全球股市震盪收官 AI熱潮面臨資金考驗 台股狂飆逾33%冠全球",
+      "summary": "2026年全球股市震盪收官 AI熱潮面臨資金考驗 台股狂飆逾33%冠全球 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40SVp6MjJGa2dPeXRLZ0IyV0ticnFNczJXQzlBd2hIRmNuNUh3NERGOGgxeE5PTWo3Nm5sSy1pcTcwcFlXaXlSVVNMR2w4Zk0?oc=5",
-      "published": "Thu, 31 Dec 2026 22:12:49 GMT",
-      "topic": "美股",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBEOE16QkJPc053TDQ4YmkxYXVWaGF0bFBHbGhXcHFINFZzZEQ5czJoc2NKaDg0TzBiQ0lvTlQ5WlgtYzJpQjY2Z0doMEdfMkk?oc=5",
+      "published": "Thu, 31 Dec 2026 07:10:03 GMT",
+      "topic": "AI / 半導體",
       "rank": 5,
       "importance_score": 67,
       "related_assets": [
-        "S&P 500",
+        "SOX",
         "Nasdaq",
-        "UST"
+        "TSM / NVDA"
       ],
       "why_selected": "高品質財經來源、具明確資產關聯"
     }
