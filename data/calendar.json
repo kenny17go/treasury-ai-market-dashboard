@@ -1,11 +1,23 @@
 {
-  "as_of": "2026-12-31T21:12:48.839980+00:00",
+  "as_of": "2027-01-01T05:49:26.615430+00:00",
   "status": "ok",
-  "source": "Federal Reserve + 中央銀行（台灣）",
+  "source": "BEA + Federal Reserve + 中央銀行（台灣）",
   "source_mode": "Official global central banks + official statistics + market-calendar enrichment",
   "window_days": 60,
   "cost_note": "央行動態以 Fed、台灣央行、BOJ、ECB 官方日程為優先；重要數據以 BLS、BEA、Eurostat 及鉅亨／M平方等來源補強。",
   "items": [
+    {
+      "date": "2027-01-07",
+      "time": "21:30",
+      "title": "U.S. International Trade in Goods and Services, November 2026",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "importance": 3,
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "source": "BEA"
+    },
     {
       "date": "2027-01-28",
       "time": "03:00",
@@ -17,6 +29,66 @@
       "forecast": "",
       "previous": "",
       "source": "Federal Reserve"
+    },
+    {
+      "date": "2027-01-28",
+      "time": "21:30",
+      "title": "GDP (Advance Estimate), 4th Quarter and Year 2026",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "importance": 3,
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "source": "BEA"
+    },
+    {
+      "date": "2027-01-28",
+      "time": "21:30",
+      "title": "Personal Income and Outlays, December 2026",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "importance": 3,
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "source": "BEA"
+    },
+    {
+      "date": "2027-02-04",
+      "time": "21:30",
+      "title": "U.S. International Trade in Goods and Services, December and Annual 2026",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "importance": 3,
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "source": "BEA"
+    },
+    {
+      "date": "2027-02-25",
+      "time": "21:30",
+      "title": "GDP (Second Estimate), 4th Quarter and Year 2026",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "importance": 3,
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "source": "BEA"
+    },
+    {
+      "date": "2027-02-25",
+      "time": "21:30",
+      "title": "Personal Income and Outlays, January 2027",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "importance": 3,
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "source": "BEA"
     }
   ]
 }

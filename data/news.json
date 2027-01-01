@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-31T21:09:54.506578+00:00",
+  "as_of": "2027-01-01T05:47:54.662442+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
@@ -21,11 +21,11 @@
       "why_selected": "高市場影響主題、高品質財經來源、時效性高"
     },
     {
-      "title": "〈美股早盤〉聖誕行情再遇逆風！美債殖利率攀升、晶片戰陰影籠罩 主要指數開低",
-      "summary": "〈美股早盤〉聖誕行情再遇逆風！美債殖利率攀升、晶片戰陰影籠罩 主要指數開低 鉅亨網",
+      "title": "美債拉響5%警報！Fed 2027年恐升息3次 經濟學家：遲早會出事",
+      "summary": "美債拉響5%警報！Fed 2027年恐升息3次 經濟學家：遲早會出事 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE92VHZUNFAteDVBVHdSTXBGT2gxc1dURTVvQ3NlYW5lNmNzSTY3cHkxU2xvN3MzVzBUY2pmZnU5bFNLV29GQ0RDOHE3dkl0NWs?oc=5",
-      "published": "Tue, 29 Dec 2026 14:37:38 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBKMWxSRGhGZU9STHdobzVzSlpyUDhvcjJOa1VTWkd3SmROZHNuX2xGV0dmY2pPcWJrVDdBTHpfV3JWTGhuRWJ5QXkzbEdLRHM?oc=5",
+      "published": "Thu, 31 Dec 2026 23:21:37 GMT",
       "topic": "Fed / 利率",
       "rank": 2,
       "importance_score": 86,
@@ -53,30 +53,30 @@
       "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
     {
-      "title": "2026年全球股市震盪收官 AI熱潮面臨資金考驗 台股狂飆逾33%冠全球",
-      "summary": "2026年全球股市震盪收官 AI熱潮面臨資金考驗 台股狂飆逾33%冠全球 鉅亨網",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBEOE16QkJPc053TDQ4YmkxYXVWaGF0bFBHbGhXcHFINFZzZEQ5czJoc2NKaDg0TzBiQ0lvTlQ5WlgtYzJpQjY2Z0doMEdfMkk?oc=5",
-      "published": "Thu, 31 Dec 2026 07:10:03 GMT",
-      "topic": "AI / 半導體",
+      "title": "亞洲富豪2027年煉金術：看好北美股市 想加碼黃金",
+      "summary": "亞洲富豪2027年煉金術：看好北美股市 想加碼黃金 經濟日報",
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GcXJ0TUlsYVlndDZCWURNdC1PR1daa1o0RHBkYzExdnowTnU4VG9hNkVDRDdXOFF5ajd4WnZ6NVVCeUFIeGdWaC1OblBnU0NHay1PNHNaQVNGRG9t0gFiQVVfeXFMT2VjaDVxRmFnQ0RQOThQbm5KZTVLNjZmQklUNEhhb0pQcVZ1a2ZEdlVNbXZWeWJsaF9UMWZBS3FnT2Y0NWtPdzVCbkh5dmFBV3dsdGFIVVZRZk44Vi1rVG44THc?oc=5",
+      "published": "Tue, 29 Dec 2026 07:24:59 GMT",
+      "topic": "黃金",
       "rank": 4,
-      "importance_score": 69,
+      "importance_score": 70,
       "related_assets": [
-        "SOX",
-        "Nasdaq",
-        "TSM / NVDA"
+        "Gold",
+        "USD",
+        "UST"
       ],
       "why_selected": "高品質財經來源、具明確資產關聯"
     },
     {
-      "title": "2027年市場會有哪些意外？投顧看好非美股市報酬逾20% AI贏家恐換人",
-      "summary": "2027年市場會有哪些意外？投顧看好非美股市報酬逾20% AI贏家恐換人 鉅亨網",
+      "title": "〈美股盤後〉AI資安風暴延燒！標普驚現死亡交叉 費半挫近2% 美光摔逾4%",
+      "summary": "〈美股盤後〉AI資安風暴延燒！標普驚現死亡交叉 費半挫近2% 美光摔逾4% 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5YeHFlMkQxaDhlbGdhZVVaVUxqRGFhaEJxVXZlQWwtV1B0QVYxMDVZcFRJREtkOXdNLTBhYWt0NmR1VkJRYjZnczlDbllpbEE?oc=5",
-      "published": "Thu, 31 Dec 2026 01:40:13 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12YVFUNWJwRFZnQW9zNW5meWo0LXNEMHd5LU50OEZadTd6Y3I1MHZfRkhmNEoyUlJnemxnNmk5WHhSTExFNjNacWdyOFhKemM?oc=5",
+      "published": "Tue, 29 Dec 2026 21:56:18 GMT",
       "topic": "AI / 半導體",
       "rank": 5,
-      "importance_score": 67,
+      "importance_score": 72,
       "related_assets": [
         "SOX",
         "Nasdaq",
