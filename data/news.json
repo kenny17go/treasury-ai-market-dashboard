@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-01T05:47:54.662442+00:00",
+  "as_of": "2027-01-01T13:59:52.692278+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
@@ -53,34 +53,34 @@
       "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
     {
-      "title": "亞洲富豪2027年煉金術：看好北美股市 想加碼黃金",
-      "summary": "亞洲富豪2027年煉金術：看好北美股市 想加碼黃金 經濟日報",
-      "source": "經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GcXJ0TUlsYVlndDZCWURNdC1PR1daa1o0RHBkYzExdnowTnU4VG9hNkVDRDdXOFF5ajd4WnZ6NVVCeUFIeGdWaC1OblBnU0NHay1PNHNaQVNGRG9t0gFiQVVfeXFMT2VjaDVxRmFnQ0RQOThQbm5KZTVLNjZmQklUNEhhb0pQcVZ1a2ZEdlVNbXZWeWJsaF9UMWZBS3FnT2Y0NWtPdzVCbkh5dmFBV3dsdGFIVVZRZk44Vi1rVG44THc?oc=5",
-      "published": "Tue, 29 Dec 2026 07:24:59 GMT",
-      "topic": "黃金",
-      "rank": 4,
-      "importance_score": 70,
-      "related_assets": [
-        "Gold",
-        "USD",
-        "UST"
-      ],
-      "why_selected": "高品質財經來源、具明確資產關聯"
-    },
-    {
       "title": "〈美股盤後〉AI資安風暴延燒！標普驚現死亡交叉 費半挫近2% 美光摔逾4%",
       "summary": "〈美股盤後〉AI資安風暴延燒！標普驚現死亡交叉 費半挫近2% 美光摔逾4% 鉅亨網",
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12YVFUNWJwRFZnQW9zNW5meWo0LXNEMHd5LU50OEZadTd6Y3I1MHZfRkhmNEoyUlJnemxnNmk5WHhSTExFNjNacWdyOFhKemM?oc=5",
       "published": "Tue, 29 Dec 2026 21:56:18 GMT",
       "topic": "AI / 半導體",
-      "rank": 5,
-      "importance_score": 72,
+      "rank": 4,
+      "importance_score": 74,
       "related_assets": [
         "SOX",
         "Nasdaq",
         "TSM / NVDA"
+      ],
+      "why_selected": "高品質財經來源、具明確資產關聯"
+    },
+    {
+      "title": "〈美股盤後〉三大指數連四黑封關！標普寫85年罕見紀錄 美光慘吞九連跌",
+      "summary": "〈美股盤後〉三大指數連四黑封關！標普寫85年罕見紀錄 美光慘吞九連跌 鉅亨網",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40SVp6MjJGa2dPeXRLZ0IyV0ticnFNczJXQzlBd2hIRmNuNUh3NERGOGgxeE5PTWo3Nm5sSy1pcTcwcFlXaXlSVVNMR2w4Zk0?oc=5",
+      "published": "Thu, 31 Dec 2026 22:12:49 GMT",
+      "topic": "美股",
+      "rank": 5,
+      "importance_score": 67,
+      "related_assets": [
+        "S&P 500",
+        "Nasdaq",
+        "UST"
       ],
       "why_selected": "高品質財經來源、具明確資產關聯"
     }
