@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-01T21:45:50.053606+00:00",
+  "as_of": "2027-01-02T02:18:10.143290+00:00",
   "source": "Google News RSS",
   "strategy": "Market Brief V1: source quality + recency + market impact + topic diversity + deduplication; rule-based, no AI required",
   "engine": "Market Importance Engine V1",
@@ -21,14 +21,14 @@
       "why_selected": "高市場影響主題、高品質財經來源、時效性高"
     },
     {
-      "title": "10年期美債殖利率升破5.06% 公債標售需求偏弱 市場靜待Fed會議紀錄",
-      "summary": "10年期美債殖利率升破5.06% 公債標售需求偏弱 市場靜待Fed會議紀錄 鉅亨網",
+      "title": "〈美股早盤〉聖誕行情還有戲？AI股回神助攻標普、那指開高 今晚緊盯Fed",
+      "summary": "〈美股早盤〉聖誕行情還有戲？AI股回神助攻標普、那指開高 今晚緊盯Fed 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxNTZHclRqejFpRDFSX0NPTnJ5Qk1weHA3NERqSnJmbDFndS15eGw3eGRRdnU0Mk9QZFJDSGtqU1FJOWxBV015TklrSllCOXc?oc=5",
-      "published": "Wed, 30 Dec 2026 00:05:38 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5SblJMNnZrZ1JZcmlqWDdDdWtYSGtsbnVGWm5sOVl4Q29sakhFR3lsWG1IZ3ozZ1EwM3NpNms0VG5zdnNZZ25pV0xtZEp2QjQ?oc=5",
+      "published": "Wed, 30 Dec 2026 14:38:00 GMT",
       "topic": "Fed / 利率",
       "rank": 2,
-      "importance_score": 93,
+      "importance_score": 86,
       "related_assets": [
         "UST",
         "USD",
@@ -37,30 +37,30 @@
       "why_selected": "高市場影響主題、高品質財經來源、時效性高"
     },
     {
-      "title": "〈美股早盤〉伊朗戰火恐再起！油價、銅價大漲 美股封關日四大指數齊跌",
-      "summary": "〈美股早盤〉伊朗戰火恐再起！油價、銅價大漲 美股封關日四大指數齊跌 鉅亨網",
+      "title": "2026年全球股市震盪收官 AI熱潮面臨資金考驗 台股狂飆逾33%冠全球",
+      "summary": "2026年全球股市震盪收官 AI熱潮面臨資金考驗 台股狂飆逾33%冠全球 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5KT1ozNUI5UEUyLXZDUjRRbjFLUUZzTlBhYUFnd2lZQ2d6bmg3R2dsWEdMXzRCQzg5YnRCNjcwOUIzMHVqeEhBMTliRjhubGM?oc=5",
-      "published": "Thu, 31 Dec 2026 14:48:24 GMT",
-      "topic": "能源",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBEOE16QkJPc053TDQ4YmkxYXVWaGF0bFBHbGhXcHFINFZzZEQ5czJoc2NKaDg0TzBiQ0lvTlQ5WlgtYzJpQjY2Z0doMEdfMkk?oc=5",
+      "published": "Thu, 31 Dec 2026 07:10:03 GMT",
+      "topic": "AI / 半導體",
       "rank": 3,
-      "importance_score": 70,
+      "importance_score": 71,
       "related_assets": [
-        "WTI / Brent",
-        "Inflation",
-        "Equity"
+        "SOX",
+        "Nasdaq",
+        "TSM / NVDA"
       ],
       "why_selected": "高品質財經來源、時效性高、具明確資產關聯"
     },
     {
-      "title": "〈美股盤後〉AI資安風暴延燒！標普驚現死亡交叉 費半挫近2% 美光摔逾4%",
-      "summary": "〈美股盤後〉AI資安風暴延燒！標普驚現死亡交叉 費半挫近2% 美光摔逾4% 鉅亨網",
+      "title": "別怕「死亡交叉」！美股悄悄亮起買進訊號 專家點名2檔被忽略的AI受惠股",
+      "summary": "別怕「死亡交叉」！美股悄悄亮起買進訊號 專家點名2檔被忽略的AI受惠股 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12YVFUNWJwRFZnQW9zNW5meWo0LXNEMHd5LU50OEZadTd6Y3I1MHZfRkhmNEoyUlJnemxnNmk5WHhSTExFNjNacWdyOFhKemM?oc=5",
-      "published": "Tue, 29 Dec 2026 21:56:18 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40aUdXNjdBTnNrMUtzMTVpcDhMWnRIQXVjNWd2TElENmJCYUVqOHVpTTlENG9RVDBOUUZDVUVGT1RJdHdZbjZCR1pZbV9YTXM?oc=5",
+      "published": "Fri, 01 Jan 2027 12:30:04 GMT",
       "topic": "AI / 半導體",
       "rank": 4,
-      "importance_score": 74,
+      "importance_score": 69,
       "related_assets": [
         "SOX",
         "Nasdaq",
@@ -69,18 +69,18 @@
       "why_selected": "高品質財經來源、具明確資產關聯"
     },
     {
-      "title": "2026年全球股市震盪收官 AI熱潮面臨資金考驗 台股狂飆逾33%冠全球",
-      "summary": "2026年全球股市震盪收官 AI熱潮面臨資金考驗 台股狂飆逾33%冠全球 鉅亨網",
+      "title": "〈美股早盤〉伊朗戰火恐再起！油價、銅價大漲 美股封關日四大指數齊跌",
+      "summary": "〈美股早盤〉伊朗戰火恐再起！油價、銅價大漲 美股封關日四大指數齊跌 鉅亨網",
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBEOE16QkJPc053TDQ4YmkxYXVWaGF0bFBHbGhXcHFINFZzZEQ5czJoc2NKaDg0TzBiQ0lvTlQ5WlgtYzJpQjY2Z0doMEdfMkk?oc=5",
-      "published": "Thu, 31 Dec 2026 07:10:03 GMT",
-      "topic": "AI / 半導體",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5KT1ozNUI5UEUyLXZDUjRRbjFLUUZzTlBhYUFnd2lZQ2d6bmg3R2dsWEdMXzRCQzg5YnRCNjcwOUIzMHVqeEhBMTliRjhubGM?oc=5",
+      "published": "Thu, 31 Dec 2026 14:48:24 GMT",
+      "topic": "能源",
       "rank": 5,
-      "importance_score": 67,
+      "importance_score": 66,
       "related_assets": [
-        "SOX",
-        "Nasdaq",
-        "TSM / NVDA"
+        "WTI / Brent",
+        "Inflation",
+        "Equity"
       ],
       "why_selected": "高品質財經來源、具明確資產關聯"
     }
